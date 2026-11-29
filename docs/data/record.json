@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-11-29T16:26+00:00",
+ "updated_at": "2026-11-29T20:28+00:00",
  "season_start": "2026-10-01",
  "edge": {
   "staked": {},
   "tracking": {
    "SPREAD": {
     "w": 53,
-    "l": 67,
+    "l": 68,
     "p": 1,
-    "units": -16.36,
-    "pending": 3,
-    "roi": -0.1303,
-    "clv": 0.1,
-    "beat_close": 0.24
+    "units": -17.35,
+    "pending": 4,
+    "roi": -0.1371,
+    "clv": 0.09,
+    "beat_close": 0.234
    },
    "TOTAL": {
     "w": 296,
@@ -22,7 +22,7 @@
     "pending": 9,
     "roi": 0.0011,
     "clv": 0.33,
-    "beat_close": 0.262
+    "beat_close": 0.26
    }
   },
   "both_models": {
@@ -33,8 +33,8 @@
     "units": -0.2,
     "pending": 1,
     "roi": -0.0106,
-    "clv": 0.47,
-    "beat_close": 0.333
+    "clv": 0.39,
+    "beat_close": 0.316
    },
    "TOTAL": {
     "w": 29,
@@ -43,8 +43,8 @@
     "units": 7.81,
     "pending": 1,
     "roi": 0.0961,
-    "clv": 0.27,
-    "beat_close": 0.231
+    "clv": 0.26,
+    "beat_close": 0.226
    }
   },
   "all": {
@@ -79,6 +79,18 @@
    "p": 0
   },
   "recent": [
+   {
+    "start": "2026-11-29T18:00Z",
+    "away": "Dartmouth Big Green",
+    "home": "App State Mountaineers",
+    "mkt": "SPREAD",
+    "side": "App State Mountaineers",
+    "line": -8.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": 0.0
+   },
    {
     "start": "2026-11-29T03:30Z",
     "away": "Louisville Cardinals",
@@ -177,18 +189,6 @@
    },
    {
     "start": "2026-11-28T23:00Z",
-    "away": "VMI Keydets",
-    "home": "Richmond Spiders",
-    "mkt": "SPREAD",
-    "side": "Richmond Spiders",
-    "line": -14.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": 0.0
-   },
-   {
-    "start": "2026-11-28T23:00Z",
     "away": "Drake Bulldogs",
     "home": "North Dakota State Bison",
     "mkt": "TOTAL",
@@ -197,6 +197,18 @@
     "stake": 0.0,
     "result": "W",
     "units": 0.0,
+    "clv": 0.0
+   },
+   {
+    "start": "2026-11-28T23:00Z",
+    "away": "VMI Keydets",
+    "home": "Richmond Spiders",
+    "mkt": "SPREAD",
+    "side": "Richmond Spiders",
+    "line": -14.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
     "clv": 0.0
    },
    {
@@ -273,18 +285,6 @@
    },
    {
     "start": "2026-11-28T20:00Z",
-    "away": "Toledo Rockets",
-    "home": "Valparaiso Beacons",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 152.5,
-    "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
-    "clv": -1.0
-   },
-   {
-    "start": "2026-11-28T20:00Z",
     "away": "Liberty Flames",
     "home": "UNC Wilmington Seahawks",
     "mkt": "TOTAL",
@@ -302,6 +302,18 @@
     "mkt": "TOTAL",
     "side": "OVER",
     "line": 146.5,
+    "stake": 0.0,
+    "result": "W",
+    "units": 0.0,
+    "clv": -1.0
+   },
+   {
+    "start": "2026-11-28T20:00Z",
+    "away": "Toledo Rockets",
+    "home": "Valparaiso Beacons",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 152.5,
     "stake": 0.0,
     "result": "W",
     "units": 0.0,
@@ -546,18 +558,6 @@
     "result": "L",
     "units": -0.0,
     "clv": -2.0
-   },
-   {
-    "start": "2026-11-28T17:00Z",
-    "away": "Siena Saints",
-    "home": "Seton Hall Pirates",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 156.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": 0.0
    }
   ]
  },
@@ -568,7 +568,7 @@
     "l": 170,
     "p": 1,
     "units": -25.0,
-    "pending": 11,
+    "pending": 14,
     "roi": -0.0751
    },
    "TOTAL": {
@@ -585,7 +585,7 @@
    "l": 215,
    "p": 1,
    "units": -9.5,
-   "pending": 15,
+   "pending": 18,
    "roi": -0.0214
   },
   "recent": [
@@ -1022,9 +1022,9 @@
      {
       "gap": "5+",
       "w": 27,
-      "l": 31,
-      "pct": 0.466,
-      "expected": 0.589,
+      "l": 32,
+      "pct": 0.458,
+      "expected": 0.588,
       "clv": -0.02
      }
     ],
@@ -1035,14 +1035,14 @@
     },
     "no_agree": {
      "w": 44,
-     "l": 58,
-     "pct": 0.431
+     "l": 59,
+     "pct": 0.427
     },
     "sides": {
      "fav": {
       "w": 24,
-      "l": 40,
-      "pct": 0.375
+      "l": 41,
+      "pct": 0.369
      },
      "dog": {
       "w": 29,
@@ -1056,8 +1056,8 @@
      },
      "5-15": {
       "w": 18,
-      "l": 26,
-      "pct": 0.409
+      "l": 27,
+      "pct": 0.4
      },
      "15+": {
       "w": 10,
