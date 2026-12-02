@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:48+00:00",
+  "updated_at": "2026-12-02T13:54+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,12 +16,12 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "127 graded spread plays; needs 300",
-      "plays": 127
+      "reason": "130 graded spread plays; needs 300",
+      "plays": 130
     },
     "kenpom": {
       "as_of": "2026-11-29T16:26:11Z",
-      "age_days": 2.8,
+      "age_days": 2.9,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
@@ -43,52 +43,38 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 132.5,
-      "odds": -110,
+      "line": 131.5,
+      "odds": -112,
       "proj": -3.7,
       "total": 127.5,
-      "p": 0.5474,
-      "edge": 4.74,
+      "p": 0.538,
+      "edge": 3.48,
       "stake": 0.0,
       "notes": "",
-      "best_line": 131.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
+      "best_line": 132.5,
+      "best_odds": -110,
+      "book": "Hard Rock",
       "agree": false,
       "play_to": 131.0,
       "tracking": true,
       "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.01,
+      "reason": "Tracking only",
+      "gap": 4.01,
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": 131.5,
-          "odds": -105,
-          "prob": 0.538,
-          "ev": 0.0504
-        },
-        {
-          "book": "BetMGM",
-          "line": 131.5,
-          "odds": -105,
-          "prob": 0.538,
-          "ev": 0.0504
-        },
-        {
-          "book": "FanDuel",
+          "book": "Hard Rock",
           "line": 132.5,
           "odds": -110,
           "prob": 0.5474,
           "ev": 0.0451
         },
         {
-          "book": "DraftKings",
-          "line": 131.5,
-          "odds": -107,
-          "prob": 0.538,
-          "ev": 0.0408
+          "book": "Bally Bet",
+          "line": 132.5,
+          "odds": -112,
+          "prob": 0.5474,
+          "ev": 0.0362
         },
         {
           "book": "BetRivers",
@@ -98,18 +84,32 @@
           "ev": 0.0276
         },
         {
-          "book": "Bally Bet",
-          "line": 132.5,
-          "odds": -114,
-          "prob": 0.5474,
-          "ev": 0.0276
+          "book": "BetMGM",
+          "line": 131.5,
+          "odds": -110,
+          "prob": 0.538,
+          "ev": 0.0271
         },
         {
-          "book": "Hard Rock",
-          "line": 132.5,
+          "book": "FanDuel",
+          "line": 131.5,
+          "odds": -110,
+          "prob": 0.538,
+          "ev": 0.0271
+        },
+        {
+          "book": "DraftKings",
+          "line": 131.5,
+          "odds": -112,
+          "prob": 0.538,
+          "ev": 0.0183
+        },
+        {
+          "book": "theScore Bet",
+          "line": 131.5,
           "odds": -115,
-          "prob": 0.5474,
-          "ev": 0.0235
+          "prob": 0.538,
+          "ev": 0.0058
         },
         {
           "book": "Kalshi",
@@ -120,12 +120,12 @@
         }
       ],
       "similar": {
-        "w": 116,
-        "l": 131,
-        "pct": 0.47,
-        "units": -28.1,
-        "score": 0.4747,
-        "match": "Nov-Dec, 5-7 pt gap, unders"
+        "w": 105,
+        "l": 87,
+        "pct": 0.547,
+        "units": 9.3,
+        "score": 0.5372,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
       }
     },
     {
@@ -137,11 +137,11 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 138.5,
-      "odds": -108,
+      "odds": -110,
       "proj": 7.8,
       "total": 133.0,
       "p": 0.5525,
-      "edge": 6.0,
+      "edge": 5.68,
       "stake": 0.0,
       "notes": "",
       "best_line": 138.5,
@@ -163,18 +163,11 @@
           "ev": 0.0788
         },
         {
-          "book": "theScore Bet",
+          "book": "Kalshi",
           "line": 138.5,
-          "odds": -105,
+          "odds": -107,
           "prob": 0.5525,
-          "ev": 0.0788
-        },
-        {
-          "book": "BetMGM",
-          "line": 138.5,
-          "odds": -105,
-          "prob": 0.5525,
-          "ev": 0.0788
+          "ev": 0.0689
         },
         {
           "book": "BetRivers",
@@ -191,6 +184,20 @@
           "ev": 0.0641
         },
         {
+          "book": "theScore Bet",
+          "line": 138.5,
+          "odds": -110,
+          "prob": 0.5525,
+          "ev": 0.0548
+        },
+        {
+          "book": "BetMGM",
+          "line": 138.5,
+          "odds": -110,
+          "prob": 0.5525,
+          "ev": 0.0548
+        },
+        {
           "book": "Hard Rock",
           "line": 138.5,
           "odds": -110,
@@ -203,13 +210,6 @@
           "odds": -111,
           "prob": 0.5525,
           "ev": 0.0503
-        },
-        {
-          "book": "Kalshi",
-          "line": 138.5,
-          "odds": -112,
-          "prob": 0.5525,
-          "ev": 0.0459
         }
       ],
       "similar": {
@@ -230,15 +230,15 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 146.5,
-      "odds": -110,
+      "odds": -113,
       "proj": -2.6,
       "total": 140.4,
       "p": 0.5577,
-      "edge": 5.77,
+      "edge": 5.12,
       "stake": 0.0,
       "notes": "Eastern Kentucky Colonels: Drae Vasser (missed 1); UT Martin Skyhawks: Davi Remagen (missed 1), Vladimir Khryapa (missed 4), Filip Petkovski (missed 1)",
-      "best_line": 147.5,
-      "best_odds": -105,
+      "best_line": 146.5,
+      "best_odds": -110,
       "book": "FanDuel",
       "agree": false,
       "play_to": 144.0,
@@ -250,31 +250,10 @@
       "quotes": [
         {
           "book": "FanDuel",
-          "line": 147.5,
-          "odds": -105,
-          "prob": 0.5671,
-          "ev": 0.1072
-        },
-        {
-          "book": "theScore Bet",
-          "line": 147.5,
+          "line": 146.5,
           "odds": -110,
-          "prob": 0.5671,
-          "ev": 0.0826
-        },
-        {
-          "book": "Kalshi",
-          "line": 146.5,
-          "odds": -107,
           "prob": 0.5577,
-          "ev": 0.0789
-        },
-        {
-          "book": "DraftKings",
-          "line": 146.5,
-          "odds": -107,
-          "prob": 0.5577,
-          "ev": 0.0789
+          "ev": 0.0647
         },
         {
           "book": "Hard Rock",
@@ -284,25 +263,46 @@
           "ev": 0.0647
         },
         {
-          "book": "BetMGM",
-          "line": 147.5,
-          "odds": -115,
-          "prob": 0.5671,
-          "ev": 0.0602
-        },
-        {
-          "book": "BetRivers",
-          "line": 146.5,
-          "odds": -113,
-          "prob": 0.5577,
-          "ev": 0.0513
-        },
-        {
           "book": "Bally Bet",
           "line": 146.5,
           "odds": -113,
           "prob": 0.5577,
           "ev": 0.0513
+        },
+        {
+          "book": "BetRivers",
+          "line": 146.5,
+          "odds": -114,
+          "prob": 0.5577,
+          "ev": 0.0469
+        },
+        {
+          "book": "Kalshi",
+          "line": 146.5,
+          "odds": -116,
+          "prob": 0.5577,
+          "ev": 0.0385
+        },
+        {
+          "book": "DraftKings",
+          "line": 145.5,
+          "odds": -112,
+          "prob": 0.5483,
+          "ev": 0.0379
+        },
+        {
+          "book": "theScore Bet",
+          "line": 145.5,
+          "odds": -115,
+          "prob": 0.5483,
+          "ev": 0.0251
+        },
+        {
+          "book": "BetMGM",
+          "line": 145.5,
+          "odds": -115,
+          "prob": 0.5483,
+          "ev": 0.0251
         }
       ],
       "similar": {
@@ -330,9 +330,9 @@
       "edge": 4.01,
       "stake": 0.0,
       "notes": "Valparaiso Beacons: Sader Servilus (missed 4), Dylan Moles (missed 3)",
-      "best_line": 141.5,
-      "best_odds": -110,
-      "book": "FanDuel",
+      "best_line": 140.5,
+      "best_odds": -105,
+      "book": "Hard Rock",
       "agree": false,
       "play_to": 141.0,
       "tracking": true,
@@ -341,6 +341,13 @@
       "gap": 4.23,
       "best": false,
       "quotes": [
+        {
+          "book": "Hard Rock",
+          "line": 140.5,
+          "odds": -105,
+          "prob": 0.5307,
+          "ev": 0.0361
+        },
         {
           "book": "FanDuel",
           "line": 141.5,
@@ -370,32 +377,25 @@
           "ev": 0.0312
         },
         {
+          "book": "Bally Bet",
+          "line": 140.5,
+          "odds": -107,
+          "prob": 0.5307,
+          "ev": 0.0266
+        },
+        {
+          "book": "BetRivers",
+          "line": 140.5,
+          "odds": -107,
+          "prob": 0.5307,
+          "ev": 0.0266
+        },
+        {
           "book": "Kalshi",
           "line": 141.5,
           "odds": -112,
           "prob": 0.5401,
           "ev": 0.0224
-        },
-        {
-          "book": "Bally Bet",
-          "line": 140.5,
-          "odds": -108,
-          "prob": 0.5307,
-          "ev": 0.022
-        },
-        {
-          "book": "BetRivers",
-          "line": 140.5,
-          "odds": -108,
-          "prob": 0.5307,
-          "ev": 0.022
-        },
-        {
-          "book": "Hard Rock",
-          "line": 140.5,
-          "odds": -110,
-          "prob": 0.5307,
-          "ev": 0.0131
         }
       ],
       "similar": {
@@ -416,7 +416,7 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 147.5,
-      "odds": -112,
+      "odds": -110,
       "proj": 24.3,
       "total": 143.0,
       "p": 0.5426,
@@ -424,8 +424,8 @@
       "stake": 0.0,
       "notes": "Monmouth Hawks: Stephen Osei (missed 1)",
       "best_line": 146.5,
-      "best_odds": -105,
-      "book": "FanDuel",
+      "best_odds": 100,
+      "book": "theScore Bet",
       "agree": false,
       "play_to": 147.0,
       "tracking": true,
@@ -435,6 +435,13 @@
       "best": false,
       "quotes": [
         {
+          "book": "theScore Bet",
+          "line": 146.5,
+          "odds": 100,
+          "prob": 0.5331,
+          "ev": 0.0663
+        },
+        {
           "book": "FanDuel",
           "line": 146.5,
           "odds": -105,
@@ -442,11 +449,11 @@
           "ev": 0.0409
         },
         {
-          "book": "theScore Bet",
-          "line": 147.5,
-          "odds": -110,
-          "prob": 0.5426,
-          "ev": 0.0358
+          "book": "BetMGM",
+          "line": 146.5,
+          "odds": -105,
+          "prob": 0.5331,
+          "ev": 0.0409
         },
         {
           "book": "Hard Rock",
@@ -463,21 +470,14 @@
           "ev": 0.0314
         },
         {
-          "book": "BetRivers",
-          "line": 147.5,
-          "odds": -112,
-          "prob": 0.5426,
-          "ev": 0.027
-        },
-        {
           "book": "Bally Bet",
           "line": 147.5,
-          "odds": -112,
+          "odds": -113,
           "prob": 0.5426,
-          "ev": 0.027
+          "ev": 0.0227
         },
         {
-          "book": "BetMGM",
+          "book": "BetRivers",
           "line": 147.5,
           "odds": -115,
           "prob": 0.5426,
@@ -508,80 +508,80 @@
       "mkt": "SPREAD",
       "side": "Davidson Wildcats",
       "side_code": "HOME",
-      "line": -14.5,
-      "odds": -110,
+      "line": -13.5,
+      "odds": -118,
       "proj": 21.4,
       "total": 136.8,
-      "p": 0.5906,
-      "edge": 9.06,
+      "p": 0.6035,
+      "edge": 8.86,
       "stake": 0.0,
       "notes": "Dartmouth Big Green: CJ Aldrich III (missed 2), Jake Pollack (missed 2)",
       "best_line": -14.5,
-      "best_odds": -109,
-      "book": "DraftKings",
+      "best_odds": -103,
+      "book": "Kalshi",
       "agree": false,
       "play_to": -17.0,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 6.87,
+      "gap": 7.87,
       "best": false,
       "quotes": [
         {
-          "book": "DraftKings",
+          "book": "Kalshi",
           "line": -14.5,
-          "odds": -109,
+          "odds": -103,
           "prob": 0.5906,
-          "ev": 0.1325
-        },
-        {
-          "book": "FanDuel",
-          "line": -14.5,
-          "odds": -110,
-          "prob": 0.5906,
-          "ev": 0.1276
+          "ev": 0.164
         },
         {
           "book": "theScore Bet",
-          "line": -14.5,
-          "odds": -110,
-          "prob": 0.5906,
-          "ev": 0.1276
-        },
-        {
-          "book": "BetMGM",
-          "line": -14.5,
-          "odds": -110,
-          "prob": 0.5906,
-          "ev": 0.1276
+          "line": -13.5,
+          "odds": -115,
+          "prob": 0.6035,
+          "ev": 0.1283
         },
         {
           "book": "Hard Rock",
-          "line": -14.5,
-          "odds": -110,
-          "prob": 0.5906,
-          "ev": 0.1276
-        },
-        {
-          "book": "Kalshi",
-          "line": -14.5,
-          "odds": -112,
-          "prob": 0.5906,
-          "ev": 0.118
-        },
-        {
-          "book": "BetRivers",
-          "line": -14.5,
-          "odds": -112,
-          "prob": 0.5906,
-          "ev": 0.118
+          "line": -13.5,
+          "odds": -115,
+          "prob": 0.6035,
+          "ev": 0.1283
         },
         {
           "book": "Bally Bet",
-          "line": -14.5,
-          "odds": -112,
-          "prob": 0.5906,
-          "ev": 0.118
+          "line": -13.5,
+          "odds": -117,
+          "prob": 0.6035,
+          "ev": 0.1194
+        },
+        {
+          "book": "DraftKings",
+          "line": -13.5,
+          "odds": -118,
+          "prob": 0.6035,
+          "ev": 0.115
+        },
+        {
+          "book": "BetMGM",
+          "line": -13.5,
+          "odds": -118,
+          "prob": 0.6035,
+          "ev": 0.115
+        },
+        {
+          "book": "FanDuel",
+          "line": -13.5,
+          "odds": -120,
+          "prob": 0.6035,
+          "ev": 0.1065
+        },
+        {
+          "book": "BetRivers",
+          "line": -13.5,
+          "odds": -120,
+          "prob": 0.6035,
+          "ev": 0.1065
         }
       ],
       "similar": {
@@ -606,12 +606,12 @@
       "proj": 21.4,
       "total": 136.8,
       "p": 0.5352,
-      "edge": 3.73,
+      "edge": 3.52,
       "stake": 0.0,
       "notes": "Dartmouth Big Green: CJ Aldrich III (missed 2), Jake Pollack (missed 2)",
-      "best_line": 140.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
+      "best_line": 139.5,
+      "best_odds": -103,
+      "book": "Kalshi",
       "agree": false,
       "play_to": 140.5,
       "tracking": true,
@@ -621,11 +621,11 @@
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": 140.5,
-          "odds": -105,
-          "prob": 0.5352,
-          "ev": 0.0449
+          "book": "Kalshi",
+          "line": 139.5,
+          "odds": -103,
+          "prob": 0.5257,
+          "ev": 0.0361
         },
         {
           "book": "DraftKings",
@@ -642,21 +642,14 @@
           "ev": 0.0217
         },
         {
+          "book": "theScore Bet",
+          "line": 140.5,
+          "odds": -110,
+          "prob": 0.5352,
+          "ev": 0.0217
+        },
+        {
           "book": "BetMGM",
-          "line": 140.5,
-          "odds": -110,
-          "prob": 0.5352,
-          "ev": 0.0217
-        },
-        {
-          "book": "BetRivers",
-          "line": 140.5,
-          "odds": -110,
-          "prob": 0.5352,
-          "ev": 0.0217
-        },
-        {
-          "book": "Bally Bet",
           "line": 140.5,
           "odds": -110,
           "prob": 0.5352,
@@ -670,11 +663,18 @@
           "ev": 0.0217
         },
         {
-          "book": "Kalshi",
-          "line": 141.5,
-          "odds": -121,
-          "prob": 0.5446,
-          "ev": -0.0053
+          "book": "Bally Bet",
+          "line": 140.5,
+          "odds": -113,
+          "prob": 0.5352,
+          "ev": 0.0088
+        },
+        {
+          "book": "BetRivers",
+          "line": 140.5,
+          "odds": -114,
+          "prob": 0.5352,
+          "ev": 0.0046
         }
       ],
       "similar": {
@@ -695,15 +695,15 @@
       "side": "Delaware Blue Hens",
       "side_code": "HOME",
       "line": -6.5,
-      "odds": -115,
+      "odds": -110,
       "proj": 12.4,
       "total": 136.5,
       "p": 0.5779,
-      "edge": 7.05,
+      "edge": 7.79,
       "stake": 0.0,
       "notes": "Delaware Blue Hens: Chuck Bailey III (missed 2), Mason Ellison (missed 1); Bucknell Bison: Kyle Marshall (missed 2)",
       "best_line": -8.5,
-      "best_odds": 124,
+      "best_odds": 134,
       "book": "Kalshi",
       "agree": false,
       "play_to": -8.0,
@@ -716,12 +716,33 @@
         {
           "book": "Kalshi",
           "line": -8.5,
-          "odds": 124,
+          "odds": 134,
           "prob": 0.5516,
-          "ev": 0.2357
+          "ev": 0.2909
+        },
+        {
+          "book": "theScore Bet",
+          "line": -6.5,
+          "odds": 100,
+          "prob": 0.5779,
+          "ev": 0.1558
         },
         {
           "book": "DraftKings",
+          "line": -6.5,
+          "odds": -106,
+          "prob": 0.5779,
+          "ev": 0.1231
+        },
+        {
+          "book": "BetMGM",
+          "line": -6.5,
+          "odds": -110,
+          "prob": 0.5779,
+          "ev": 0.1032
+        },
+        {
+          "book": "FanDuel",
           "line": -6.5,
           "odds": -110,
           "prob": 0.5779,
@@ -742,32 +763,11 @@
           "ev": 0.0848
         },
         {
-          "book": "theScore Bet",
-          "line": -6.5,
-          "odds": -115,
-          "prob": 0.5779,
-          "ev": 0.0804
-        },
-        {
-          "book": "BetMGM",
-          "line": -6.5,
-          "odds": -115,
-          "prob": 0.5779,
-          "ev": 0.0804
-        },
-        {
           "book": "Hard Rock",
           "line": -6.5,
           "odds": -115,
           "prob": 0.5779,
           "ev": 0.0804
-        },
-        {
-          "book": "FanDuel",
-          "line": -6.5,
-          "odds": -120,
-          "prob": 0.5779,
-          "ev": 0.0595
         }
       ],
       "similar": {
@@ -814,20 +814,6 @@
           "ev": 0.0958
         },
         {
-          "book": "theScore Bet",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.544,
-          "ev": 0.0385
-        },
-        {
-          "book": "DraftKings",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.544,
-          "ev": 0.0385
-        },
-        {
           "book": "BetMGM",
           "line": 145.5,
           "odds": -110,
@@ -842,18 +828,11 @@
           "ev": 0.0385
         },
         {
-          "book": "BetRivers",
-          "line": 144.5,
-          "odds": -109,
-          "prob": 0.5345,
-          "ev": 0.0249
-        },
-        {
           "book": "Bally Bet",
           "line": 144.5,
-          "odds": -109,
+          "odds": -110,
           "prob": 0.5345,
-          "ev": 0.0249
+          "ev": 0.0205
         },
         {
           "book": "Hard Rock",
@@ -861,6 +840,27 @@
           "odds": -110,
           "prob": 0.5345,
           "ev": 0.0205
+        },
+        {
+          "book": "theScore Bet",
+          "line": 145.5,
+          "odds": -115,
+          "prob": 0.544,
+          "ev": 0.017
+        },
+        {
+          "book": "DraftKings",
+          "line": 145.5,
+          "odds": -115,
+          "prob": 0.544,
+          "ev": 0.017
+        },
+        {
+          "book": "BetRivers",
+          "line": 144.5,
+          "odds": -112,
+          "prob": 0.5345,
+          "ev": 0.0118
         }
       ],
       "similar": {
@@ -880,38 +880,59 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 161.5,
-      "odds": -110,
+      "line": 162.5,
+      "odds": -109,
       "proj": 17.2,
       "total": 152.4,
-      "p": 0.5854,
-      "edge": 8.54,
+      "p": 0.5947,
+      "edge": 9.79,
       "stake": 0.0,
       "notes": "UL Monroe Warhawks: Robert Cowherd (missed 1)",
-      "best_line": 161.5,
-      "best_odds": -107,
-      "book": "Kalshi",
+      "best_line": 163.5,
+      "best_odds": -108,
+      "book": "DraftKings",
       "agree": false,
       "play_to": 156.0,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Over 5 pts off the market",
-      "gap": 9.06,
+      "gap": 10.06,
       "best": false,
       "quotes": [
         {
-          "book": "Kalshi",
-          "line": 161.5,
-          "odds": -107,
-          "prob": 0.5854,
-          "ev": 0.1325
+          "book": "DraftKings",
+          "line": 163.5,
+          "odds": -108,
+          "prob": 0.6039,
+          "ev": 0.163
         },
         {
-          "book": "BetRivers",
+          "book": "BetMGM",
+          "line": 162.5,
+          "odds": -105,
+          "prob": 0.5947,
+          "ev": 0.161
+        },
+        {
+          "book": "Kalshi",
           "line": 161.5,
-          "odds": -108,
+          "odds": -103,
           "prob": 0.5854,
-          "ev": 0.1275
+          "ev": 0.1538
+        },
+        {
+          "book": "theScore Bet",
+          "line": 163.5,
+          "odds": -110,
+          "prob": 0.6039,
+          "ev": 0.1528
+        },
+        {
+          "book": "FanDuel",
+          "line": 162.5,
+          "odds": -110,
+          "prob": 0.5947,
+          "ev": 0.1353
         },
         {
           "book": "Bally Bet",
@@ -921,18 +942,11 @@
           "ev": 0.1275
         },
         {
-          "book": "DraftKings",
-          "line": 162.5,
-          "odds": -112,
-          "prob": 0.5947,
-          "ev": 0.1256
-        },
-        {
-          "book": "FanDuel",
+          "book": "BetRivers",
           "line": 161.5,
-          "odds": -110,
+          "odds": -109,
           "prob": 0.5854,
-          "ev": 0.1176
+          "ev": 0.1225
         },
         {
           "book": "Hard Rock",
@@ -940,20 +954,6 @@
           "odds": -110,
           "prob": 0.5854,
           "ev": 0.1176
-        },
-        {
-          "book": "BetMGM",
-          "line": 162.5,
-          "odds": -115,
-          "prob": 0.5947,
-          "ev": 0.1118
-        },
-        {
-          "book": "theScore Bet",
-          "line": 162.5,
-          "odds": -120,
-          "prob": 0.5947,
-          "ev": 0.0902
         }
       ],
       "similar": {
@@ -974,15 +974,15 @@
       "side": "American University Eagles",
       "side_code": "AWAY",
       "line": 18.5,
-      "odds": -110,
+      "odds": -115,
       "proj": 13.7,
       "total": 144.9,
       "p": 0.5632,
-      "edge": 6.53,
+      "edge": 5.35,
       "stake": 0.0,
       "notes": "",
       "best_line": 18.5,
-      "best_odds": -102,
+      "best_odds": -105,
       "book": "BetMGM",
       "agree": false,
       "play_to": 18.0,
@@ -995,23 +995,16 @@
         {
           "book": "BetMGM",
           "line": 18.5,
-          "odds": -102,
-          "prob": 0.5632,
-          "ev": 0.1153
-        },
-        {
-          "book": "DraftKings",
-          "line": 18.5,
           "odds": -105,
           "prob": 0.5632,
           "ev": 0.0995
         },
         {
-          "book": "theScore Bet",
+          "book": "DraftKings",
           "line": 18.5,
-          "odds": -110,
+          "odds": -106,
           "prob": 0.5632,
-          "ev": 0.0751
+          "ev": 0.0945
         },
         {
           "book": "FanDuel",
@@ -1021,25 +1014,32 @@
           "ev": 0.0751
         },
         {
-          "book": "Bally Bet",
+          "book": "theScore Bet",
           "line": 18.5,
-          "odds": -110,
+          "odds": -115,
           "prob": 0.5632,
-          "ev": 0.0751
+          "ev": 0.0529
         },
         {
-          "book": "BetRivers",
+          "book": "Bally Bet",
           "line": 18.5,
-          "odds": -110,
+          "odds": -115,
           "prob": 0.5632,
-          "ev": 0.0751
+          "ev": 0.0529
         },
         {
           "book": "Hard Rock",
           "line": 18.5,
-          "odds": -110,
+          "odds": -115,
           "prob": 0.5632,
-          "ev": 0.0751
+          "ev": 0.0529
+        },
+        {
+          "book": "BetRivers",
+          "line": 18.5,
+          "odds": -117,
+          "prob": 0.5632,
+          "ev": 0.0445
         },
         {
           "book": "Kalshi",
@@ -1075,7 +1075,7 @@
       "stake": 0.0,
       "notes": "Kent State Golden Flashes: Quinn Woidke (missed 4)",
       "best_line": 146.5,
-      "best_odds": 101,
+      "best_odds": -103,
       "book": "Kalshi",
       "agree": false,
       "play_to": 146.5,
@@ -1088,9 +1088,16 @@
         {
           "book": "Kalshi",
           "line": 146.5,
-          "odds": 101,
+          "odds": -103,
           "prob": 0.5359,
-          "ev": 0.0772
+          "ev": 0.0562
+        },
+        {
+          "book": "BetMGM",
+          "line": 146.5,
+          "odds": -105,
+          "prob": 0.5359,
+          "ev": 0.0463
         },
         {
           "book": "DraftKings",
@@ -1114,13 +1121,6 @@
           "ev": 0.0231
         },
         {
-          "book": "BetRivers",
-          "line": 146.5,
-          "odds": -110,
-          "prob": 0.5359,
-          "ev": 0.0231
-        },
-        {
           "book": "Hard Rock",
           "line": 146.5,
           "odds": -110,
@@ -1135,11 +1135,11 @@
           "ev": 0.0196
         },
         {
-          "book": "BetMGM",
-          "line": 145.5,
-          "odds": -115,
-          "prob": 0.5454,
-          "ev": 0.0196
+          "book": "BetRivers",
+          "line": 146.5,
+          "odds": -112,
+          "prob": 0.5359,
+          "ev": 0.0144
         }
       ],
       "similar": {
@@ -1169,7 +1169,7 @@
       "notes": "Samford Bulldogs: Isaiah Campbell-Finch (missed 2), Ty Davis (missed 1)",
       "best_line": 158.5,
       "best_odds": -105,
-      "book": "theScore Bet",
+      "book": "BetMGM",
       "agree": false,
       "play_to": 158.5,
       "tracking": true,
@@ -1179,7 +1179,7 @@
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
+          "book": "BetMGM",
           "line": 158.5,
           "odds": -105,
           "prob": 0.5335,
@@ -1207,18 +1207,18 @@
           "ev": 0.0184
         },
         {
-          "book": "BetMGM",
+          "book": "Hard Rock",
           "line": 158.5,
           "odds": -110,
           "prob": 0.5335,
           "ev": 0.0184
         },
         {
-          "book": "Hard Rock",
-          "line": 158.5,
-          "odds": -110,
-          "prob": 0.5335,
-          "ev": 0.0184
+          "book": "theScore Bet",
+          "line": 159.5,
+          "odds": -115,
+          "prob": 0.5429,
+          "ev": 0.015
         },
         {
           "book": "Bally Bet",
@@ -1242,6 +1242,92 @@
         "units": -19.2,
         "score": 0.485,
         "match": "Nov-Dec, 3-4 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401928469",
+      "start": "2026-12-03T01:00Z",
+      "home": "Texas State Bobcats",
+      "away": "Louisiana Tech Bulldogs",
+      "mkt": "SPREAD",
+      "side": "Texas State Bobcats",
+      "side_code": "HOME",
+      "line": -10.5,
+      "odds": -115,
+      "proj": 15.5,
+      "total": 138.1,
+      "p": 0.5659,
+      "edge": 5.51,
+      "stake": 0.0,
+      "notes": "Louisiana Tech Bulldogs: Deven Bates (missed 1)",
+      "best_line": -11.5,
+      "best_odds": -108,
+      "book": "Bally Bet",
+      "agree": false,
+      "play_to": -11.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.98,
+      "best": false,
+      "quotes": [
+        {
+          "book": "Bally Bet",
+          "line": -11.5,
+          "odds": -108,
+          "prob": 0.5528,
+          "ev": 0.0646
+        },
+        {
+          "book": "BetRivers",
+          "line": -11.5,
+          "odds": -108,
+          "prob": 0.5528,
+          "ev": 0.0646
+        },
+        {
+          "book": "theScore Bet",
+          "line": -10.5,
+          "odds": -115,
+          "prob": 0.5659,
+          "ev": 0.058
+        },
+        {
+          "book": "BetMGM",
+          "line": -10.5,
+          "odds": -115,
+          "prob": 0.5659,
+          "ev": 0.058
+        },
+        {
+          "book": "Hard Rock",
+          "line": -11.5,
+          "odds": -110,
+          "prob": 0.5528,
+          "ev": 0.0553
+        },
+        {
+          "book": "DraftKings",
+          "line": -10.5,
+          "odds": -117,
+          "prob": 0.5659,
+          "ev": 0.0496
+        },
+        {
+          "book": "FanDuel",
+          "line": -10.5,
+          "odds": -120,
+          "prob": 0.5659,
+          "ev": 0.0375
+        }
+      ],
+      "similar": {
+        "w": 19,
+        "l": 29,
+        "pct": 0.396,
+        "units": -12.9,
+        "score": 0.449,
+        "match": "Nov-Dec, 4-5 pt gap, 5-15 spreads, favorites"
       }
     },
     {
@@ -1286,25 +1372,25 @@
           "ev": 0.0803
         },
         {
-          "book": "DraftKings",
-          "line": 154.5,
-          "odds": -106,
-          "prob": 0.5533,
-          "ev": 0.0753
-        },
-        {
-          "book": "theScore Bet",
-          "line": 155.5,
-          "odds": -110,
-          "prob": 0.5627,
-          "ev": 0.0743
-        },
-        {
           "book": "Kalshi",
           "line": 154.5,
           "odds": -107,
           "prob": 0.5533,
           "ev": 0.0704
+        },
+        {
+          "book": "theScore Bet",
+          "line": 155.5,
+          "odds": -115,
+          "prob": 0.5627,
+          "ev": 0.052
+        },
+        {
+          "book": "DraftKings",
+          "line": 155.5,
+          "odds": -116,
+          "prob": 0.5627,
+          "ev": 0.0478
         },
         {
           "book": "Bally Bet",
@@ -1345,32 +1431,25 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 148.5,
-      "odds": -115,
+      "line": 147.5,
+      "odds": -110,
       "proj": 14.3,
       "total": 143.1,
-      "p": 0.5508,
-      "edge": 4.0,
+      "p": 0.5414,
+      "edge": 4.14,
       "stake": 0.0,
       "notes": "Austin Peay Governors: Alex Davis (missed 2)",
       "best_line": 147.5,
-      "best_odds": -103,
-      "book": "Kalshi",
+      "best_odds": -105,
+      "book": "FanDuel",
       "agree": false,
       "play_to": 147.0,
       "tracking": true,
       "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.37,
+      "reason": "Tracking only",
+      "gap": 4.37,
       "best": false,
       "quotes": [
-        {
-          "book": "Kalshi",
-          "line": 147.5,
-          "odds": -103,
-          "prob": 0.5414,
-          "ev": 0.0671
-        },
         {
           "book": "FanDuel",
           "line": 147.5,
@@ -1379,141 +1458,62 @@
           "ev": 0.057
         },
         {
-          "book": "DraftKings",
-          "line": 148.5,
-          "odds": -110,
-          "prob": 0.5508,
-          "ev": 0.0516
-        },
-        {
-          "book": "theScore Bet",
-          "line": 148.5,
-          "odds": -115,
-          "prob": 0.5508,
-          "ev": 0.0298
-        },
-        {
           "book": "BetMGM",
-          "line": 148.5,
-          "odds": -115,
-          "prob": 0.5508,
-          "ev": 0.0298
-        },
-        {
-          "book": "Bally Bet",
-          "line": 148.5,
-          "odds": -120,
-          "prob": 0.5508,
-          "ev": 0.0099
-        },
-        {
-          "book": "BetRivers",
-          "line": 148.5,
-          "odds": -120,
-          "prob": 0.5508,
-          "ev": 0.0099
-        },
-        {
-          "book": "Hard Rock",
-          "line": 148.5,
-          "odds": -120,
-          "prob": 0.5508,
-          "ev": 0.0099
-        }
-      ],
-      "similar": {
-        "w": 116,
-        "l": 131,
-        "pct": 0.47,
-        "units": -28.1,
-        "score": 0.4747,
-        "match": "Nov-Dec, 5-7 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401906763",
-      "start": "2026-12-03T02:15Z",
-      "home": "Miami Hurricanes",
-      "away": "Alabama Crimson Tide",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 170.5,
-      "odds": -110,
-      "proj": 7.6,
-      "total": 166.9,
-      "p": 0.5342,
-      "edge": 3.74,
-      "stake": 0.0,
-      "notes": "Miami Hurricanes: Caleb Gaskins (missed 2); Alabama Crimson Tide: Tarris Bouie (missed 3), London Jemison (missed 1)",
-      "best_line": 169.5,
-      "best_odds": -105,
-      "book": "BetMGM",
-      "agree": false,
-      "play_to": 170.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 3.6,
-      "best": false,
-      "quotes": [
-        {
-          "book": "BetMGM",
-          "line": 169.5,
+          "line": 147.5,
           "odds": -105,
-          "prob": 0.5247,
-          "ev": 0.0245
+          "prob": 0.5414,
+          "ev": 0.057
         },
         {
-          "book": "theScore Bet",
-          "line": 170.5,
-          "odds": -110,
-          "prob": 0.5342,
-          "ev": 0.0198
-        },
-        {
-          "book": "BetRivers",
-          "line": 170.5,
-          "odds": -110,
-          "prob": 0.5342,
-          "ev": 0.0198
-        },
-        {
-          "book": "Bally Bet",
-          "line": 170.5,
-          "odds": -110,
-          "prob": 0.5342,
-          "ev": 0.0198
-        },
-        {
-          "book": "Hard Rock",
-          "line": 170.5,
-          "odds": -110,
-          "prob": 0.5342,
-          "ev": 0.0198
+          "book": "Kalshi",
+          "line": 147.5,
+          "odds": -107,
+          "prob": 0.5414,
+          "ev": 0.0474
         },
         {
           "book": "DraftKings",
-          "line": 169.5,
-          "odds": -106,
-          "prob": 0.5247,
-          "ev": 0.0197
+          "line": 147.5,
+          "odds": -107,
+          "prob": 0.5414,
+          "ev": 0.0474
         },
         {
-          "book": "FanDuel",
-          "line": 169.5,
+          "book": "theScore Bet",
+          "line": 147.5,
           "odds": -110,
-          "prob": 0.5247,
-          "ev": 0.0017
+          "prob": 0.5414,
+          "ev": 0.0336
+        },
+        {
+          "book": "Bally Bet",
+          "line": 148.5,
+          "odds": -120,
+          "prob": 0.5508,
+          "ev": 0.0099
+        },
+        {
+          "book": "BetRivers",
+          "line": 148.5,
+          "odds": -120,
+          "prob": 0.5508,
+          "ev": 0.0099
+        },
+        {
+          "book": "Hard Rock",
+          "line": 148.5,
+          "odds": -120,
+          "prob": 0.5508,
+          "ev": 0.0099
         }
       ],
       "similar": {
-        "w": 104,
-        "l": 112,
-        "pct": 0.481,
-        "units": -19.2,
-        "score": 0.485,
-        "match": "Nov-Dec, 3-4 pt gap, unders"
+        "w": 105,
+        "l": 87,
+        "pct": 0.547,
+        "units": 9.3,
+        "score": 0.5372,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
       }
     },
     {
@@ -1533,8 +1533,8 @@
       "stake": 0.0,
       "notes": "California Golden Bears: Mantas Kocanas (missed 1)",
       "best_line": -1.5,
-      "best_odds": 109,
-      "book": "DraftKings",
+      "best_odds": 105,
+      "book": "Kalshi",
       "agree": true,
       "play_to": -0.5,
       "tracking": true,
@@ -1544,11 +1544,11 @@
       "best": false,
       "quotes": [
         {
-          "book": "DraftKings",
+          "book": "Kalshi",
           "line": -1.5,
-          "odds": 109,
+          "odds": 105,
           "prob": 0.5447,
-          "ev": 0.1383
+          "ev": 0.1165
         },
         {
           "book": "FanDuel",
@@ -1559,17 +1559,17 @@
         },
         {
           "book": "BetMGM",
-          "line": 1.5,
-          "odds": -118,
-          "prob": 0.584,
-          "ev": 0.0789
+          "line": -1.5,
+          "odds": -102,
+          "prob": 0.5447,
+          "ev": 0.0786
         },
         {
-          "book": "Kalshi",
-          "line": -1.5,
-          "odds": -103,
-          "prob": 0.5447,
-          "ev": 0.0734
+          "book": "DraftKings",
+          "line": 1.5,
+          "odds": -128,
+          "prob": 0.584,
+          "ev": 0.0403
         },
         {
           "book": "theScore Bet",
@@ -1651,13 +1651,6 @@
           "ev": 0.0814
         },
         {
-          "book": "BetMGM",
-          "line": 1.5,
-          "odds": -110,
-          "prob": 0.5665,
-          "ev": 0.0814
-        },
-        {
           "book": "Bally Bet",
           "line": 0.5,
           "odds": -106,
@@ -1673,6 +1666,13 @@
         },
         {
           "book": "FanDuel",
+          "line": 1.5,
+          "odds": -115,
+          "prob": 0.5665,
+          "ev": 0.059
+        },
+        {
+          "book": "BetMGM",
           "line": 1.5,
           "odds": -115,
           "prob": 0.5665,
@@ -1751,6 +1751,13 @@
           "ev": 0.0191
         },
         {
+          "book": "Kalshi",
+          "line": 159.5,
+          "odds": -107,
+          "prob": 0.5266,
+          "ev": 0.0188
+        },
+        {
           "book": "BetRivers",
           "line": 160.5,
           "odds": -113,
@@ -1770,13 +1777,6 @@
           "odds": -115,
           "prob": 0.5361,
           "ev": 0.0023
-        },
-        {
-          "book": "Kalshi",
-          "line": 160.5,
-          "odds": -116,
-          "prob": 0.5361,
-          "ev": -0.0017
         }
       ],
       "similar": {
@@ -1786,92 +1786,6 @@
         "units": -19.2,
         "score": 0.485,
         "match": "Nov-Dec, 3-4 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401925842",
-      "start": "2026-12-02T23:30Z",
-      "home": "Stony Brook Seawolves",
-      "away": "Maryland Eastern Shore Hawks",
-      "mkt": "SPREAD",
-      "side": "Maryland Eastern Shore Hawks",
-      "side_code": "AWAY",
-      "line": 19.5,
-      "odds": -111,
-      "proj": 14.6,
-      "total": 129.1,
-      "p": 0.5643,
-      "edge": 6.32,
-      "stake": 0.0,
-      "notes": "",
-      "best_line": 19.5,
-      "best_odds": -107,
-      "book": "BetRivers",
-      "agree": false,
-      "play_to": 19.0,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.85,
-      "best": false,
-      "quotes": [
-        {
-          "book": "BetRivers",
-          "line": 19.5,
-          "odds": -107,
-          "prob": 0.5643,
-          "ev": 0.0916
-        },
-        {
-          "book": "Bally Bet",
-          "line": 19.5,
-          "odds": -107,
-          "prob": 0.5643,
-          "ev": 0.0916
-        },
-        {
-          "book": "FanDuel",
-          "line": 18.5,
-          "odds": -102,
-          "prob": 0.5511,
-          "ev": 0.0914
-        },
-        {
-          "book": "DraftKings",
-          "line": 19.5,
-          "odds": -115,
-          "prob": 0.5643,
-          "ev": 0.0549
-        },
-        {
-          "book": "BetMGM",
-          "line": 19.5,
-          "odds": -118,
-          "prob": 0.5643,
-          "ev": 0.0425
-        },
-        {
-          "book": "theScore Bet",
-          "line": 19.5,
-          "odds": -120,
-          "prob": 0.5643,
-          "ev": 0.0345
-        },
-        {
-          "book": "Kalshi",
-          "line": 19.5,
-          "odds": -131,
-          "prob": 0.5643,
-          "ev": -0.005
-        }
-      ],
-      "similar": {
-        "w": 20,
-        "l": 25,
-        "pct": 0.444,
-        "units": -7.5,
-        "score": 0.4737,
-        "match": "Nov-Dec, 4-5 pt gap, 15+ spreads, underdogs"
       }
     }
   ],
@@ -2319,6 +2233,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-02T10:48+00:00",
+  "results_updated_at": "2026-12-02T13:54+00:00",
   "void_days": []
 }

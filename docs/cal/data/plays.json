@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:48+00:00",
+  "updated_at": "2026-12-02T13:54+00:00",
   "mode": "live",
   "model2_source": "KenPom (362 teams)",
   "hca": 3.0,
@@ -9,18 +9,18 @@
   },
   "record": {
     "ATS": {
-      "w": 170,
-      "l": 176,
+      "w": 174,
+      "l": 181,
       "p": 1,
-      "units": -23.6,
-      "pending": 9
+      "units": -25.1,
+      "pending": 14
     },
     "TOTAL": {
       "w": 68,
-      "l": 47,
+      "l": 49,
       "p": 0,
-      "units": 16.3,
-      "pending": 2
+      "units": 14.1,
+      "pending": 5
     }
   },
   "games": [
@@ -56,20 +56,20 @@
       "start": "2026-12-02T23:00Z",
       "home": "New Hampshire Wildcats",
       "away": "Harvard Crimson",
-      "line": 3.5,
-      "total_line": 132.5,
+      "line": 5.5,
+      "total_line": 131.5,
       "m1": {
         "away": 62.5,
         "home": 65.9,
-        "ats": 6.9,
-        "tot": -4.1
+        "ats": 8.9,
+        "tot": -3.1
       },
       "m2": {
         "away": 69.6,
         "home": 68.8,
-        "ats": 2.6,
-        "tot": 5.9,
-        "tot_adj": -1.5
+        "ats": 4.6,
+        "tot": 6.9,
+        "tot_adj": -0.5
       },
       "ats_play": "",
       "ou_play": "",
@@ -96,7 +96,7 @@
         "home": 79.6,
         "ats": -0.7,
         "tot": 12.9,
-        "tot_adj": 5.6
+        "tot_adj": 5.5
       },
       "ats_play": "",
       "ou_play": "",
@@ -123,7 +123,7 @@
         "home": 71.7,
         "ats": -4.0,
         "tot": 10.4,
-        "tot_adj": 3.0
+        "tot_adj": 2.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -138,19 +138,19 @@
       "home": "Manhattan Jaspers",
       "away": "Saint Peter's Peacocks",
       "line": -4.5,
-      "total_line": 127.5,
+      "total_line": 128.5,
       "m1": {
         "away": 50.1,
         "home": 67.7,
         "ats": 13.1,
-        "tot": -9.6
+        "tot": -10.6
       },
       "m2": {
         "away": 60.7,
         "home": 72.8,
         "ats": 7.6,
-        "tot": 6.1,
-        "tot_adj": -1.3
+        "tot": 5.1,
+        "tot_adj": -2.4
       },
       "ats_play": "HOME",
       "ou_play": "",
@@ -160,30 +160,6 @@
           "line": -4.5,
           "odds": -110,
           "ev": 0.1452
-        },
-        {
-          "book": "BetMGM",
-          "line": -4.5,
-          "odds": -110,
-          "ev": 0.1452
-        },
-        {
-          "book": "Hard Rock",
-          "line": -4.5,
-          "odds": -110,
-          "ev": 0.1452
-        },
-        {
-          "book": "Bally Bet",
-          "line": -4.5,
-          "odds": -113,
-          "ev": 0.1307
-        },
-        {
-          "book": "BetRivers",
-          "line": -4.5,
-          "odds": -113,
-          "ev": 0.1307
         },
         {
           "book": "theScore Bet",
@@ -198,10 +174,34 @@
           "ev": 0.1215
         },
         {
+          "book": "BetMGM",
+          "line": -4.5,
+          "odds": -115,
+          "ev": 0.1215
+        },
+        {
+          "book": "Bally Bet",
+          "line": -4.5,
+          "odds": -115,
+          "ev": 0.1215
+        },
+        {
+          "book": "Hard Rock",
+          "line": -4.5,
+          "odds": -115,
+          "ev": 0.1215
+        },
+        {
+          "book": "BetRivers",
+          "line": -4.5,
+          "odds": -117,
+          "ev": 0.1126
+        },
+        {
           "book": "Kalshi",
           "line": -3.5,
-          "odds": -136,
-          "ev": 0.0632
+          "odds": -126,
+          "ev": 0.099
         }
       ],
       "ou_books": [],
@@ -234,7 +234,7 @@
         "home": 86.2,
         "ats": -5.7,
         "tot": 10.0,
-        "tot_adj": 2.7
+        "tot_adj": 2.6
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -246,19 +246,31 @@
           "ev": 0.0992
         },
         {
+          "book": "Hard Rock",
+          "line": 19.5,
+          "odds": -110,
+          "ev": 0.0992
+        },
+        {
+          "book": "DraftKings",
+          "line": 18.5,
+          "odds": -106,
+          "ev": 0.0935
+        },
+        {
+          "book": "Bally Bet",
+          "line": 19.5,
+          "odds": -113,
+          "ev": 0.0853
+        },
+        {
           "book": "BetRivers",
           "line": 19.5,
           "odds": -114,
           "ev": 0.0808
         },
         {
-          "book": "Bally Bet",
-          "line": 19.5,
-          "odds": -114,
-          "ev": 0.0808
-        },
-        {
-          "book": "DraftKings",
+          "book": "theScore Bet",
           "line": 19.5,
           "odds": -115,
           "ev": 0.0764
@@ -270,22 +282,10 @@
           "ev": 0.0764
         },
         {
-          "book": "Hard Rock",
-          "line": 19.5,
-          "odds": -115,
-          "ev": 0.0764
-        },
-        {
-          "book": "theScore Bet",
-          "line": 19.5,
-          "odds": -120,
-          "ev": 0.0556
-        },
-        {
           "book": "Kalshi",
           "line": 19.5,
-          "odds": -121,
-          "ev": 0.0516
+          "odds": -116,
+          "ev": 0.0721
         }
       ],
       "ou_books": [],
@@ -318,11 +318,17 @@
         "home": 76.1,
         "ats": 5.9,
         "tot": 3.4,
-        "tot_adj": -4.0
+        "tot_adj": -4.1
       },
       "ats_play": "HOME",
       "ou_play": "",
       "ats_books": [
+        {
+          "book": "Bally Bet",
+          "line": 3.5,
+          "odds": -104,
+          "ev": 0.1332
+        },
         {
           "book": "FanDuel",
           "line": 3.5,
@@ -336,16 +342,22 @@
           "ev": 0.1279
         },
         {
-          "book": "Bally Bet",
+          "book": "Hard Rock",
           "line": 3.5,
           "odds": -105,
           "ev": 0.1279
         },
         {
-          "book": "Hard Rock",
+          "book": "Kalshi",
           "line": 3.5,
-          "odds": -105,
-          "ev": 0.1279
+          "odds": -107,
+          "ev": 0.1176
+        },
+        {
+          "book": "theScore Bet",
+          "line": 3.5,
+          "odds": -110,
+          "ev": 0.1029
         },
         {
           "book": "BetMGM",
@@ -354,22 +366,10 @@
           "ev": 0.1029
         },
         {
-          "book": "theScore Bet",
-          "line": 2.5,
-          "odds": -105,
-          "ev": 0.1023
-        },
-        {
           "book": "DraftKings",
           "line": 3.5,
           "odds": -111,
           "ev": 0.0982
-        },
-        {
-          "book": "Kalshi",
-          "line": 3.5,
-          "odds": -116,
-          "ev": 0.0757
         }
       ],
       "ou_books": [],
@@ -402,7 +402,7 @@
         "home": 77.7,
         "ats": 4.2,
         "tot": 8.2,
-        "tot_adj": 0.9
+        "tot_adj": 0.8
       },
       "ats_play": "",
       "ou_play": "",
@@ -429,7 +429,7 @@
         "home": 76.2,
         "ats": -3.8,
         "tot": 10.1,
-        "tot_adj": 2.8
+        "tot_adj": 2.7
       },
       "ats_play": "",
       "ou_play": "",
@@ -456,17 +456,17 @@
         "home": 77.1,
         "ats": -4.1,
         "tot": -0.8,
-        "tot_adj": -8.1
+        "tot_adj": -8.2
       },
       "ats_play": "",
       "ou_play": "UNDER",
       "ats_books": [],
       "ou_books": [
         {
-          "book": "DraftKings",
+          "book": "BetMGM",
           "line": 160.5,
-          "odds": -104,
-          "ev": 0.1245
+          "odds": -105,
+          "ev": 0.1192
         },
         {
           "book": "FanDuel",
@@ -475,7 +475,19 @@
           "ev": 0.1122
         },
         {
+          "book": "DraftKings",
+          "line": 160.5,
+          "odds": -109,
+          "ev": 0.0992
+        },
+        {
           "book": "theScore Bet",
+          "line": 160.5,
+          "odds": -110,
+          "ev": 0.0944
+        },
+        {
+          "book": "Bally Bet",
           "line": 160.5,
           "odds": -110,
           "ev": 0.0944
@@ -487,18 +499,6 @@
           "ev": 0.0944
         },
         {
-          "book": "BetMGM",
-          "line": 161.5,
-          "odds": -115,
-          "ev": 0.0892
-        },
-        {
-          "book": "Bally Bet",
-          "line": 160.5,
-          "odds": -112,
-          "ev": 0.0851
-        },
-        {
           "book": "BetRivers",
           "line": 160.5,
           "odds": -112,
@@ -507,8 +507,8 @@
         {
           "book": "Kalshi",
           "line": 161.5,
-          "odds": -121,
-          "ev": 0.064
+          "odds": -126,
+          "ev": 0.0449
         }
       ],
       "ats_play_to": null,
@@ -527,32 +527,26 @@
       "start": "2026-12-03T00:00Z",
       "home": "Cincinnati Bearcats",
       "away": "Monmouth Hawks",
-      "line": -25.5,
+      "line": -24.5,
       "total_line": 147.5,
       "m1": {
         "away": 63.7,
         "home": 78.8,
-        "ats": -10.5,
+        "ats": -9.5,
         "tot": -5.0
       },
       "m2": {
         "away": 68.9,
         "home": 87.4,
-        "ats": -7.0,
+        "ats": -6.0,
         "tot": 8.9,
-        "tot_adj": 1.5
+        "tot_adj": 1.4
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "FanDuel",
-          "line": 24.5,
-          "odds": -102,
-          "ev": 0.1467
-        },
-        {
-          "book": "theScore Bet",
+          "book": "BetMGM",
           "line": 24.5,
           "odds": -105,
           "ev": 0.1305
@@ -564,16 +558,22 @@
           "ev": 0.1253
         },
         {
+          "book": "BetRivers",
+          "line": 25.5,
+          "odds": -114,
+          "ev": 0.1113
+        },
+        {
           "book": "Hard Rock",
           "line": 25.5,
           "odds": -115,
           "ev": 0.1068
         },
         {
-          "book": "BetRivers",
-          "line": 25.5,
-          "odds": -117,
-          "ev": 0.098
+          "book": "FanDuel",
+          "line": 24.5,
+          "odds": -110,
+          "ev": 0.1054
         },
         {
           "book": "Bally Bet",
@@ -582,22 +582,22 @@
           "ev": 0.098
         },
         {
-          "book": "BetMGM",
-          "line": 25.5,
-          "odds": -118,
-          "ev": 0.0937
+          "book": "theScore Bet",
+          "line": 24.5,
+          "odds": -115,
+          "ev": 0.0825
         }
       ],
       "ou_books": [],
       "ats_play_to": 24.0,
       "ou_play_to": null,
       "ats_similar": {
-        "w": 88,
-        "l": 77,
-        "pct": 0.533,
-        "units": 3.3,
-        "score": 0.5256,
-        "match": "Nov-Dec, 7-10 pt gap, 15+ spreads, underdogs"
+        "w": 75,
+        "l": 93,
+        "pct": 0.446,
+        "units": -27.3,
+        "score": 0.4587,
+        "match": "Nov-Dec, 5-7 pt gap, 15+ spreads, underdogs"
       }
     },
     {
@@ -605,18 +605,18 @@
       "start": "2026-12-03T00:00Z",
       "home": "Queens University Royals",
       "away": "Coastal Carolina Chanticleers",
-      "line": -3.5,
+      "line": -4.5,
       "total_line": 158.5,
       "m1": {
         "away": 71.1,
         "home": 79.2,
-        "ats": 4.6,
+        "ats": 3.6,
         "tot": -8.2
       },
       "m2": {
         "away": 76.1,
         "home": 85.2,
-        "ats": 5.6,
+        "ats": 4.6,
         "tot": 2.8,
         "tot_adj": -4.6
       },
@@ -632,35 +632,35 @@
       "start": "2026-12-03T00:00Z",
       "home": "Longwood Lancers",
       "away": "Campbell Fighting Camels",
-      "line": 1.0,
+      "line": 1.5,
       "total_line": 153.5,
       "m1": {
         "away": 67.4,
         "home": 81.6,
-        "ats": 15.2,
+        "ats": 15.7,
         "tot": -4.5
       },
       "m2": {
         "away": 77.4,
         "home": 81.4,
-        "ats": 5.0,
+        "ats": 5.5,
         "tot": 5.3,
-        "tot_adj": -2.1
+        "tot_adj": -2.2
       },
       "ats_play": "HOME",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "BetRivers",
-          "line": 0.5,
-          "odds": -107,
-          "ev": 0.0836
+          "book": "theScore Bet",
+          "line": 1.5,
+          "odds": -110,
+          "ev": 0.0943
         },
         {
-          "book": "Bally Bet",
-          "line": 0.5,
-          "odds": -107,
-          "ev": 0.0836
+          "book": "DraftKings",
+          "line": 1.5,
+          "odds": -112,
+          "ev": 0.085
         },
         {
           "book": "BetMGM",
@@ -669,28 +669,34 @@
           "ev": 0.0717
         },
         {
+          "book": "BetRivers",
+          "line": -0.5,
+          "odds": -106,
+          "ev": 0.0629
+        },
+        {
+          "book": "Bally Bet",
+          "line": -0.5,
+          "odds": -106,
+          "ev": 0.0629
+        },
+        {
+          "book": "Kalshi",
+          "line": 1.5,
+          "odds": -121,
+          "ev": 0.047
+        },
+        {
           "book": "FanDuel",
           "line": -1.5,
           "odds": -104,
           "ev": 0.0469
         },
         {
-          "book": "theScore Bet",
+          "book": "Hard Rock",
           "line": 1.5,
           "odds": -125,
           "ev": 0.0318
-        },
-        {
-          "book": "Kalshi",
-          "line": 1.5,
-          "odds": -126,
-          "ev": 0.0282
-        },
-        {
-          "book": "DraftKings",
-          "line": 1.5,
-          "odds": -126,
-          "ev": 0.0282
         }
       ],
       "ou_books": [],
@@ -710,20 +716,20 @@
       "start": "2026-12-03T00:00Z",
       "home": "Davidson Wildcats",
       "away": "Dartmouth Big Green",
-      "line": -14.5,
+      "line": -13.5,
       "total_line": 140.5,
       "m1": {
         "away": 79.6,
         "home": 72.3,
-        "ats": -21.9,
+        "ats": -20.9,
         "tot": 11.4
       },
       "m2": {
         "away": 66.9,
         "home": 80.7,
-        "ats": -0.7,
+        "ats": 0.3,
         "tot": 7.2,
-        "tot_adj": -0.2
+        "tot_adj": -0.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -737,84 +743,27 @@
       "start": "2026-12-03T00:00Z",
       "home": "Dayton Flyers",
       "away": "Loyola Maryland Greyhounds",
-      "line": -23.5,
+      "line": -22.5,
       "total_line": 139.5,
       "m1": {
         "away": 65.7,
         "home": 70.3,
-        "ats": -18.8,
+        "ats": -17.8,
         "tot": -3.5
       },
       "m2": {
         "away": 65.0,
         "home": 82.9,
-        "ats": -5.6,
+        "ats": -4.6,
         "tot": 8.4,
         "tot_adj": 1.0
       },
-      "ats_play": "AWAY",
+      "ats_play": "",
       "ou_play": "",
-      "ats_books": [
-        {
-          "book": "FanDuel",
-          "line": 22.5,
-          "odds": -102,
-          "ev": 0.1107
-        },
-        {
-          "book": "Bally Bet",
-          "line": 23.5,
-          "odds": -109,
-          "ev": 0.1005
-        },
-        {
-          "book": "BetRivers",
-          "line": 23.5,
-          "odds": -109,
-          "ev": 0.1005
-        },
-        {
-          "book": "theScore Bet",
-          "line": 23.5,
-          "odds": -110,
-          "ev": 0.0957
-        },
-        {
-          "book": "DraftKings",
-          "line": 23.5,
-          "odds": -110,
-          "ev": 0.0957
-        },
-        {
-          "book": "BetMGM",
-          "line": 23.5,
-          "odds": -110,
-          "ev": 0.0957
-        },
-        {
-          "book": "Hard Rock",
-          "line": 23.5,
-          "odds": -110,
-          "ev": 0.0957
-        },
-        {
-          "book": "Kalshi",
-          "line": 22.5,
-          "odds": -107,
-          "ev": 0.085
-        }
-      ],
+      "ats_books": [],
       "ou_books": [],
-      "ats_play_to": 23.0,
-      "ou_play_to": null,
-      "ats_similar": {
-        "w": 75,
-        "l": 93,
-        "pct": 0.446,
-        "units": -27.3,
-        "score": 0.4587,
-        "match": "Nov-Dec, 5-7 pt gap, 15+ spreads, underdogs"
-      }
+      "ats_play_to": null,
+      "ou_play_to": null
     },
     {
       "game_id": "401921032",
@@ -834,7 +783,7 @@
         "home": 72.9,
         "ats": -3.5,
         "tot": 0.2,
-        "tot_adj": -7.1
+        "tot_adj": -7.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -915,7 +864,7 @@
         "home": 81.4,
         "ats": 4.6,
         "tot": 6.1,
-        "tot_adj": -1.2
+        "tot_adj": -1.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -930,19 +879,19 @@
       "home": "Northeastern Huskies",
       "away": "Holy Cross Crusaders",
       "line": -15.5,
-      "total_line": 152.5,
+      "total_line": 153.5,
       "m1": {
         "away": 60.1,
         "home": 70.9,
         "ats": -4.7,
-        "tot": -21.5
+        "tot": -22.5
       },
       "m2": {
         "away": 70.4,
         "home": 84.2,
         "ats": -1.7,
-        "tot": 2.1,
-        "tot_adj": -5.2
+        "tot": 1.1,
+        "tot_adj": -6.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -957,19 +906,19 @@
       "home": "Cleveland State Vikings",
       "away": "Youngstown State Penguins",
       "line": -1.5,
-      "total_line": 146.5,
+      "total_line": 145.5,
       "m1": {
         "away": 67.1,
         "home": 70.1,
         "ats": 1.5,
-        "tot": -9.3
+        "tot": -8.3
       },
       "m2": {
         "away": 77.1,
         "home": 76.8,
         "ats": -1.8,
-        "tot": 7.4,
-        "tot_adj": 0.0
+        "tot": 8.4,
+        "tot_adj": 1.0
       },
       "ats_play": "",
       "ou_play": "",
@@ -1037,20 +986,20 @@
       "start": "2026-12-03T00:00Z",
       "home": "Long Island University Sharks",
       "away": "Cornell Big Red",
-      "line": 2.5,
+      "line": 1.5,
       "total_line": 158.5,
       "m1": {
         "away": 73.8,
         "home": 66.4,
-        "ats": -4.9,
+        "ats": -5.9,
         "tot": -18.3
       },
       "m2": {
         "away": 81.4,
         "home": 77.4,
-        "ats": -1.5,
+        "ats": -2.5,
         "tot": 0.3,
-        "tot_adj": -7.1
+        "tot_adj": -7.2
       },
       "ats_play": "",
       "ou_play": "UNDER",
@@ -1060,49 +1009,49 @@
           "book": "Kalshi",
           "line": 157.5,
           "odds": -103,
-          "ev": 0.0997
+          "ev": 0.1006
         },
         {
           "book": "DraftKings",
           "line": 158.5,
-          "odds": -107,
-          "ev": 0.0976
+          "odds": -108,
+          "ev": 0.0936
         },
         {
           "book": "theScore Bet",
           "line": 158.5,
           "odds": -110,
-          "ev": 0.0831
+          "ev": 0.084
         },
         {
           "book": "Hard Rock",
           "line": 158.5,
           "odds": -110,
-          "ev": 0.0831
+          "ev": 0.084
         },
         {
           "book": "Bally Bet",
           "line": 158.5,
-          "odds": -113,
-          "ev": 0.0694
-        },
-        {
-          "book": "BetRivers",
-          "line": 158.5,
-          "odds": -113,
-          "ev": 0.0694
+          "odds": -112,
+          "ev": 0.0748
         },
         {
           "book": "FanDuel",
           "line": 157.5,
           "odds": -110,
-          "ev": 0.0652
+          "ev": 0.0661
+        },
+        {
+          "book": "BetRivers",
+          "line": 158.5,
+          "odds": -114,
+          "ev": 0.0659
         },
         {
           "book": "BetMGM",
           "line": 158.5,
           "odds": -115,
-          "ev": 0.0607
+          "ev": 0.0616
         }
       ],
       "ats_play_to": null,
@@ -1122,19 +1071,19 @@
       "home": "Lamar Cardinals",
       "away": "UL Monroe Warhawks",
       "line": -15.5,
-      "total_line": 161.5,
+      "total_line": 162.5,
       "m1": {
         "away": 73.8,
         "home": 103.0,
         "ats": 13.6,
-        "tot": 15.3
+        "tot": 14.3
       },
       "m2": {
         "away": 72.9,
         "home": 86.2,
         "ats": -2.2,
-        "tot": -2.5,
-        "tot_adj": -9.8
+        "tot": -3.5,
+        "tot_adj": -10.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -1161,7 +1110,7 @@
         "home": 83.5,
         "ats": 0.1,
         "tot": 4.0,
-        "tot_adj": -3.4
+        "tot_adj": -3.5
       },
       "ats_play": "",
       "ou_play": "",
@@ -1188,7 +1137,7 @@
         "home": 84.6,
         "ats": -5.4,
         "tot": 11.7,
-        "tot_adj": 4.3
+        "tot_adj": 4.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -1203,29 +1152,23 @@
       "home": "Louisiana Ragin' Cajuns",
       "away": "Houston Christian Huskies",
       "line": -1.5,
-      "total_line": 132.5,
+      "total_line": 131.5,
       "m1": {
         "away": 80.1,
         "home": 63.3,
         "ats": -18.3,
-        "tot": 10.8
+        "tot": 11.8
       },
       "m2": {
         "away": 74.0,
         "home": 69.6,
         "ats": -5.9,
-        "tot": 11.1,
-        "tot_adj": 3.7
+        "tot": 12.1,
+        "tot_adj": 4.7
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
-        {
-          "book": "theScore Bet",
-          "line": 1.5,
-          "odds": 100,
-          "ev": 0.1559
-        },
         {
           "book": "BetRivers",
           "line": 0.5,
@@ -1245,22 +1188,28 @@
           "ev": 0.1232
         },
         {
-          "book": "Kalshi",
-          "line": -1.5,
-          "odds": 105,
-          "ev": 0.1039
-        },
-        {
           "book": "BetMGM",
           "line": 1.5,
           "odds": -110,
           "ev": 0.1034
         },
         {
+          "book": "theScore Bet",
+          "line": 1.5,
+          "odds": -115,
+          "ev": 0.0805
+        },
+        {
           "book": "FanDuel",
           "line": 1.5,
-          "odds": -122,
-          "ev": 0.0517
+          "odds": -115,
+          "ev": 0.0805
+        },
+        {
+          "book": "Kalshi",
+          "line": 2.5,
+          "odds": -136,
+          "ev": 0.0255
         }
       ],
       "ou_books": [],
@@ -1293,7 +1242,7 @@
         "home": 85.8,
         "ats": 2.1,
         "tot": 4.5,
-        "tot_adj": -2.8
+        "tot_adj": -2.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -1334,20 +1283,20 @@
       "start": "2026-12-03T00:00Z",
       "home": "Kent State Golden Flashes",
       "away": "Bowling Green Falcons",
-      "line": -2.5,
+      "line": -3.5,
       "total_line": 146.5,
       "m1": {
         "away": 70.3,
         "home": 79.5,
-        "ats": 6.8,
+        "ats": 5.8,
         "tot": 3.3
       },
       "m2": {
         "away": 78.3,
         "home": 81.5,
-        "ats": 0.7,
+        "ats": -0.3,
         "tot": 13.4,
-        "tot_adj": 6.0
+        "tot_adj": 5.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -1361,20 +1310,20 @@
       "start": "2026-12-03T00:00Z",
       "home": "Miami (OH) RedHawks",
       "away": "Central Michigan Chippewas",
-      "line": -13.5,
+      "line": -12.5,
       "total_line": 154.5,
       "m1": {
         "away": 72.5,
         "home": 78.3,
-        "ats": -7.7,
+        "ats": -6.7,
         "tot": -3.7
       },
       "m2": {
         "away": 76.1,
         "home": 88.4,
-        "ats": -1.2,
+        "ats": -0.2,
         "tot": 10.1,
-        "tot_adj": 2.7
+        "tot_adj": 2.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -1401,7 +1350,7 @@
         "home": 79.0,
         "ats": -1.2,
         "tot": 9.2,
-        "tot_adj": 1.9
+        "tot_adj": 1.8
       },
       "ats_play": "",
       "ou_play": "",
@@ -1428,31 +1377,31 @@
         "home": 92.7,
         "ats": -11.3,
         "tot": 0.6,
-        "tot_adj": -6.7
+        "tot_adj": -6.8
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "theScore Bet",
+          "book": "FanDuel",
+          "line": 35.5,
+          "odds": -104,
+          "ev": 0.2691
+        },
+        {
+          "book": "Hard Rock",
           "line": 35.5,
           "odds": -105,
           "ev": 0.2632
         },
         {
-          "book": "FanDuel",
-          "line": 36.5,
-          "odds": -110,
-          "ev": 0.2587
+          "book": "Bally Bet",
+          "line": 35.5,
+          "odds": -106,
+          "ev": 0.2574
         },
         {
           "book": "BetRivers",
-          "line": 35.5,
-          "odds": -108,
-          "ev": 0.2461
-        },
-        {
-          "book": "Bally Bet",
           "line": 35.5,
           "odds": -108,
           "ev": 0.2461
@@ -1464,7 +1413,7 @@
           "ev": 0.2376
         },
         {
-          "book": "Hard Rock",
+          "book": "theScore Bet",
           "line": 35.5,
           "odds": -110,
           "ev": 0.2352
@@ -1493,18 +1442,18 @@
       "start": "2026-12-03T00:00Z",
       "home": "Butler Bulldogs",
       "away": "Presbyterian Blue Hose",
-      "line": -20.5,
+      "line": -19.5,
       "total_line": 152.5,
       "m1": {
         "away": 75.1,
         "home": 82.9,
-        "ats": -12.7,
+        "ats": -11.7,
         "tot": 5.5
       },
       "m2": {
         "away": 71.6,
         "home": 90.7,
-        "ats": -1.4,
+        "ats": -0.4,
         "tot": 9.8,
         "tot_adj": 2.4
       },
@@ -1560,7 +1509,7 @@
         "home": 79.0,
         "ats": 0.3,
         "tot": 11.6,
-        "tot_adj": 4.3
+        "tot_adj": 4.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -1587,7 +1536,7 @@
         "home": 86.2,
         "ats": 0.3,
         "tot": 8.0,
-        "tot_adj": 0.7
+        "tot_adj": 0.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -1628,20 +1577,20 @@
       "start": "2026-12-03T01:00Z",
       "home": "Houston Cougars",
       "away": "Central Arkansas Bears",
-      "line": -33.5,
+      "line": -32.5,
       "total_line": 142.5,
       "m1": {
         "away": 77.0,
         "home": 88.6,
-        "ats": -22.0,
+        "ats": -21.0,
         "tot": 23.1
       },
       "m2": {
         "away": 68.5,
         "home": 90.6,
-        "ats": -11.4,
+        "ats": -10.4,
         "tot": 16.6,
-        "tot_adj": 9.3
+        "tot_adj": 9.2
       },
       "ats_play": "AWAY",
       "ou_play": "OVER",
@@ -1651,6 +1600,12 @@
           "line": 32.5,
           "odds": -104,
           "ev": 0.2468
+        },
+        {
+          "book": "BetMGM",
+          "line": 32.5,
+          "odds": -105,
+          "ev": 0.241
         },
         {
           "book": "DraftKings",
@@ -1663,12 +1618,6 @@
           "line": 32.5,
           "odds": -110,
           "ev": 0.2134
-        },
-        {
-          "book": "BetMGM",
-          "line": 33.5,
-          "odds": -118,
-          "ev": 0.1973
         },
         {
           "book": "BetRivers",
@@ -1691,52 +1640,52 @@
       ],
       "ou_books": [
         {
-          "book": "DraftKings",
-          "line": 142.5,
-          "odds": -104,
-          "ev": 0.1518
-        },
-        {
           "book": "theScore Bet",
           "line": 142.5,
           "odds": -105,
-          "ev": 0.1464
+          "ev": 0.1455
+        },
+        {
+          "book": "DraftKings",
+          "line": 142.5,
+          "odds": -107,
+          "ev": 0.135
         },
         {
           "book": "BetMGM",
-          "line": 141.5,
+          "line": 142.5,
           "odds": -110,
-          "ev": 0.1386
-        },
-        {
-          "book": "FanDuel",
-          "line": 140.5,
-          "odds": -115,
-          "ev": 0.1323
+          "ev": 0.1201
         },
         {
           "book": "Hard Rock",
           "line": 142.5,
           "odds": -110,
-          "ev": 0.121
+          "ev": 0.1201
+        },
+        {
+          "book": "FanDuel",
+          "line": 141.5,
+          "odds": -115,
+          "ev": 0.1142
         },
         {
           "book": "Kalshi",
           "line": 142.5,
           "odds": -112,
-          "ev": 0.1115
+          "ev": 0.1106
         },
         {
           "book": "BetRivers",
           "line": 142.5,
           "odds": -113,
-          "ev": 0.1068
+          "ev": 0.1059
         },
         {
           "book": "Bally Bet",
           "line": 142.5,
           "odds": -113,
-          "ev": 0.1068
+          "ev": 0.1059
         }
       ],
       "ats_play_to": 27.5,
@@ -1763,20 +1712,20 @@
       "start": "2026-12-03T01:00Z",
       "home": "Texas State Bobcats",
       "away": "Louisiana Tech Bulldogs",
-      "line": -11.5,
+      "line": -10.5,
       "total_line": 139.5,
       "m1": {
         "away": 70.0,
         "home": 80.9,
-        "ats": -0.6,
+        "ats": 0.4,
         "tot": 11.5
       },
       "m2": {
         "away": 70.1,
         "home": 84.0,
-        "ats": 2.4,
+        "ats": 3.4,
         "tot": 14.7,
-        "tot_adj": 7.3
+        "tot_adj": 7.2
       },
       "ats_play": "",
       "ou_play": "OVER",
@@ -1786,43 +1735,43 @@
           "book": "DraftKings",
           "line": 139.5,
           "odds": -109,
-          "ev": 0.0909
+          "ev": 0.0899
+        },
+        {
+          "book": "theScore Bet",
+          "line": 139.5,
+          "odds": -110,
+          "ev": 0.0852
+        },
+        {
+          "book": "BetMGM",
+          "line": 139.5,
+          "odds": -110,
+          "ev": 0.0852
         },
         {
           "book": "Hard Rock",
           "line": 139.5,
           "odds": -110,
-          "ev": 0.0861
+          "ev": 0.0852
         },
         {
           "book": "Bally Bet",
           "line": 139.5,
           "odds": -113,
-          "ev": 0.0724
+          "ev": 0.0715
         },
         {
           "book": "BetRivers",
           "line": 139.5,
           "odds": -113,
-          "ev": 0.0724
+          "ev": 0.0715
         },
         {
           "book": "FanDuel",
           "line": 139.5,
           "odds": -115,
-          "ev": 0.0636
-        },
-        {
-          "book": "theScore Bet",
-          "line": 139.5,
-          "odds": -115,
-          "ev": 0.0636
-        },
-        {
-          "book": "BetMGM",
-          "line": 139.5,
-          "odds": -115,
-          "ev": 0.0636
+          "ev": 0.0627
         }
       ],
       "ats_play_to": null,
@@ -1881,7 +1830,7 @@
         "home": 80.7,
         "ats": -3.2,
         "tot": 5.6,
-        "tot_adj": -1.7
+        "tot_adj": -1.8
       },
       "ats_play": "",
       "ou_play": "",
@@ -1896,19 +1845,19 @@
       "home": "Wyoming Cowboys",
       "away": "Austin Peay Governors",
       "line": -13.5,
-      "total_line": 148.5,
+      "total_line": 147.5,
       "m1": {
         "away": 77.0,
         "home": 80.4,
         "ats": -10.1,
-        "tot": 8.9
+        "tot": 9.9
       },
       "m2": {
         "away": 72.2,
         "home": 81.6,
         "ats": -4.1,
-        "tot": 5.4,
-        "tot_adj": -2.0
+        "tot": 6.4,
+        "tot_adj": -1.1
       },
       "ats_play": "",
       "ou_play": "",
@@ -1922,20 +1871,20 @@
       "start": "2026-12-03T02:15Z",
       "home": "Miami Hurricanes",
       "away": "Alabama Crimson Tide",
-      "line": -6.5,
-      "total_line": 170.5,
+      "line": -6.0,
+      "total_line": 169.5,
       "m1": {
         "away": 85.0,
         "home": 88.7,
-        "ats": -2.8,
-        "tot": 3.2
+        "ats": -2.3,
+        "tot": 4.2
       },
       "m2": {
         "away": 85.3,
         "home": 87.1,
-        "ats": -4.7,
-        "tot": 2.0,
-        "tot_adj": -5.4
+        "ats": -4.2,
+        "tot": 3.0,
+        "tot_adj": -4.5
       },
       "ats_play": "",
       "ou_play": "",
@@ -1962,7 +1911,7 @@
         "home": 89.5,
         "ats": -1.8,
         "tot": 2.9,
-        "tot_adj": -4.5
+        "tot_adj": -4.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -2040,78 +1989,78 @@
           "ev": 0.2615
         },
         {
-          "book": "DraftKings",
-          "line": 41.5,
-          "odds": -104,
-          "ev": 0.2547
-        },
-        {
-          "book": "theScore Bet",
-          "line": 42.5,
-          "odds": -110,
-          "ev": 0.2448
-        },
-        {
           "book": "FanDuel",
           "line": 42.5,
           "odds": -110,
           "ev": 0.2448
         },
         {
+          "book": "DraftKings",
+          "line": 42.5,
+          "odds": -112,
+          "ev": 0.2342
+        },
+        {
+          "book": "theScore Bet",
+          "line": 41.5,
+          "odds": -110,
+          "ev": 0.2212
+        },
+        {
           "book": "BetMGM",
           "line": 42.5,
-          "odds": -118,
-          "ev": 0.2046
+          "odds": -115,
+          "ev": 0.2191
         }
       ],
       "ou_books": [
         {
+          "book": "theScore Bet",
+          "line": 163.5,
+          "odds": -105,
+          "ev": 0.1203
+        },
+        {
+          "book": "BetMGM",
+          "line": 163.5,
+          "odds": -105,
+          "ev": 0.1203
+        },
+        {
           "book": "Kalshi",
           "line": 161.5,
           "odds": 101,
-          "ev": 0.1148
-        },
-        {
-          "book": "theScore Bet",
-          "line": 163.5,
-          "odds": -110,
-          "ev": 0.0946
+          "ev": 0.1157
         },
         {
           "book": "Hard Rock",
           "line": 163.5,
           "odds": -110,
-          "ev": 0.0946
+          "ev": 0.0955
         },
         {
           "book": "DraftKings",
           "line": 163.5,
           "odds": -111,
-          "ev": 0.0899
+          "ev": 0.0908
         },
         {
           "book": "BetRivers",
           "line": 163.5,
           "odds": -113,
-          "ev": 0.0808
+          "ev": 0.0816
         },
         {
           "book": "Bally Bet",
           "line": 163.5,
           "odds": -113,
-          "ev": 0.0808
+          "ev": 0.0816
         },
         {
           "book": "FanDuel",
           "line": 162.5,
           "odds": -110,
-          "ev": 0.0767
-        },
-        {
-          "book": "BetMGM",
-          "line": 163.5,
-          "odds": -115,
-          "ev": 0.0719
+          "ev": 0.0776
         }
       ],
       "ats_play_to": 36.0,
@@ -2151,7 +2100,7 @@
         "home": 85.5,
         "ats": -0.5,
         "tot": 12.6,
-        "tot_adj": 5.2
+        "tot_adj": 5.1
       },
       "ats_play": "",
       "ou_play": "",
@@ -2178,7 +2127,7 @@
         "home": 81.8,
         "ats": 2.4,
         "tot": 7.1,
-        "tot_adj": -0.3
+        "tot_adj": -0.4
       },
       "ats_play": "",
       "ou_play": "",
@@ -2205,16 +2154,16 @@
         "home": 72.1,
         "ats": -7.4,
         "tot": 8.5,
-        "tot_adj": 1.2
+        "tot_adj": 1.1
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "DraftKings",
+          "book": "Kalshi",
           "line": -1.5,
-          "odds": 109,
-          "ev": 0.1668
+          "odds": 105,
+          "ev": 0.1444
         },
         {
           "book": "FanDuel",
@@ -2224,15 +2173,15 @@
         },
         {
           "book": "BetMGM",
-          "line": 1.5,
-          "odds": -118,
-          "ev": 0.1036
+          "line": -1.5,
+          "odds": -102,
+          "ev": 0.1056
         },
         {
-          "book": "Kalshi",
-          "line": -1.5,
-          "odds": -103,
-          "ev": 0.1003
+          "book": "DraftKings",
+          "line": 1.5,
+          "odds": -128,
+          "ev": 0.0641
         },
         {
           "book": "theScore Bet",
@@ -2307,12 +2256,6 @@
           "ev": 0.1178
         },
         {
-          "book": "BetMGM",
-          "line": 1.5,
-          "odds": -110,
-          "ev": 0.1178
-        },
-        {
           "book": "Bally Bet",
           "line": 0.5,
           "odds": -106,
@@ -2326,6 +2269,12 @@
         },
         {
           "book": "FanDuel",
+          "line": 1.5,
+          "odds": -115,
+          "ev": 0.0946
+        },
+        {
+          "book": "BetMGM",
           "line": 1.5,
           "odds": -115,
           "ev": 0.0946
@@ -2367,7 +2316,7 @@
         "home": 90.8,
         "ats": -0.2,
         "tot": 8.9,
-        "tot_adj": 1.5
+        "tot_adj": 1.4
       },
       "ats_play": "",
       "ou_play": "",
@@ -2394,7 +2343,7 @@
         "home": 90.3,
         "ats": 7.9,
         "tot": 5.7,
-        "tot_adj": -1.6
+        "tot_adj": -1.7
       },
       "ats_play": "HOME",
       "ou_play": "",
@@ -2418,7 +2367,19 @@
           "ev": 0.1449
         },
         {
+          "book": "FanDuel",
+          "line": -11.5,
+          "odds": -110,
+          "ev": 0.1442
+        },
+        {
           "book": "theScore Bet",
+          "line": -11.5,
+          "odds": -110,
+          "ev": 0.1442
+        },
+        {
+          "book": "BetMGM",
           "line": -11.5,
           "odds": -110,
           "ev": 0.1442
@@ -2430,22 +2391,10 @@
           "ev": 0.1393
         },
         {
-          "book": "BetMGM",
-          "line": -11.5,
-          "odds": -115,
-          "ev": 0.1205
-        },
-        {
           "book": "Kalshi",
           "line": -11.5,
-          "odds": -116,
-          "ev": 0.116
-        },
-        {
-          "book": "FanDuel",
-          "line": -11.5,
-          "odds": -120,
-          "ev": 0.0988
+          "odds": -112,
+          "ev": 0.1345
         }
       ],
       "ou_books": [],
@@ -2478,16 +2427,34 @@
         "home": 84.0,
         "ats": -7.3,
         "tot": 1.3,
-        "tot_adj": -6.0
+        "tot_adj": -6.1
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "Kalshi",
+          "book": "BetRivers",
+          "line": 12.5,
+          "odds": 110,
+          "ev": 0.2256
+        },
+        {
+          "book": "Bally Bet",
+          "line": 12.5,
+          "odds": 110,
+          "ev": 0.2256
+        },
+        {
+          "book": "Hard Rock",
+          "line": 12.5,
+          "odds": 110,
+          "ev": 0.2256
+        },
+        {
+          "book": "DraftKings",
           "line": 13.5,
-          "odds": -103,
-          "ev": 0.1758
+          "odds": -105,
+          "ev": 0.1647
         },
         {
           "book": "theScore Bet",
@@ -2502,31 +2469,13 @@
           "ev": 0.1647
         },
         {
-          "book": "DraftKings",
+          "book": "Kalshi",
           "line": 13.5,
-          "odds": -110,
-          "ev": 0.1389
+          "odds": -107,
+          "ev": 0.1541
         },
         {
           "book": "FanDuel",
-          "line": 13.5,
-          "odds": -110,
-          "ev": 0.1389
-        },
-        {
-          "book": "BetRivers",
-          "line": 13.5,
-          "odds": -110,
-          "ev": 0.1389
-        },
-        {
-          "book": "Bally Bet",
-          "line": 13.5,
-          "odds": -110,
-          "ev": 0.1389
-        },
-        {
-          "book": "Hard Rock",
           "line": 13.5,
           "odds": -110,
           "ev": 0.1389
@@ -2562,7 +2511,7 @@
         "home": 81.4,
         "ats": 0.3,
         "tot": 11.6,
-        "tot_adj": 4.3
+        "tot_adj": 4.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -2604,19 +2553,19 @@
       "home": "Army Black Knights",
       "away": "UMBC Retrievers",
       "line": -2.5,
-      "total_line": 145.5,
+      "total_line": 144.5,
       "m1": {
         "away": 64.8,
         "home": 69.2,
         "ats": 1.9,
-        "tot": -11.5
+        "tot": -10.5
       },
       "m2": {
         "away": 75.6,
         "home": 74.1,
         "ats": -4.1,
-        "tot": 4.2,
-        "tot_adj": -3.2
+        "tot": 5.2,
+        "tot_adj": -2.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -2630,20 +2579,20 @@
       "start": "2026-12-02T23:30Z",
       "home": "Stony Brook Seawolves",
       "away": "Maryland Eastern Shore Hawks",
-      "line": -19.5,
+      "line": -18.5,
       "total_line": 130.5,
       "m1": {
         "away": 58.9,
         "home": 77.6,
-        "ats": -0.9,
+        "ats": 0.1,
         "tot": 6.0
       },
       "m2": {
         "away": 63.5,
         "home": 77.9,
-        "ats": -5.1,
+        "ats": -4.1,
         "tot": 11.0,
-        "tot_adj": 3.6
+        "tot_adj": 3.5
       },
       "ats_play": "",
       "ou_play": "",
@@ -2798,6 +2747,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-02T10:48+00:00",
+  "results_updated_at": "2026-12-02T13:54+00:00",
   "void_days": []
 }
