@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:50+00:00",
+  "updated_at": "2026-12-11T08:04+00:00",
   "mode": "live",
   "model2_source": "KenPom (362 teams)",
   "hca": 3.0,
@@ -10,17 +10,17 @@
   "record": {
     "ATS": {
       "w": 209,
-      "l": 214,
+      "l": 215,
       "p": 1,
-      "units": -26.4,
-      "pending": 2
+      "units": -27.5,
+      "pending": 1
     },
     "TOTAL": {
-      "w": 78,
+      "w": 79,
       "l": 64,
       "p": 0,
-      "units": 7.6,
-      "pending": 1
+      "units": 8.6,
+      "pending": 0
     }
   },
   "games": [
@@ -29,20 +29,47 @@
       "start": "2026-12-11T17:00Z",
       "home": "UTSA Roadrunners",
       "away": "Denver Pioneers",
-      "line": -2.5,
-      "total_line": 146.5,
+      "line": -1.5,
+      "total_line": 145.5,
       "m1": {
         "away": 63.1,
         "home": 73.8,
-        "ats": 8.2,
-        "tot": -9.6
+        "ats": 9.2,
+        "tot": -8.6
       },
       "m2": {
         "away": 72.2,
         "home": 76.3,
-        "ats": 1.6,
-        "tot": 2.0,
-        "tot_adj": -3.3
+        "ats": 2.6,
+        "tot": 3.0,
+        "tot_adj": -2.6
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401925928",
+      "start": "2026-12-12T00:00Z",
+      "home": "Northern Kentucky Norse",
+      "away": "South Carolina State Bulldogs",
+      "line": -8.5,
+      "total_line": 147.5,
+      "m1": {
+        "away": 70.7,
+        "home": 76.7,
+        "ats": -2.5,
+        "tot": -0.1
+      },
+      "m2": {
+        "away": 68.2,
+        "home": 76.4,
+        "ats": -0.3,
+        "tot": -2.9,
+        "tot_adj": -8.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -57,19 +84,19 @@
       "home": "NC State Wolfpack",
       "away": "UNC Greensboro Spartans",
       "line": -24.5,
-      "total_line": 151.5,
+      "total_line": 150.5,
       "m1": {
         "away": 72.4,
         "home": 81.4,
         "ats": -15.5,
-        "tot": 2.3
+        "tot": 3.3
       },
       "m2": {
         "away": 71.8,
         "home": 91.3,
         "ats": -5.0,
-        "tot": 11.7,
-        "tot_adj": 6.4
+        "tot": 12.7,
+        "tot_adj": 7.0
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -147,169 +174,7 @@
         "home": 79.7,
         "ats": 3.7,
         "tot": 7.6,
-        "tot_adj": 2.3
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401927391",
-      "start": "2026-12-12T03:00Z",
-      "home": "UC Irvine Anteaters",
-      "away": "Northern Iowa Panthers",
-      "line": -11.5,
-      "total_line": 146.5,
-      "m1": {
-        "away": 72.3,
-        "home": 80.3,
-        "ats": -3.5,
-        "tot": 6.2
-      },
-      "m2": {
-        "away": 71.5,
-        "home": 81.8,
-        "ats": -1.2,
-        "tot": 6.9,
-        "tot_adj": 1.5
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401909803",
-      "start": "2026-12-12T01:30Z",
-      "home": "Kansas State Wildcats",
-      "away": "Wichita State Shockers",
-      "line": 7.5,
-      "total_line": 155.5,
-      "m1": {
-        "away": 83.5,
-        "home": 73.0,
-        "ats": -3.0,
-        "tot": 0.9
-      },
-      "m2": {
-        "away": 83.5,
-        "home": 75.6,
-        "ats": -0.3,
-        "tot": 3.6,
-        "tot_adj": -1.7
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401911402",
-      "start": "2026-12-12T01:00Z",
-      "home": "Memphis Tigers",
-      "away": "Grand Canyon Lopes",
-      "line": -1.5,
-      "total_line": 160.5,
-      "m1": {
-        "away": 80.8,
-        "home": 78.5,
-        "ats": -3.9,
-        "tot": -1.2
-      },
-      "m2": {
-        "away": 81.8,
-        "home": 85.7,
-        "ats": 2.4,
-        "tot": 7.0,
-        "tot_adj": 1.7
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401924923",
-      "start": "2026-12-12T01:00Z",
-      "home": "Colorado State Rams",
-      "away": "Wyoming Cowboys",
-      "line": -1.5,
-      "total_line": 149.5,
-      "m1": {
-        "away": 76.8,
-        "home": 70.5,
-        "ats": -7.8,
-        "tot": -2.3
-      },
-      "m2": {
-        "away": 77.7,
-        "home": 79.7,
-        "ats": 0.5,
-        "tot": 7.9,
-        "tot_adj": 2.5
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401917566",
-      "start": "2026-12-12T02:30Z",
-      "home": "San Diego Toreros",
-      "away": "Prairie View A&M Panthers",
-      "line": -17.5,
-      "total_line": 140.5,
-      "m1": {
-        "away": 65.2,
-        "home": 74.7,
-        "ats": -8.0,
-        "tot": -0.6
-      },
-      "m2": {
-        "away": 66.3,
-        "home": 79.7,
-        "ats": -4.1,
-        "tot": 5.4,
-        "tot_adj": 0.1
-      },
-      "ats_play": "",
-      "ou_play": "",
-      "ats_books": [],
-      "ou_books": [],
-      "ats_play_to": null,
-      "ou_play_to": null
-    },
-    {
-      "game_id": "401925883",
-      "start": "2026-12-12T03:00Z",
-      "home": "San Diego State Aztecs",
-      "away": "Montana State Bobcats",
-      "line": -14.5,
-      "total_line": 146.5,
-      "m1": {
-        "away": 75.3,
-        "home": 78.8,
-        "ats": -11.0,
-        "tot": 7.5
-      },
-      "m2": {
-        "away": 71.1,
-        "home": 84.5,
-        "ats": -1.0,
-        "tot": 9.1,
-        "tot_adj": 3.8
+        "tot_adj": 2.0
       },
       "ats_play": "",
       "ou_play": "",
@@ -336,7 +201,7 @@
         "home": 65.6,
         "ats": 0.8,
         "tot": -1.6,
-        "tot_adj": -6.9
+        "tot_adj": -7.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -346,24 +211,24 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401918952",
-      "start": "2026-12-12T21:00Z",
-      "home": "Kentucky Wildcats",
-      "away": "Louisville Cardinals",
-      "line": 1.5,
-      "total_line": 154.5,
+      "game_id": "401927355",
+      "start": "2026-12-12T00:30Z",
+      "home": "Drake Bulldogs",
+      "away": "North Carolina Central Eagles",
+      "line": -17.5,
+      "total_line": 137.5,
       "m1": {
-        "away": 80.2,
-        "home": 76.4,
-        "ats": -2.3,
-        "tot": 2.1
+        "away": 69.5,
+        "home": 75.0,
+        "ats": -12.0,
+        "tot": 7.0
       },
       "m2": {
-        "away": 83.4,
-        "home": 80.8,
-        "ats": -1.1,
-        "tot": 9.7,
-        "tot_adj": 2.9
+        "away": 64.3,
+        "home": 78.9,
+        "ats": -2.9,
+        "tot": 5.7,
+        "tot_adj": 0.0
       },
       "ats_play": "",
       "ou_play": "",
@@ -373,23 +238,23 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401909792",
-      "start": "2026-12-13T01:00Z",
-      "home": "UConn Huskies",
-      "away": "Kansas Jayhawks",
-      "line": 1.5,
-      "total_line": 151.5,
+      "game_id": "401911402",
+      "start": "2026-12-12T01:00Z",
+      "home": "Memphis Tigers",
+      "away": "Grand Canyon Lopes",
+      "line": -1.5,
+      "total_line": 160.5,
       "m1": {
-        "away": 81.3,
-        "home": 82.2,
+        "away": 80.8,
+        "home": 78.5,
+        "ats": -3.9,
+        "tot": -1.2
+      },
+      "m2": {
+        "away": 81.8,
+        "home": 85.7,
         "ats": 2.4,
-        "tot": 12.0
-      },
-      "m2": {
-        "away": 82.9,
-        "home": 76.6,
-        "ats": -4.9,
-        "tot": 8.0,
+        "tot": 7.0,
         "tot_adj": 1.3
       },
       "ats_play": "",
@@ -400,24 +265,159 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401906872",
-      "start": "2026-12-12T22:30Z",
-      "home": "Texas Longhorns",
-      "away": "Miami Hurricanes",
-      "line": -1.5,
-      "total_line": 153.5,
+      "game_id": "401925016",
+      "start": "2026-12-12T02:30Z",
+      "home": "Oregon State Beavers",
+      "away": "Lamar Cardinals",
+      "line": -12.5,
+      "total_line": 165.5,
       "m1": {
-        "away": 87.6,
-        "home": 83.9,
-        "ats": -5.2,
-        "tot": 18.0
+        "away": 90.7,
+        "home": 83.8,
+        "ats": -19.4,
+        "tot": 9.0
       },
       "m2": {
-        "away": 80.8,
-        "home": 81.1,
+        "away": 79.1,
+        "home": 88.5,
+        "ats": -3.2,
+        "tot": 2.1,
+        "tot_adj": -3.5
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401909803",
+      "start": "2026-12-12T01:30Z",
+      "home": "Kansas State Wildcats",
+      "away": "Wichita State Shockers",
+      "line": 6.5,
+      "total_line": 155.5,
+      "m1": {
+        "away": 83.5,
+        "home": 73.0,
+        "ats": -4.0,
+        "tot": 0.9
+      },
+      "m2": {
+        "away": 83.5,
+        "home": 75.6,
+        "ats": -1.3,
+        "tot": 3.6,
+        "tot_adj": -2.0
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401927391",
+      "start": "2026-12-12T03:00Z",
+      "home": "UC Irvine Anteaters",
+      "away": "Northern Iowa Panthers",
+      "line": -11.5,
+      "total_line": 146.5,
+      "m1": {
+        "away": 72.3,
+        "home": 80.3,
+        "ats": -3.5,
+        "tot": 6.2
+      },
+      "m2": {
+        "away": 71.5,
+        "home": 81.8,
         "ats": -1.2,
-        "tot": 8.4,
-        "tot_adj": 1.6
+        "tot": 6.9,
+        "tot_adj": 1.2
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401917566",
+      "start": "2026-12-12T02:30Z",
+      "home": "San Diego Toreros",
+      "away": "Prairie View A&M Panthers",
+      "line": -17.5,
+      "total_line": 139.5,
+      "m1": {
+        "away": 65.2,
+        "home": 74.7,
+        "ats": -8.0,
+        "tot": 0.4
+      },
+      "m2": {
+        "away": 66.3,
+        "home": 79.7,
+        "ats": -4.1,
+        "tot": 6.4,
+        "tot_adj": 0.8
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401925883",
+      "start": "2026-12-12T03:00Z",
+      "home": "San Diego State Aztecs",
+      "away": "Montana State Bobcats",
+      "line": -14.5,
+      "total_line": 146.5,
+      "m1": {
+        "away": 75.3,
+        "home": 78.8,
+        "ats": -11.0,
+        "tot": 7.5
+      },
+      "m2": {
+        "away": 71.1,
+        "home": 84.5,
+        "ats": -1.0,
+        "tot": 9.1,
+        "tot_adj": 3.4
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401924923",
+      "start": "2026-12-12T01:00Z",
+      "home": "Colorado State Rams",
+      "away": "Wyoming Cowboys",
+      "line": -1.5,
+      "total_line": 149.5,
+      "m1": {
+        "away": 76.8,
+        "home": 70.5,
+        "ats": -7.8,
+        "tot": -2.3
+      },
+      "m2": {
+        "away": 77.7,
+        "home": 79.7,
+        "ats": 0.5,
+        "tot": 7.9,
+        "tot_adj": 2.2
       },
       "ats_play": "",
       "ou_play": "",
@@ -444,7 +444,7 @@
         "home": 72.1,
         "ats": -1.3,
         "tot": 11.5,
-        "tot_adj": 6.2
+        "tot_adj": 5.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -481,24 +481,24 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401925928",
-      "start": "2026-12-12T00:00Z",
-      "home": "Northern Kentucky Norse",
-      "away": "South Carolina State Bulldogs",
-      "line": -9.5,
-      "total_line": 148.0,
+      "game_id": "401918952",
+      "start": "2026-12-12T21:00Z",
+      "home": "Kentucky Wildcats",
+      "away": "Louisville Cardinals",
+      "line": 1.5,
+      "total_line": 154.5,
       "m1": {
-        "away": 70.7,
-        "home": 76.7,
-        "ats": -3.5,
-        "tot": -0.6
-      },
-      "m2": {
-        "away": 68.2,
+        "away": 80.2,
         "home": 76.4,
-        "ats": -1.3,
-        "tot": -3.4,
-        "tot_adj": -8.7
+        "ats": -2.3,
+        "tot": 2.1
+      },
+      "m2": {
+        "away": 83.4,
+        "home": 80.8,
+        "ats": -1.1,
+        "tot": 9.7,
+        "tot_adj": 2.9
       },
       "ats_play": "",
       "ou_play": "",
@@ -508,24 +508,24 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401927355",
-      "start": "2026-12-12T00:30Z",
-      "home": "Drake Bulldogs",
-      "away": "North Carolina Central Eagles",
-      "line": -17.5,
-      "total_line": 138.5,
+      "game_id": "401906872",
+      "start": "2026-12-12T22:30Z",
+      "home": "Texas Longhorns",
+      "away": "Miami Hurricanes",
+      "line": -1.5,
+      "total_line": 153.5,
       "m1": {
-        "away": 69.5,
-        "home": 75.0,
-        "ats": -12.0,
-        "tot": 6.0
+        "away": 87.6,
+        "home": 83.9,
+        "ats": -5.2,
+        "tot": 18.0
       },
       "m2": {
-        "away": 64.3,
-        "home": 78.9,
-        "ats": -2.9,
-        "tot": 4.7,
-        "tot_adj": -0.7
+        "away": 80.8,
+        "home": 81.1,
+        "ats": -1.2,
+        "tot": 8.4,
+        "tot_adj": 1.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -535,24 +535,24 @@
       "ou_play_to": null
     },
     {
-      "game_id": "401925016",
-      "start": "2026-12-12T02:30Z",
-      "home": "Oregon State Beavers",
-      "away": "Lamar Cardinals",
-      "line": -12.5,
-      "total_line": 165.5,
+      "game_id": "401909792",
+      "start": "2026-12-13T01:00Z",
+      "home": "UConn Huskies",
+      "away": "Kansas Jayhawks",
+      "line": 1.5,
+      "total_line": 151.5,
       "m1": {
-        "away": 90.7,
-        "home": 83.8,
-        "ats": -19.4,
-        "tot": 9.0
+        "away": 81.3,
+        "home": 82.2,
+        "ats": 2.4,
+        "tot": 12.0
       },
       "m2": {
-        "away": 79.1,
-        "home": 88.5,
-        "ats": -3.2,
-        "tot": 2.1,
-        "tot_adj": -3.2
+        "away": 82.9,
+        "home": 76.6,
+        "ats": -4.9,
+        "tot": 8.0,
+        "tot_adj": 1.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -591,162 +591,6 @@
   ],
   "recent": [
     {
-      "game_id": "401909712",
-      "start": "2026-12-09T23:00Z",
-      "home": "Pittsburgh Panthers",
-      "away": "West Virginia Mountaineers",
-      "market": "TOTAL",
-      "play": "OVER",
-      "line": 2.5,
-      "total_line": 136.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
-      "game_id": "401926148",
-      "start": "2026-12-10T00:00Z",
-      "home": "SIU Edwardsville Cougars",
-      "away": "North Dakota Fighting Hawks",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -2.5,
-      "total_line": 139.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401925951",
-      "start": "2026-12-09T19:00Z",
-      "home": "Weber State Wildcats",
-      "away": "Washington State Cougars",
-      "market": "TOTAL",
-      "play": "UNDER",
-      "line": 7.5,
-      "total_line": 159.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
-      "game_id": "401911266",
-      "start": "2026-12-10T00:00Z",
-      "home": "Siena Saints",
-      "away": "St. Bonaventure Bonnies",
-      "market": "ATS",
-      "play": "HOME",
-      "line": 2.5,
-      "total_line": 160.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
-      "game_id": "401921886",
-      "start": "2026-12-10T01:30Z",
-      "home": "Maryland Terrapins",
-      "away": "Michigan State Spartans",
-      "market": "TOTAL",
-      "play": "OVER",
-      "line": 4.5,
-      "total_line": 144.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401909558",
-      "start": "2026-12-10T02:00Z",
-      "home": "Boston College Eagles",
-      "away": "Northeastern Huskies",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -15.5,
-      "total_line": 142.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401911047",
-      "start": "2026-12-10T00:00Z",
-      "home": "Central Michigan Chippewas",
-      "away": "Kent State Golden Flashes",
-      "market": "ATS",
-      "play": "HOME",
-      "line": 4.5,
-      "total_line": 150.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401909530",
-      "start": "2026-12-10T00:30Z",
-      "home": "Marquette Golden Eagles",
-      "away": "New Hampshire Wildcats",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -32.5,
-      "total_line": 135.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401927384",
-      "start": "2026-12-10T01:00Z",
-      "home": "Murray State Racers",
-      "away": "Arkansas-Pine Bluff Golden Lions",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -42.5,
-      "total_line": 161.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
-      "game_id": "401927384",
-      "start": "2026-12-10T01:00Z",
-      "home": "Murray State Racers",
-      "away": "Arkansas-Pine Bluff Golden Lions",
-      "market": "TOTAL",
-      "play": "UNDER",
-      "line": -42.5,
-      "total_line": 161.5,
-      "units": -1.1,
-      "result": "L",
-      "started": true
-    },
-    {
-      "game_id": "401909755",
-      "start": "2026-12-10T01:00Z",
-      "home": "Baylor Bears",
-      "away": "Queens University Royals",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -26.5,
-      "total_line": 164.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
-      "game_id": "401929188",
-      "start": "2026-12-10T02:00Z",
-      "home": "Gonzaga Bulldogs",
-      "away": "Incarnate Word Cardinals",
-      "market": "ATS",
-      "play": "AWAY",
-      "line": -35.5,
-      "total_line": 149.5,
-      "units": 1.0,
-      "result": "W",
-      "started": true
-    },
-    {
       "game_id": "401909778",
       "start": "2026-12-11T00:00Z",
       "home": "Iowa Hawkeyes",
@@ -773,6 +617,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-11T05:50+00:00",
+  "results_updated_at": "2026-12-11T08:04+00:00",
   "void_days": []
 }
