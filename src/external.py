@@ -152,9 +152,11 @@ def parse_torvik_paste(text: str) -> pd.DataFrame:
     """
     import io
     head = text.lstrip()[:400].lower()
-    if "," in head.splitlines()[0] if head else False:
-        if "adjoe" in head:
-            df = pd.read_csv(io.StringIO(text.strip()))
+    first = head.splitlines()[0] if head else ""
+    if "adjoe" in first and ("," in first or "\t" in first):
+        if True:
+            # the CSV, as text or as it pastes out of a browser (tabs)
+            df = pd.read_csv(io.StringIO(text.strip()), sep="\t" if "\t" in first else ",")
             cols = {c.lower().strip(): c for c in df.columns}
             tc, oc, dc = cols.get("team"), cols.get("adjoe"), cols.get("adjde")
             tpc = next((cols[k] for k in ("adjt", "adj t", "adj t.", "adj_t", "adj tempo", "tempo") if k in cols), None)
