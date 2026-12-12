@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:44+00:00",
+  "updated_at": "2026-12-12T16:48+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -31,6 +31,10 @@
       "b": 0.778,
       "a_solo": 1.437,
       "n": 746,
+      "c": 0.0,
+      "tv_n": 0,
+      "tv_on": false,
+      "tv_eval": "not enough games",
       "kenpom_share": 0.68
     }
   },
@@ -455,9 +459,9 @@
       "edge": 7.35,
       "stake": 0.0,
       "notes": "Illinois Fighting Illini: Zvonimir Ivisic (missed 1)",
-      "best_line": 177.5,
-      "best_odds": -105,
-      "book": "FanDuel",
+      "best_line": 176.5,
+      "best_odds": 101,
+      "book": "Kalshi",
       "agree": false,
       "play_to": 174.0,
       "tracking": true,
@@ -466,6 +470,14 @@
       "gap": 7.31,
       "best": false,
       "quotes": [
+        {
+          "book": "Kalshi",
+          "line": 176.5,
+          "odds": 101,
+          "prob": 0.5598,
+          "ev": 0.1251,
+          "qualifies": true
+        },
         {
           "book": "FanDuel",
           "line": 177.5,
@@ -480,14 +492,6 @@
           "odds": -105,
           "prob": 0.5691,
           "ev": 0.1111,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 176.5,
-          "odds": -103,
-          "prob": 0.5598,
-          "ev": 0.1032,
           "qualifies": true
         },
         {
@@ -1062,8 +1066,8 @@
       "stake": 0.0,
       "notes": "Eastern Illinois Panthers: Tanner Vogel (missed 1), Markus Blackwell (missed 1), Jaden Miller (missed 3); Arkansas-Pine Bluff Golden Lions: Macaleab Rich (missed 3), Harrison Pickett (missed 5)",
       "best_line": 141.5,
-      "best_odds": -103,
-      "book": "Kalshi",
+      "best_odds": -105,
+      "book": "FanDuel",
       "agree": false,
       "play_to": 143.5,
       "tracking": true,
@@ -1072,14 +1076,6 @@
       "gap": 5.96,
       "best": false,
       "quotes": [
-        {
-          "book": "Kalshi",
-          "line": 141.5,
-          "odds": -103,
-          "prob": 0.5564,
-          "ev": 0.0966,
-          "qualifies": true
-        },
         {
           "book": "FanDuel",
           "line": 141.5,
@@ -1118,6 +1114,14 @@
           "odds": -106,
           "prob": 0.5564,
           "ev": 0.0813,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 141.5,
+          "odds": -107,
+          "prob": 0.5564,
+          "ev": 0.0764,
           "qualifies": true
         },
         {
@@ -1509,6 +1513,14 @@
           "qualifies": true
         },
         {
+          "book": "Kalshi",
+          "line": 147.5,
+          "odds": -112,
+          "prob": 0.5534,
+          "ev": 0.0475,
+          "qualifies": true
+        },
+        {
           "book": "FanDuel",
           "line": 148.5,
           "odds": -110,
@@ -1530,14 +1542,6 @@
           "odds": -110,
           "prob": 0.544,
           "ev": 0.0385,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 147.5,
-          "odds": -116,
-          "prob": 0.5534,
-          "ev": 0.0305,
           "qualifies": true
         }
       ],
@@ -1761,8 +1765,8 @@
       "stake": 0.0,
       "notes": "Gonzaga Bulldogs: Javon Bennett (missed 6)",
       "best_line": 160.5,
-      "best_odds": -103,
-      "book": "Kalshi",
+      "best_odds": -105,
+      "book": "FanDuel",
       "agree": false,
       "play_to": 159.5,
       "tracking": true,
@@ -1771,14 +1775,6 @@
       "gap": 4.95,
       "best": false,
       "quotes": [
-        {
-          "book": "Kalshi",
-          "line": 160.5,
-          "odds": -103,
-          "prob": 0.5469,
-          "ev": 0.0779,
-          "qualifies": true
-        },
         {
           "book": "FanDuel",
           "line": 160.5,
@@ -1833,6 +1829,14 @@
           "odds": -110,
           "prob": 0.5375,
           "ev": 0.0261,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 161.5,
+          "odds": -121,
+          "prob": 0.5563,
+          "ev": 0.0161,
           "qualifies": true
         }
       ],
@@ -1954,25 +1958,33 @@
       "mkt": "TOTAL",
       "side": "OVER",
       "side_code": "OVER",
-      "line": 130.0,
+      "line": 129.5,
       "odds": -112,
       "proj": 0.3,
       "total": 133.5,
-      "p": 0.5335,
-      "edge": 3.03,
+      "p": 0.5382,
+      "edge": 3.5,
       "stake": 0.0,
       "notes": "Wagner Seahawks: Gavin Edwards (missed 1)",
-      "best_line": 128.5,
-      "best_odds": -110,
-      "book": "theScore Bet",
+      "best_line": 127.5,
+      "best_odds": -113,
+      "book": "DraftKings",
       "agree": false,
       "play_to": 130.0,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 3.53,
+      "gap": 4.03,
       "best": false,
       "quotes": [
+        {
+          "book": "DraftKings",
+          "line": 127.5,
+          "odds": -113,
+          "prob": 0.5571,
+          "ev": 0.0501,
+          "qualifies": true
+        },
         {
           "book": "theScore Bet",
           "line": 128.5,
@@ -1982,27 +1994,19 @@
           "qualifies": true
         },
         {
-          "book": "DraftKings",
-          "line": 128.5,
-          "odds": -112,
-          "prob": 0.5477,
-          "ev": 0.0366,
-          "qualifies": true
-        },
-        {
           "book": "FanDuel",
-          "line": 129.5,
+          "line": 128.5,
           "odds": -115,
-          "prob": 0.5382,
-          "ev": 0.0062,
+          "prob": 0.5477,
+          "ev": 0.0239,
           "qualifies": true
         },
         {
           "book": "Kalshi",
           "line": 128.5,
-          "odds": -126,
+          "odds": -121,
           "prob": 0.5477,
-          "ev": -0.0177,
+          "ev": 0.0003,
           "qualifies": true
         },
         {
@@ -2031,12 +2035,12 @@
         }
       ],
       "similar": {
-        "w": 64,
-        "l": 48,
-        "pct": 0.571,
-        "units": 11.2,
-        "score": 0.5494,
-        "match": "Nov-Dec, 3-4 pt gap, overs"
+        "w": 44,
+        "l": 49,
+        "pct": 0.473,
+        "units": -9.9,
+        "score": 0.4825,
+        "match": "Nov-Dec, 4-5 pt gap, overs"
       }
     },
     {
@@ -2386,6 +2390,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-12T16:44+00:00",
+  "results_updated_at": "2026-12-12T16:48+00:00",
   "void_days": []
 }
