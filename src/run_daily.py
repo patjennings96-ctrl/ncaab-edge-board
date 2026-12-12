@@ -149,12 +149,17 @@ def in_bet_window(start) -> bool:
     return (m0, d0) <= (d.month, d.day) <= (m1, d1)
 
 
-def _shop(row, side: str, p_fn, kelly_mult: float, max_stake: float = 5.0) -> dict:
+def _shop(row, side: str, p_fn, kelly_mult: float, max_stake: float = 5.0, ok_line=None) -> dict:
     """
     Pick the book to bet: every quote for this side is scored by expected
     value with the model's win probability at that book's line, so a better
     number and a better price are weighed together (+4 at -105 can beat +4.5
     at -125). Returns the best quote, its stake, and all quotes ranked.
+
+    ok_line(line) -> bool: only books whose line still meets the play's rules
+    (the play-to number) can be the pick. A better price at a line past the
+    play-to (Siena-UAlbany, Dec 12: under 165.5 +105 when the play needed
+    167.5) is listed but not chosen.
     """
     import json as _json
     from edge import kelly_fraction, american_to_decimal
@@ -175,6 +180,11 @@ def _shop(row, side: str, p_fn, kelly_mult: float, max_stake: float = 5.0) -> di
         ranked.append({"book": book, "line": float(line), "odds": int(odds),
                        "prob": round(p, 4), "ev": round(ev, 4)})
     ranked.sort(key=lambda q: -q["ev"])
+    if ok_line is not None:
+        for q in ranked:
+            q["qualifies"] = bool(ok_line(q["line"]))
+        good = [q for q in ranked if q["qualifies"]]
+        ranked = good + [q for q in ranked if not q["qualifies"]]
     top = ranked[0]
     stake = min(kelly_mult * kelly_fraction(top["prob"], top["odds"]) * 100.0, max_stake)
     return {"best_line": top["line"], "best_odds": top["odds"], "best_book": top["book"],
@@ -432,8 +442,10 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                 r["model_prob"] = round(p0, 4)
                 r["edge_pct"] = round(100 * (p0 - sp.fair_prob), 2)
                 r["stake_units"] = round(min(kelly_mult * kelly_fraction(p0, sp.odds) * 100, MAX_STAKE_SPREAD), 3)
-                r.update(_shop(row, sp.side, pf, kelly_mult, max_stake=MAX_STAKE_SPREAD))
-                r["play_to"] = play_to("SPREAD", sp.side, row.pred_margin, sig, MIN_POINTS_SPREAD, min_edge)
+                pt = play_to("SPREAD", sp.side, row.pred_margin, sig, MIN_POINTS_SPREAD, min_edge)
+                r.update(_shop(row, sp.side, pf, kelly_mult, max_stake=MAX_STAKE_SPREAD,
+                               ok_line=lambda L, pt=pt: L >= pt - 1e-9))
+                r["play_to"] = pt
                 r["agree"] = cal.get("ATS", "") == sp.side
                 if kc["ready"]:
                     # quarter Kelly at the best book (from _shop), cap 3u
@@ -471,8 +483,10 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                 r["gap"] = round(gap(tot.line), 2)
                 r["model_prob"] = round(p0, 4)
                 r["edge_pct"] = round(100 * (p0 - tot.fair_prob), 2)
-                r.update(_shop(row, tot.side, pf, kelly_mult))
-                r["play_to"] = play_to("TOTAL", tot.side, row.pred_total, sig, MIN_POINTS_TOTAL, min_edge)
+                pt = play_to("TOTAL", tot.side, row.pred_total, sig, MIN_POINTS_TOTAL, min_edge)
+                ok = (lambda L, pt=pt: L <= pt + 1e-9) if tot.side == "OVER" else (lambda L, pt=pt: L >= pt - 1e-9)
+                r.update(_shop(row, tot.side, pf, kelly_mult, ok_line=ok))
+                r["play_to"] = pt
                 r["agree"] = cal.get("TOTAL", "") == tot.side
                 # totals both models agree on: to win 1.5u (Pat: keep it to see how it does)
                 r["to_win"] = TO_WIN_UNITS * (AGREE_TOTAL_MULT if r["agree"] else 1.0)
