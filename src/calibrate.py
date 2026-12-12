@@ -11,6 +11,7 @@ Every run logs, for each untipped game, the pieces of the projection
     kp_s      strength gap from the KenPom paste alone (blank if no fresh paste)
     own_t     total from our own ratings
     kp_t      total from the KenPom paste alone
+    tv_s/tv_t the same from the Torvik paste alone (blank without a fresh one)
 
 Margin.  Our ratings squeeze teams together early in the season (they need a
 stretch of ~1.6-1.7x in November); KenPom's do not (~1.1x). Stretching the
@@ -23,6 +24,14 @@ and overrated favorites by ~1.7 points. Each source now gets its own weight:
 light pull toward the old 50/50 recipe (a = 0.8, b = 0.5) so a short or noisy
 sample cannot swing them. As our ratings absorb real games, `a` earns weight on
 its own. Without a fresh KenPom paste: margin = hca_pts + a_solo * own_s.
+
+Torvik.  Added Dec 12 2026 on trial. It enters only as a correction to the
+KenPom piece:  + c * (tv_s - kp_s). The two rate teams almost the same way, so
+what Torvik can add is where it disagrees with KenPom. c is fit on finished
+games with a pull toward 0 worth TV_PRIOR_GAMES games, and it is switched on
+only after a walk-forward test (each day predicted from earlier days only)
+over at least TV_MIN_GAMES graded games shows the margin error is smaller with
+it than without. Until then it is tracked, not used.
 
 Total.  total = average of own_t and kp_t (own_t alone without KenPom)
         + level, the recent average miss (actual - projected). November is
@@ -46,6 +55,11 @@ PRIOR_AB = (0.8, 0.5)         # the old recipe: 50/50 blend with our half stretc
 PRIOR_GAMES = 30              # how many games the pull toward PRIOR_AB is worth
 SOLO_PRIOR, SOLO_GAMES = 1.6, 30
 A_RANGE, B_RANGE = (0.0, 2.0), (0.0, 1.5)
+
+TV_PRIOR_GAMES = 150         # pull of the Torvik weight toward 0
+TV_MIN_GAMES = 200           # graded games before the walk-forward test can switch Torvik on
+TV_DAYS = 28                 # fit window for the Torvik weight
+C_RANGE = (-0.5, 1.0)
 
 LEVEL_DAYS = 14
 LEVEL_PRIOR, LEVEL_GAMES = 5.0, 30
@@ -127,6 +141,56 @@ def margin_weights(d: pd.DataFrame, now=None) -> dict:
     return out
 
 
+def _fit_c(d: pd.DataFrame, a: float, b: float) -> float:
+    """Ridge fit of c in  margin - hca - a*own - b*kp = c*(tv - kp),  pulled to 0."""
+    x = (d["tv_s"] - d["kp_s"]).values
+    y = (d["margin"] - d["hca_pts"] - a * d["own_s"] - b * d["kp_s"]).values
+    lam = TV_PRIOR_GAMES * max(float(np.var(x)), 1e-6)
+    return float(np.clip(float((x * y).sum()) / (float((x ** 2).sum()) + lam), *C_RANGE))
+
+
+def _with_tv(d: pd.DataFrame) -> pd.DataFrame:
+    if d.empty or "tv_s" not in d.columns:
+        return d.iloc[0:0]
+    return d.dropna(subset=["kp_s", "tv_s"])
+
+
+def torvik_weight(d: pd.DataFrame, now=None) -> dict:
+    """c for the Torvik correction, and whether it has earned a place yet."""
+    out = {"c": 0.0, "tv_n": 0, "tv_on": False, "tv_eval": "not enough games"}
+    t_all = _with_tv(d)
+    if t_all.empty:
+        return out
+    out["tv_n"] = int(len(t_all))
+    w = margin_weights(d, now)
+    recent = _with_tv(_recent(d, TV_DAYS, now))
+    c = _fit_c(recent, w["a"], w["b"]) if len(recent) >= 30 else 0.0
+    out["c"] = round(c, 3)
+    # walk-forward: each day priced with weights fit on earlier days only
+    t_all = t_all.copy()
+    t_all["day"] = pd.to_datetime(t_all["start"], utc=True).dt.tz_convert("America/Phoenix").dt.date
+    se0 = se1 = 0.0
+    n = 0
+    for day in sorted(t_all["day"].unique()):
+        cut = pd.Timestamp(day).tz_localize("America/Phoenix").tz_convert("UTC")
+        before = d[d["t"] < cut]
+        wd = margin_weights(before, cut)
+        tb = _with_tv(_recent(before, TV_DAYS, cut))
+        if len(tb) < 30:
+            continue
+        cd = _fit_c(tb, wd["a"], wd["b"])
+        g = t_all[t_all["day"] == day]
+        base = g["hca_pts"] + wd["a"] * g["own_s"] + wd["b"] * g["kp_s"]
+        se0 += float(((g["margin"] - base) ** 2).sum())
+        se1 += float(((g["margin"] - base - cd * (g["tv_s"] - g["kp_s"])) ** 2).sum())
+        n += len(g)
+    if n:
+        r0, r1 = (se0 / n) ** 0.5, (se1 / n) ** 0.5
+        out["tv_eval"] = f"{n} games, error {r0:.2f} without vs {r1:.2f} with"
+        out["tv_on"] = bool(n >= TV_MIN_GAMES and r1 < r0)
+    return out
+
+
 def raw_total(own_t, kp_t):
     own_t, kp_t = pd.to_numeric(own_t, errors="coerce"), pd.to_numeric(kp_t, errors="coerce")
     return np.where(pd.isna(kp_t), own_t, 0.5 * own_t + 0.5 * kp_t)
@@ -141,6 +205,10 @@ def total_level(d: pd.DataFrame, now=None) -> dict:
     return {"level": float((miss.sum() + LEVEL_GAMES * LEVEL_PRIOR) / (len(miss) + LEVEL_GAMES)), "n": int(len(miss))}
 
 
-def predict_margin(hca_pts, own_s, kp_s, w: dict):
+def predict_margin(hca_pts, own_s, kp_s, w: dict, tv_s=None):
     kp = pd.to_numeric(kp_s, errors="coerce")
-    return np.where(pd.isna(kp), hca_pts + w["a_solo"] * own_s, hca_pts + w["a"] * own_s + w["b"] * kp)
+    m = np.where(pd.isna(kp), hca_pts + w["a_solo"] * own_s, hca_pts + w["a"] * own_s + w["b"] * kp)
+    if tv_s is not None and w.get("tv_on") and w.get("c"):
+        diff = (pd.to_numeric(tv_s, errors="coerce") - kp).fillna(0.0)
+        m = m + w["c"] * np.asarray(diff)
+    return m

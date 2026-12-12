@@ -445,9 +445,12 @@ function renderKenpom(){
   const shareTxt = sh != null
     ? `Edge Board spreads currently lean ${sh}% on KenPom and ${100 - sh}% on its own ratings (re-fit daily from results); totals blend them ${blend}/${100 - blend}.`
     : `Edge Board ratings are ${blend}% KenPom, ${100 - blend}% its own.`;
+  const tvTxt = mw && mw.tv_n ? (mw.tv_on
+      ? ` Torvik: in use (weight ${mw.c.toFixed(2)} on where it differs from KenPom; ${esc(mw.tv_eval)}).`
+      : ` Torvik: on trial, not used yet (${mw.tv_n} games logged; ${esc(mw.tv_eval)}).`) : "";
   if (k.in_use && age < max) {
     el.className = "inputs" + (age >= max - 1 ? " stale" : "");
-    el.innerHTML = `<b>KenPom: in use</b>Paste from ${when} (${ago}). ${shareTxt} Cal's Model 2 runs on KenPom.`
+    el.innerHTML = `<b>KenPom: in use</b>Paste from ${when} (${ago}). ${shareTxt} Cal's Model 2 runs on KenPom.${tvTxt}`
       + (age >= max - 1 ? ` It stops being used after ${max} days: ${paste}.` : "");
   } else {
     el.className = "inputs stale";

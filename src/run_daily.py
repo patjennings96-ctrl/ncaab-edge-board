@@ -534,11 +534,17 @@ def run(demo: bool = True, sheet_id: str | None = None):
         import players as P
         X.refresh_stamps()          # KenPom paste -> teams.csv; date stamps for freshness
         own_ratings = ratings
-        ext_sources = X.load_team_sources(names)
+        all_sources = X.load_team_sources(names)
+        # Torvik is kept out of the blends: it is logged as its own piece of the
+        # margin and only gets weight once it shows it helps (calibrate.py)
+        ext_sources = [s_ for s_ in all_sources if s_["source"].iloc[0] != "torvik"]
+        tv_sources = [s_ for s_ in all_sources if s_["source"].iloc[0] == "torvik"]
         ratings = X.blend_team_ratings(ratings, ext_sources)
         # KenPom alone, on our possession scale: its own piece of the margin
         kp_ratings = X.blend_team_ratings(own_ratings, ext_sources, weight=1.0, center_tempo=True) \
             if ext_sources else None
+        tv_ratings = X.blend_team_ratings(own_ratings, tv_sources, weight=1.0, center_tempo=True) \
+            if tv_sources else None
         roster = P.load_player_games(extra["season"])
         roster = roster.drop_duplicates("player_id", keep="last").set_index("player_id")[["name", "team_id"]]
         ext_players = X.load_player_sources(names, roster) if not roster.empty else None
@@ -612,16 +618,21 @@ def run(demo: bool = True, sheet_id: str | None = None):
             # with a and b re-fit on recent results (see calibrate.py). Replaces
             # the single stretch on the 50/50 blend, which overrated favorites.
             import calibrate as C
-            comp = margin_components(preds, own_ratings, kp_ratings)
+            comp = margin_components(preds, own_ratings, kp_ratings, tv_ratings)
             done = C.finished(extra["season"], extra["cur_raw"])
             margin_fit = C.margin_weights(done)
-            preds["pred_margin"] = C.predict_margin(comp["hca_pts"], comp["own_s"], comp["kp_s"], margin_fit)
+            margin_fit.update(C.torvik_weight(done))
+            preds["pred_margin"] = C.predict_margin(comp["hca_pts"], comp["own_s"], comp["kp_s"], margin_fit,
+                                                    tv_s=comp["tv_s"])
             if not done.empty and done["kp_s"].notna().any():
                 so, sk = float(done["own_s"].std()), float(done["kp_s"].std())
                 margin_fit["kenpom_share"] = round(margin_fit["b"] * sk / max(margin_fit["a"] * so + margin_fit["b"] * sk, 1e-9), 2)
             margin_fit = {k_: (round(v, 3) if isinstance(v, float) else v) for k_, v in margin_fit.items()}
             print(f"[calibration] margin weights: ours {margin_fit['a']:.2f}, KenPom {margin_fit['b']:.2f} "
                   f"({margin_fit['n']} recent games; ours alone {margin_fit['a_solo']:.2f})")
+            print(f"[calibration] Torvik: {'ON' if margin_fit['tv_on'] else 'tracking only'}, weight "
+                  f"{margin_fit['c']:.2f} on (Torvik gap - KenPom gap); {margin_fit['tv_n']} graded games, "
+                  f"walk-forward test {margin_fit['tv_eval']}")
             C.log_components(comp, extra["season"])
             log_projections(preds, extra["season"], ps["prior_games"], k)
         if ctx is not None:
@@ -674,18 +685,22 @@ def run(demo: bool = True, sheet_id: str | None = None):
     return card
 
 
-def margin_components(preds: pd.DataFrame, own, kp) -> pd.DataFrame:
-    """Per game: home-court points and the strength gap / total from our ratings
-    and from KenPom alone (neutral floor). kp is None without a fresh paste."""
+def margin_components(preds: pd.DataFrame, own, kp, tv=None) -> pd.DataFrame:
+    """Per game: home-court points and the strength gap / total from our ratings,
+    from KenPom alone and from Torvik alone (neutral floor). kp / tv are None
+    without a fresh paste."""
     rows = []
     for r in preds.itertuples(index=False):
         o = own.project(r.home, r.away, neutral=True)
         k = kp.project(r.home, r.away, neutral=True) if kp is not None else None
+        t = tv.project(r.home, r.away, neutral=True) if tv is not None else None
         h = getattr(r, "custom_hca", 0.0)
         rows.append({"game_id": str(r.game_id), "start": str(r.start), "home": str(r.home), "away": str(r.away),
                      "hca_pts": round(2.0 * (0.0 if pd.isna(h) else h) * r.proj_poss / 100.0, 3),
                      "own_s": round(o["proj_margin"], 3), "kp_s": round(k["proj_margin"], 3) if k else np.nan,
-                     "own_t": round(o["proj_total"], 2), "kp_t": round(k["proj_total"], 2) if k else np.nan})
+                     "own_t": round(o["proj_total"], 2), "kp_t": round(k["proj_total"], 2) if k else np.nan,
+                     "tv_s": round(t["proj_margin"], 3) if t else np.nan,
+                     "tv_t": round(t["proj_total"], 2) if t else np.nan})
     return pd.DataFrame(rows, index=preds.index)
 
 

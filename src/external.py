@@ -128,18 +128,106 @@ def parse_kenpom_paste(text: str) -> pd.DataFrame:
     return pd.DataFrame(rows).drop_duplicates("team")
 
 
+TORVIK_PASTE = os.path.join(EXT_DIR, "torvik", "paste.txt")
+_NUMX = re.compile(r"^[+-]?(\d+\.?\d*|\.\d+)$")
+_GAME = re.compile(r"^\((H|A|N)\)$")
+# Torvik's ratings table, after Rec: each stat with its rank under it
+_TV_STATS = ["adjoe", "adjde", "barthag", "efg", "efgd", "tor", "tord", "orb", "drb", "ftr",
+             "ftrd", "2p", "2pd", "3p", "3pd", "3pr", "3prd", "adjt", "wab"]
+
+
+def _plausible(o, d, t) -> bool:
+    return 80 <= o <= 145 and 75 <= d <= 135 and (t is None or 55 <= t <= 82)
+
+
+def parse_torvik_paste(text: str) -> pd.DataFrame:
+    """
+    Torvik (T-Rank) ratings, pasted one of two ways:
+      1. the CSV at barttorvik.com/2027_team_results.csv (open it, select all,
+         copy): columns rank, team, conf, record, adjoe, oe Rank, adjde, ...
+      2. the ratings table on barttorvik.com/trank.php, selected and copied:
+         Rk  Team [next game]  Conf  G  Rec  AdjOE rk  AdjDE rk  ...  Adj T. rk  WAB rk
+         (a cell's rank can land on its own line, so the paste is read as one
+         stream of words rather than line by line).
+    """
+    import io
+    head = text.lstrip()[:400].lower()
+    if "," in head.splitlines()[0] if head else False:
+        if "adjoe" in head:
+            df = pd.read_csv(io.StringIO(text.strip()))
+            cols = {c.lower().strip(): c for c in df.columns}
+            tc, oc, dc = cols.get("team"), cols.get("adjoe"), cols.get("adjde")
+            tpc = next((cols[k] for k in ("adjt", "adj t", "adj t.", "adj_t", "adj tempo", "tempo") if k in cols), None)
+            if not (tc and oc and dc):
+                return pd.DataFrame(columns=["team", "adjo", "adjd", "adjt"])
+            out = pd.DataFrame({"team": df[tc].astype(str).str.strip(),
+                                "adjo": pd.to_numeric(df[oc], errors="coerce"),
+                                "adjd": pd.to_numeric(df[dc], errors="coerce"),
+                                "adjt": pd.to_numeric(df[tpc], errors="coerce") if tpc else None})
+            out = out.dropna(subset=["adjo", "adjd"])
+            ok = [_plausible(r.adjo, r.adjd, None if pd.isna(r.adjt) else r.adjt) for r in out.itertuples()]
+            return out[ok].round({"adjo": 2, "adjd": 2, "adjt": 2}).drop_duplicates("team").reset_index(drop=True)
+    tok = text.replace("\t", " ").split()
+    recs = [i for i, t in enumerate(tok) if _WL.match(t)]
+    if not recs:
+        return pd.DataFrame(columns=["team", "adjo", "adjd", "adjt"])
+    # with ranks under each stat there are 2 numbers per stat
+    run = 0
+    for t in tok[recs[0] + 1:]:
+        if not _NUMX.match(t):
+            break
+        run += 1
+    per = 2 if run >= 2 * len(_TV_STATS) else 1
+    n_num = per * len(_TV_STATS)
+    io_, id_, it_ = (per * _TV_STATS.index(k) for k in ("adjoe", "adjde", "adjt"))
+    rows, pos = [], 0
+    for i in recs:
+        if i < pos or i < 3:
+            continue
+        # team words sit between the rank and the conference; the next game
+        # ("(H) 112 Penn St.") can follow the name. Team names have no bare
+        # numbers, so the rank is the last whole number before the name.
+        g = next((k for k in range(pos, i - 2) if _GAME.match(tok[k])), i - 2)
+        start = next((j for j in range(g - 1, pos - 1, -1) if tok[j].isdigit()), None)
+        if start is None:
+            continue
+        name = tok[start + 1:g]
+        if len(name) > 1 and name[-1].isdigit():            # tournament seed
+            name = name[:-1]
+        nums = []
+        k = i + 1
+        while k < len(tok) and len(nums) < n_num and _NUMX.match(tok[k]):
+            nums.append(float(tok[k]))
+            k += 1
+        pos = k
+        if len(nums) < n_num or not name:
+            continue
+        o, d, t = nums[io_], nums[id_], nums[it_]
+        if _plausible(o, d, t):
+            rows.append({"team": " ".join(name), "adjo": o, "adjd": d, "adjt": t})
+    return pd.DataFrame(rows, columns=["team", "adjo", "adjd", "adjt"]).drop_duplicates("team")
+
+
+def _convert_paste(src: str, path: str, parser, what: str) -> None:
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8", errors="replace") as f:
+        text = f.read()
+    if not text.strip():
+        return
+    df = parser(text)
+    if len(df) >= 200:
+        df.to_csv(os.path.join(EXT_DIR, src, "teams.csv"), index=False)
+        print(f"[external] {src} paste: {len(df)} teams")
+    else:
+        print(f"[external] {src} paste: only {len(df)} rows parsed; {what}")
+
+
 def refresh_stamps() -> None:
-    """Convert a KenPom paste to teams.csv and update freshness stamps."""
-    if os.path.exists(KENPOM_PASTE):
-        with open(KENPOM_PASTE, encoding="utf-8", errors="replace") as f:
-            text = f.read()
-        if text.strip():
-            df = parse_kenpom_paste(text)
-            if len(df) >= 200:
-                df.to_csv(os.path.join(EXT_DIR, "kenpom", "teams.csv"), index=False)
-                print(f"[external] KenPom paste: {len(df)} teams")
-            else:
-                print(f"[external] KenPom paste: only {len(df)} rows parsed; copy the whole ratings table")
+    """Convert the KenPom and Torvik pastes to teams.csv and update freshness stamps."""
+    _convert_paste("kenpom", KENPOM_PASTE, parse_kenpom_paste, "copy the whole ratings table")
+    _convert_paste("torvik", TORVIK_PASTE, parse_torvik_paste,
+                   "copy all of barttorvik.com/2027_team_results.csv or the whole T-Rank table")
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     for src in SOURCES:
         folder = os.path.join(EXT_DIR, src)
