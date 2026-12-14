@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:48+00:00",
+  "updated_at": "2026-12-14T03:45+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,26 +16,26 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "178 graded spread plays; needs 300",
-      "plays": 178
+      "reason": "180 graded spread plays; needs 300",
+      "plays": 180
     },
     "kenpom": {
       "as_of": "2026-12-13T19:19:56Z",
-      "age_days": 0.3,
+      "age_days": 0.4,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.575,
-      "b": 0.743,
+      "a": 0.567,
+      "b": 0.75,
       "a_solo": 1.478,
-      "n": 752,
-      "c": -0.267,
+      "n": 751,
+      "c": -0.264,
       "tv_n": 81,
       "tv_on": false,
       "tv_eval": "not enough games",
-      "kenpom_share": 0.63
+      "kenpom_share": 0.64
     }
   },
   "plays": [
@@ -149,16 +149,16 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 154.5,
-      "odds": -110,
+      "odds": -114,
       "proj": 1.7,
       "total": 151.0,
       "p": 0.5337,
-      "edge": 3.37,
+      "edge": 2.5,
       "stake": 0.0,
       "notes": "",
       "best_line": 154.5,
-      "best_odds": -110,
-      "book": "theScore Bet",
+      "best_odds": -114,
+      "book": "FanDuel",
       "agree": false,
       "play_to": 154.5,
       "tracking": true,
@@ -168,38 +168,6 @@
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": 154.5,
-          "odds": -110,
-          "prob": 0.5337,
-          "ev": 0.0188,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 154.5,
-          "odds": -110,
-          "prob": 0.5337,
-          "ev": 0.0188,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 154.5,
-          "odds": -112,
-          "prob": 0.5337,
-          "ev": 0.0102,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 154.5,
-          "odds": -113,
-          "prob": 0.5337,
-          "ev": 0.006,
-          "qualifies": true
-        },
-        {
           "book": "FanDuel",
           "line": 154.5,
           "odds": -114,
@@ -208,27 +176,59 @@
           "qualifies": true
         },
         {
-          "book": "Kalshi",
+          "book": "BetMGM",
           "line": 154.5,
-          "odds": -136,
+          "odds": -115,
           "prob": 0.5337,
-          "ev": -0.0739,
+          "ev": -0.0023,
           "qualifies": true
         },
         {
-          "book": "BetMGM",
-          "line": 153.5,
-          "odds": -105,
-          "prob": 0.5242,
-          "ev": 0.0234,
-          "qualifies": false
+          "book": "DraftKings",
+          "line": 154.5,
+          "odds": -115,
+          "prob": 0.5337,
+          "ev": -0.0023,
+          "qualifies": true
         },
         {
-          "book": "DraftKings",
+          "book": "theScore Bet",
+          "line": 154.5,
+          "odds": -115,
+          "prob": 0.5337,
+          "ev": -0.0023,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 154.5,
+          "odds": -116,
+          "prob": 0.5337,
+          "ev": -0.0063,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
           "line": 153.5,
           "odds": -110,
           "prob": 0.5242,
           "ev": 0.0007,
+          "qualifies": false
+        },
+        {
+          "book": "Bally Bet",
+          "line": 153.5,
+          "odds": -112,
+          "prob": 0.5242,
+          "ev": -0.0078,
+          "qualifies": false
+        },
+        {
+          "book": "BetRivers",
+          "line": 153.5,
+          "odds": -113,
+          "prob": 0.5242,
+          "ev": -0.0119,
           "qualifies": false
         }
       ],
@@ -251,7 +251,7 @@
       "side_code": "OVER",
       "line": 153.5,
       "odds": -110,
-      "proj": -3.7,
+      "proj": -3.8,
       "total": 157.1,
       "p": 0.5339,
       "edge": 3.39,
@@ -327,9 +327,9 @@
         {
           "book": "Kalshi",
           "line": 153.5,
-          "odds": -121,
+          "odds": -116,
           "prob": 0.5339,
-          "ev": -0.0249,
+          "ev": -0.0059,
           "qualifies": true
         }
       ],
@@ -1307,6 +1307,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-14T01:48+00:00",
+  "results_updated_at": "2026-12-14T03:45+00:00",
   "void_days": []
 }
