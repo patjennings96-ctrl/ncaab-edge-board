@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:45+00:00",
+  "updated_at": "2026-12-14T06:28+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -21,21 +21,21 @@
     },
     "kenpom": {
       "as_of": "2026-12-13T19:19:56Z",
-      "age_days": 0.4,
+      "age_days": 0.5,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.567,
-      "b": 0.75,
-      "a_solo": 1.478,
-      "n": 751,
-      "c": -0.264,
-      "tv_n": 81,
+      "a": 0.565,
+      "b": 0.766,
+      "a_solo": 1.494,
+      "n": 778,
+      "c": -0.287,
+      "tv_n": 109,
       "tv_on": false,
-      "tv_eval": "not enough games",
-      "kenpom_share": 0.64
+      "tv_eval": "28 games, error 12.58 without vs 12.54 with",
+      "kenpom_share": 0.65
     }
   },
   "plays": [
@@ -49,10 +49,10 @@
       "side_code": "UNDER",
       "line": 137.5,
       "odds": -114,
-      "proj": 1.6,
+      "proj": 1.5,
       "total": 133.2,
-      "p": 0.541,
-      "edge": 3.46,
+      "p": 0.5407,
+      "edge": 3.43,
       "stake": 0.0,
       "notes": "Towson Tigers: Christian Doerr (missed 1), Denis Badalau (missed 1)",
       "best_line": 137.5,
@@ -63,71 +63,71 @@
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 4.32,
+      "gap": 4.29,
       "best": false,
       "quotes": [
         {
           "book": "DraftKings",
           "line": 137.5,
           "odds": -110,
-          "prob": 0.541,
-          "ev": 0.0327,
+          "prob": 0.5407,
+          "ev": 0.0322,
           "qualifies": true
         },
         {
           "book": "Hard Rock",
           "line": 137.5,
           "odds": -110,
-          "prob": 0.541,
-          "ev": 0.0327,
+          "prob": 0.5407,
+          "ev": 0.0322,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 137.5,
+          "odds": -112,
+          "prob": 0.5407,
+          "ev": 0.0235,
           "qualifies": true
         },
         {
           "book": "Bally Bet",
           "line": 137.5,
           "odds": -113,
-          "prob": 0.541,
-          "ev": 0.0197,
+          "prob": 0.5407,
+          "ev": 0.0192,
           "qualifies": true
         },
         {
           "book": "BetRivers",
           "line": 137.5,
           "odds": -114,
-          "prob": 0.541,
-          "ev": 0.0155,
+          "prob": 0.5407,
+          "ev": 0.015,
           "qualifies": true
         },
         {
           "book": "FanDuel",
           "line": 137.5,
           "odds": -115,
-          "prob": 0.541,
-          "ev": 0.0114,
+          "prob": 0.5407,
+          "ev": 0.0109,
           "qualifies": true
         },
         {
           "book": "theScore Bet",
           "line": 137.5,
           "odds": -115,
-          "prob": 0.541,
-          "ev": 0.0114,
+          "prob": 0.5407,
+          "ev": 0.0109,
           "qualifies": true
         },
         {
           "book": "BetMGM",
           "line": 137.5,
           "odds": -115,
-          "prob": 0.541,
-          "ev": 0.0114,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 137.5,
-          "odds": -116,
-          "prob": 0.541,
-          "ev": 0.0073,
+          "prob": 0.5407,
+          "ev": 0.0109,
           "qualifies": true
         }
       ],
@@ -149,86 +149,86 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 154.5,
-      "odds": -114,
+      "odds": -112,
       "proj": 1.7,
       "total": 151.0,
-      "p": 0.5337,
-      "edge": 2.5,
+      "p": 0.5333,
+      "edge": 3.11,
       "stake": 0.0,
       "notes": "",
       "best_line": 154.5,
-      "best_odds": -114,
-      "book": "FanDuel",
+      "best_odds": -110,
+      "book": "DraftKings",
       "agree": false,
       "play_to": 154.5,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 3.55,
+      "gap": 3.5,
       "best": false,
       "quotes": [
+        {
+          "book": "DraftKings",
+          "line": 154.5,
+          "odds": -110,
+          "prob": 0.5333,
+          "ev": 0.018,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 154.5,
+          "odds": -110,
+          "prob": 0.5333,
+          "ev": 0.018,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 154.5,
+          "odds": -112,
+          "prob": 0.5333,
+          "ev": 0.0094,
+          "qualifies": true
+        },
         {
           "book": "FanDuel",
           "line": 154.5,
           "odds": -114,
-          "prob": 0.5337,
-          "ev": 0.0018,
+          "prob": 0.5333,
+          "ev": 0.001,
           "qualifies": true
         },
         {
           "book": "BetMGM",
           "line": 154.5,
           "odds": -115,
-          "prob": 0.5337,
-          "ev": -0.0023,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 154.5,
-          "odds": -115,
-          "prob": 0.5337,
-          "ev": -0.0023,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 154.5,
-          "odds": -115,
-          "prob": 0.5337,
-          "ev": -0.0023,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 154.5,
-          "odds": -116,
-          "prob": 0.5337,
-          "ev": -0.0063,
+          "prob": 0.5333,
+          "ev": -0.0031,
           "qualifies": true
         },
         {
           "book": "Hard Rock",
           "line": 153.5,
           "odds": -110,
-          "prob": 0.5242,
-          "ev": 0.0007,
+          "prob": 0.5238,
+          "ev": -0.0001,
           "qualifies": false
         },
         {
           "book": "Bally Bet",
           "line": 153.5,
           "odds": -112,
-          "prob": 0.5242,
-          "ev": -0.0078,
+          "prob": 0.5238,
+          "ev": -0.0086,
           "qualifies": false
         },
         {
           "book": "BetRivers",
           "line": 153.5,
           "odds": -113,
-          "prob": 0.5242,
-          "ev": -0.0119,
+          "prob": 0.5238,
+          "ev": -0.0127,
           "qualifies": false
         }
       ],
@@ -239,107 +239,6 @@
         "units": -23.2,
         "score": 0.4836,
         "match": "Nov-Dec, 3-4 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401917573",
-      "start": "2026-12-15T02:00Z",
-      "home": "McNeese Cowboys",
-      "away": "Santa Clara Broncos",
-      "mkt": "TOTAL",
-      "side": "OVER",
-      "side_code": "OVER",
-      "line": 153.5,
-      "odds": -110,
-      "proj": -3.8,
-      "total": 157.1,
-      "p": 0.5339,
-      "edge": 3.39,
-      "stake": 0.0,
-      "notes": "McNeese Cowboys: Corey Chest (missed 3); Santa Clara Broncos: Sash Gavalyugov (missed 4)",
-      "best_line": 153.5,
-      "best_odds": -110,
-      "book": "BetMGM",
-      "agree": false,
-      "play_to": 153.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 3.57,
-      "best": false,
-      "quotes": [
-        {
-          "book": "BetMGM",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 153.5,
-          "odds": -110,
-          "prob": 0.5339,
-          "ev": 0.0192,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 153.5,
-          "odds": -112,
-          "prob": 0.5339,
-          "ev": 0.0105,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 153.5,
-          "odds": -116,
-          "prob": 0.5339,
-          "ev": -0.0059,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 66,
-        "l": 49,
-        "pct": 0.574,
-        "units": 12.1,
-        "score": 0.5515,
-        "match": "Nov-Dec, 3-4 pt gap, overs"
       }
     }
   ],
@@ -1307,6 +1206,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-14T03:45+00:00",
+  "results_updated_at": "2026-12-14T06:28+00:00",
   "void_days": []
 }
