@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:55+00:00",
+  "updated_at": "2026-12-16T07:42+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,8 +16,8 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "180 graded spread plays; needs 300",
-      "plays": 180
+      "reason": "183 graded spread plays; needs 300",
+      "plays": 183
     },
     "kenpom": {
       "as_of": "2026-12-15T21:19:07Z",
@@ -47,63 +47,55 @@
       "mkt": "SPREAD",
       "side": "Columbia Lions",
       "side_code": "HOME",
-      "line": -12.5,
+      "line": -11.5,
       "odds": -115,
       "proj": 18.7,
       "total": 145.1,
-      "p": 0.5821,
-      "edge": 7.36,
+      "p": 0.5951,
+      "edge": 8.54,
       "stake": 0.0,
       "notes": "Columbia Lions: Mason Ritter (missed 1), Michael Madueme (missed 1); Norfolk State Spartans: J.C. Riley Jr. (missed 7), Keon Mitchell (missed 4)",
-      "best_line": -12.5,
-      "best_odds": 109,
-      "book": "Kalshi",
+      "best_line": -11.5,
+      "best_odds": -105,
+      "book": "theScore Bet",
       "agree": false,
       "play_to": -14.5,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 6.22,
+      "gap": 7.22,
       "best": false,
       "quotes": [
         {
-          "book": "Kalshi",
-          "line": -12.5,
-          "odds": 109,
-          "prob": 0.5821,
-          "ev": 0.2167,
+          "book": "theScore Bet",
+          "line": -11.5,
+          "odds": -105,
+          "prob": 0.5951,
+          "ev": 0.1619,
           "qualifies": true
         },
         {
           "book": "DraftKings",
-          "line": -11.5,
-          "odds": -104,
-          "prob": 0.5951,
-          "ev": 0.1673,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -11.5,
-          "odds": -110,
-          "prob": 0.5951,
-          "ev": 0.1361,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
           "line": -10.5,
-          "odds": -120,
+          "odds": -112,
           "prob": 0.608,
-          "ev": 0.1146,
+          "ev": 0.1508,
           "qualifies": true
         },
         {
           "book": "FanDuel",
-          "line": -12.5,
-          "odds": -110,
-          "prob": 0.5821,
-          "ev": 0.1114,
+          "line": -10.5,
+          "odds": -115,
+          "prob": 0.608,
+          "ev": 0.1366,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": -10.5,
+          "odds": -115,
+          "prob": 0.608,
+          "ev": 0.1366,
           "qualifies": true
         },
         {
@@ -128,6 +120,14 @@
           "odds": -117,
           "prob": 0.5821,
           "ev": 0.0797,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": -9.5,
+          "odds": -143,
+          "prob": 0.6207,
+          "ev": 0.0548,
           "qualifies": true
         }
       ],
@@ -317,19 +317,19 @@
           "qualifies": true
         },
         {
-          "book": "Kalshi",
-          "line": 161.5,
-          "odds": -116,
-          "prob": 0.5498,
-          "ev": 0.0238,
-          "qualifies": true
-        },
-        {
           "book": "BetRivers",
           "line": 160.5,
           "odds": -112,
           "prob": 0.5404,
           "ev": 0.0229,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 161.5,
+          "odds": -121,
+          "prob": 0.5498,
+          "ev": 0.0042,
           "qualifies": true
         }
       ],
@@ -654,11 +654,11 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 158.5,
-      "odds": -115,
+      "odds": -114,
       "proj": 23.7,
       "total": 153.6,
       "p": 0.5466,
-      "edge": 3.81,
+      "edge": 4.02,
       "stake": 0.0,
       "notes": "Florida State Seminoles: Shon Abaev (missed 4), Anthony Robinson II (missed 1); Jacksonville Dolphins: Rex Stirling (missed 2), Evan Sterck (missed 1)",
       "best_line": 158.5,
@@ -681,14 +681,6 @@
           "qualifies": true
         },
         {
-          "book": "DraftKings",
-          "line": 158.5,
-          "odds": -112,
-          "prob": 0.5466,
-          "ev": 0.0347,
-          "qualifies": true
-        },
-        {
           "book": "Bally Bet",
           "line": 158.5,
           "odds": -114,
@@ -697,19 +689,11 @@
           "qualifies": true
         },
         {
-          "book": "theScore Bet",
-          "line": 158.5,
-          "odds": -115,
-          "prob": 0.5466,
-          "ev": 0.022,
-          "qualifies": true
-        },
-        {
           "book": "BetMGM",
-          "line": 158.5,
-          "odds": -115,
-          "prob": 0.5466,
-          "ev": 0.022,
+          "line": 157.5,
+          "odds": -110,
+          "prob": 0.5372,
+          "ev": 0.0255,
           "qualifies": true
         },
         {
@@ -729,11 +713,27 @@
           "qualifies": true
         },
         {
-          "book": "Kalshi",
+          "book": "DraftKings",
           "line": 157.5,
           "odds": -112,
           "prob": 0.5372,
           "ev": 0.0168,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 157.5,
+          "odds": -115,
+          "prob": 0.5372,
+          "ev": 0.0043,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 157.5,
+          "odds": -121,
+          "prob": 0.5372,
+          "ev": -0.0189,
           "qualifies": true
         }
       ],
@@ -790,14 +790,6 @@
           "qualifies": true
         },
         {
-          "book": "Kalshi",
-          "line": 149.5,
-          "odds": -103,
-          "prob": 0.5414,
-          "ev": 0.067,
-          "qualifies": true
-        },
-        {
           "book": "DraftKings",
           "line": 150.5,
           "odds": -113,
@@ -836,6 +828,14 @@
           "prob": 0.5508,
           "ev": 0.0298,
           "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 151.5,
+          "odds": -121,
+          "prob": 0.5602,
+          "ev": 0.0233,
+          "qualifies": true
         }
       ],
       "similar": {
@@ -855,12 +855,12 @@
       "mkt": "SPREAD",
       "side": "Butler Bulldogs",
       "side_code": "HOME",
-      "line": -22.5,
+      "line": -23.5,
       "odds": -110,
       "proj": 28.1,
       "total": 150.3,
-      "p": 0.5743,
-      "edge": 7.43,
+      "p": 0.5612,
+      "edge": 6.12,
       "stake": 0.0,
       "notes": "Butler Bulldogs: Samis Calderon (missed 1)",
       "best_line": -22.5,
@@ -871,19 +871,11 @@
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 5.62,
+      "gap": 4.62,
       "best": false,
       "quotes": [
         {
           "book": "FanDuel",
-          "line": -22.5,
-          "odds": -110,
-          "prob": 0.5743,
-          "ev": 0.0963,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
           "line": -22.5,
           "odds": -110,
           "prob": 0.5743,
@@ -904,6 +896,14 @@
           "odds": -111,
           "prob": 0.5743,
           "ev": 0.0916,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": -23.5,
+          "odds": -115,
+          "prob": 0.5612,
+          "ev": 0.0491,
           "qualifies": true
         },
         {
@@ -932,12 +932,113 @@
         }
       ],
       "similar": {
-        "w": 41,
-        "l": 47,
-        "pct": 0.466,
-        "units": -10.7,
-        "score": 0.4783,
-        "match": "Nov-Dec, 5+ pt gap, 15+ spreads, favorites"
+        "w": 26,
+        "l": 27,
+        "pct": 0.491,
+        "units": -3.7,
+        "score": 0.4951,
+        "match": "Nov-Dec, 4-5 pt gap, 15+ spreads, favorites"
+      }
+    },
+    {
+      "game_id": "401920713",
+      "start": "2026-12-17T00:30Z",
+      "home": "Western Kentucky Hilltoppers",
+      "away": "Lipscomb Bisons",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 162.5,
+      "odds": -110,
+      "proj": 17.2,
+      "total": 158.0,
+      "p": 0.5422,
+      "edge": 4.22,
+      "stake": 0.0,
+      "notes": "Lipscomb Bisons: Devyn Martin (missed 9), Kennedy Okpara (missed 9), Zion Wells (missed 5)",
+      "best_line": 162.5,
+      "best_odds": -110,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 162.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.45,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 162.5,
+          "odds": -110,
+          "prob": 0.5422,
+          "ev": 0.0351,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 162.5,
+          "odds": -110,
+          "prob": 0.5422,
+          "ev": 0.0351,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 162.5,
+          "odds": -110,
+          "prob": 0.5422,
+          "ev": 0.0351,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": 162.5,
+          "odds": -110,
+          "prob": 0.5422,
+          "ev": 0.0351,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 162.5,
+          "odds": -116,
+          "prob": 0.5422,
+          "ev": 0.0096,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": 159.5,
+          "odds": -110,
+          "prob": 0.5138,
+          "ev": -0.0191,
+          "qualifies": false
+        },
+        {
+          "book": "Bally Bet",
+          "line": 159.5,
+          "odds": -112,
+          "prob": 0.5138,
+          "ev": -0.0275,
+          "qualifies": false
+        },
+        {
+          "book": "BetRivers",
+          "line": 159.5,
+          "odds": -113,
+          "prob": 0.5138,
+          "ev": -0.0315,
+          "qualifies": false
+        }
+      ],
+      "similar": {
+        "w": 136,
+        "l": 103,
+        "pct": 0.569,
+        "units": 22.7,
+        "score": 0.5571,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
       }
     },
     {
@@ -1151,16 +1252,16 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 148.5,
-      "odds": -109,
+      "odds": -110,
       "proj": 33.2,
       "total": 142.0,
       "p": 0.5613,
-      "edge": 6.56,
+      "edge": 6.35,
       "stake": 0.0,
       "notes": "Minnesota Golden Gophers: Nolan Groves (missed 2); Texas Southern Tigers: Cameron Patterson (missed 6), Sayed Sayed (missed 1)",
-      "best_line": 148.5,
+      "best_line": 147.5,
       "best_odds": -105,
-      "book": "theScore Bet",
+      "book": "BetMGM",
       "agree": false,
       "play_to": 146.0,
       "tracking": true,
@@ -1170,27 +1271,11 @@
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": 148.5,
-          "odds": -105,
-          "prob": 0.5613,
-          "ev": 0.0959,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 148.5,
-          "odds": -105,
-          "prob": 0.5613,
-          "ev": 0.0959,
-          "qualifies": true
-        },
-        {
           "book": "BetMGM",
-          "line": 148.5,
+          "line": 147.5,
           "odds": -105,
-          "prob": 0.5613,
-          "ev": 0.0959,
+          "prob": 0.5519,
+          "ev": 0.0776,
           "qualifies": true
         },
         {
@@ -1226,11 +1311,27 @@
           "qualifies": true
         },
         {
+          "book": "DraftKings",
+          "line": 147.5,
+          "odds": -108,
+          "prob": 0.5519,
+          "ev": 0.063,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 148.5,
+          "odds": -115,
+          "prob": 0.5613,
+          "ev": 0.0494,
+          "qualifies": true
+        },
+        {
           "book": "Kalshi",
           "line": 147.5,
-          "odds": -116,
+          "odds": -121,
           "prob": 0.5519,
-          "ev": 0.0277,
+          "ev": 0.0081,
           "qualifies": true
         }
       ],
@@ -1321,9 +1422,9 @@
         {
           "book": "Kalshi",
           "line": 133.5,
-          "odds": -121,
+          "odds": -116,
           "prob": 0.5533,
-          "ev": 0.0106,
+          "ev": 0.0303,
           "qualifies": true
         }
       ],
@@ -1338,84 +1439,6 @@
     }
   ],
   "recent": [
-    {
-      "game_id": "401926860",
-      "start": "2026-12-15T00:00Z",
-      "home": "Howard Bison",
-      "away": "Towson Tigers",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 137.5,
-      "best_line": 137.5,
-      "odds": -114.0,
-      "best_odds": -110.0,
-      "book": "DraftKings",
-      "stake": 0.0,
-      "to_win": 1.0,
-      "p": 0.5407,
-      "edge": 3.43,
-      "agree": false,
-      "tracking": true,
-      "reason": "Tracking only",
-      "result": "W",
-      "units": 1.0,
-      "gap": 4.29,
-      "best": false,
-      "started": true
-    },
-    {
-      "game_id": "401921737",
-      "start": "2026-12-15T03:00Z",
-      "home": "Oregon State Beavers",
-      "away": "Arizona State Sun Devils",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 154.5,
-      "best_line": 154.5,
-      "odds": -112.0,
-      "best_odds": -110.0,
-      "book": "DraftKings",
-      "stake": 0.0,
-      "to_win": 1.0,
-      "p": 0.5333,
-      "edge": 3.11,
-      "agree": false,
-      "tracking": true,
-      "reason": "Tracking only",
-      "result": "L",
-      "units": -1.1,
-      "gap": 3.5,
-      "best": false,
-      "started": true
-    },
-    {
-      "game_id": "401917573",
-      "start": "2026-12-15T02:00Z",
-      "home": "McNeese Cowboys",
-      "away": "Santa Clara Broncos",
-      "mkt": "TOTAL",
-      "side": "OVER",
-      "side_code": "OVER",
-      "line": 153.5,
-      "best_line": 153.5,
-      "odds": -110.0,
-      "best_odds": -110.0,
-      "book": "BetMGM",
-      "stake": 0.0,
-      "to_win": 1.0,
-      "p": 0.5339,
-      "edge": 3.39,
-      "agree": false,
-      "tracking": true,
-      "reason": "Tracking only",
-      "result": "W",
-      "units": 1.0,
-      "gap": 3.57,
-      "best": false,
-      "started": true
-    },
     {
       "game_id": "401924885",
       "start": "2026-12-15T22:00Z",
@@ -1859,6 +1882,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-16T05:55+00:00",
+  "results_updated_at": "2026-12-16T07:42+00:00",
   "void_days": []
 }
