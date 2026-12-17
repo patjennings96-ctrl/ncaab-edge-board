@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:54+00:00",
+  "updated_at": "2026-12-17T20:35+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -21,21 +21,21 @@
     },
     "kenpom": {
       "as_of": "2026-12-15T21:19:07Z",
-      "age_days": 1.9,
+      "age_days": 2.0,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.557,
-      "b": 0.762,
-      "a_solo": 1.507,
-      "n": 778,
-      "c": -0.257,
+      "a": 0.575,
+      "b": 0.749,
+      "a_solo": 1.51,
+      "n": 772,
+      "c": -0.259,
       "tv_n": 118,
       "tv_on": false,
       "tv_eval": "37 games, error 12.76 without vs 12.75 with",
-      "kenpom_share": 0.65
+      "kenpom_share": 0.64
     }
   },
   "plays": [
@@ -51,75 +51,75 @@
       "odds": -105,
       "proj": 40.5,
       "total": 141.2,
-      "p": 0.5791,
-      "edge": 9.0,
+      "p": 0.5794,
+      "edge": 9.02,
       "stake": 0.0,
       "notes": "Nebraska Cornhuskers: Trevan Leonhardt (missed 1), Jacob Lanier (missed 4)",
       "best_line": -34.5,
       "best_odds": -104,
       "book": "Bally Bet",
       "agree": false,
-      "play_to": -36.0,
+      "play_to": -36.5,
       "tracking": true,
       "to_win": 1.0,
       "reason": "26+ point spread",
-      "gap": 5.99,
+      "gap": 6.01,
       "best": false,
       "quotes": [
         {
           "book": "Bally Bet",
           "line": -34.5,
           "odds": -104,
-          "prob": 0.5791,
-          "ev": 0.136,
+          "prob": 0.5794,
+          "ev": 0.1364,
           "qualifies": true
         },
         {
-          "book": "DraftKings",
-          "line": -34.5,
-          "odds": -105,
-          "prob": 0.5791,
-          "ev": 0.1307,
+          "book": "theScore Bet",
+          "line": -35.5,
+          "odds": 100,
+          "prob": 0.5663,
+          "ev": 0.1326,
           "qualifies": true
         },
         {
           "book": "BetRivers",
           "line": -34.5,
           "odds": -105,
-          "prob": 0.5791,
-          "ev": 0.1307,
+          "prob": 0.5794,
+          "ev": 0.1311,
           "qualifies": true
         },
         {
           "book": "Hard Rock",
           "line": -34.5,
           "odds": -105,
-          "prob": 0.5791,
-          "ev": 0.1307,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -34.5,
-          "odds": -110,
-          "prob": 0.5791,
-          "ev": 0.1056,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -34.5,
-          "odds": -110,
-          "prob": 0.5791,
-          "ev": 0.1056,
+          "prob": 0.5794,
+          "ev": 0.1311,
           "qualifies": true
         },
         {
           "book": "FanDuel",
           "line": -34.5,
-          "odds": -120,
-          "prob": 0.5791,
-          "ev": 0.0617,
+          "odds": -110,
+          "prob": 0.5794,
+          "ev": 0.106,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": -35.5,
+          "odds": -105,
+          "prob": 0.5663,
+          "ev": 0.1056,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": -35.5,
+          "odds": -106,
+          "prob": 0.5663,
+          "ev": 0.1005,
           "qualifies": true
         }
       ],
@@ -140,39 +140,31 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 163.5,
+      "line": 164.5,
       "odds": -110,
-      "proj": 45.9,
+      "proj": 45.8,
       "total": 158.0,
-      "p": 0.5522,
-      "edge": 5.64,
+      "p": 0.5616,
+      "edge": 6.16,
       "stake": 0.0,
       "notes": "Holy Cross Crusaders: John St. Germain III (missed 4)",
       "best_line": 164.5,
-      "best_odds": -107,
-      "book": "Kalshi",
+      "best_odds": -110,
+      "book": "BetMGM",
       "agree": true,
       "play_to": 161.5,
       "tracking": true,
       "to_win": 1.5,
       "reason": "Over 5 pts off the market",
-      "gap": 5.51,
+      "gap": 6.51,
       "best": false,
       "quotes": [
         {
-          "book": "Kalshi",
-          "line": 164.5,
-          "odds": -107,
-          "prob": 0.5616,
-          "ev": 0.0865,
-          "qualifies": true
-        },
-        {
           "book": "BetMGM",
-          "line": 163.5,
-          "odds": -105,
-          "prob": 0.5522,
-          "ev": 0.0781,
+          "line": 164.5,
+          "odds": -110,
+          "prob": 0.5616,
+          "ev": 0.0722,
           "qualifies": true
         },
         {
@@ -197,6 +189,14 @@
           "odds": -108,
           "prob": 0.5522,
           "ev": 0.0635,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 164.5,
+          "odds": -112,
+          "prob": 0.5616,
+          "ev": 0.0631,
           "qualifies": true
         },
         {
@@ -242,11 +242,11 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 147.5,
-      "odds": -106,
+      "odds": -108,
       "proj": 39.0,
       "total": 142.0,
       "p": 0.5524,
-      "edge": 6.21,
+      "edge": 5.88,
       "stake": 0.0,
       "notes": "Grambling Tigers: Isaiah Miranda (missed 7)",
       "best_line": 147.5,
@@ -274,14 +274,6 @@
           "odds": -105,
           "prob": 0.5524,
           "ev": 0.0786,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 147.5,
-          "odds": -106,
-          "prob": 0.5524,
-          "ev": 0.0736,
           "qualifies": true
         },
         {
@@ -317,11 +309,398 @@
           "qualifies": true
         },
         {
+          "book": "DraftKings",
+          "line": 147.5,
+          "odds": -111,
+          "prob": 0.5524,
+          "ev": 0.0501,
+          "qualifies": true
+        },
+        {
           "book": "Kalshi",
           "line": 148.5,
           "odds": -126,
           "prob": 0.5618,
           "ev": 0.0077,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 133,
+        "l": 152,
+        "pct": 0.467,
+        "units": -34.2,
+        "score": 0.4716,
+        "match": "Nov-Dec, 5-7 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401925825",
+      "start": "2026-12-18T17:00Z",
+      "home": "UIC Flames",
+      "away": "Charlotte 49ers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 141.5,
+      "odds": -105,
+      "proj": 1.8,
+      "total": 137.5,
+      "p": 0.5383,
+      "edge": 4.92,
+      "stake": 0.0,
+      "notes": "Charlotte 49ers: Jordi Rodriguez-Stegemeijer (missed 1), Miguel Allen (missed 1)",
+      "best_line": 141.5,
+      "best_odds": -105,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 141.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.04,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 141.5,
+          "odds": -105,
+          "prob": 0.5383,
+          "ev": 0.051,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 141.5,
+          "odds": -105,
+          "prob": 0.5383,
+          "ev": 0.051,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 141.5,
+          "odds": -126,
+          "prob": 0.5383,
+          "ev": -0.0344,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 141,
+        "l": 105,
+        "pct": 0.573,
+        "units": 25.5,
+        "score": 0.5608,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401921828",
+      "start": "2026-12-18T22:00Z",
+      "home": "Vanderbilt Commodores",
+      "away": "Southern Indiana Screaming Eagles",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 148.5,
+      "odds": -105,
+      "proj": 41.8,
+      "total": 143.4,
+      "p": 0.548,
+      "edge": 5.88,
+      "stake": 0.0,
+      "notes": "Southern Indiana Screaming Eagles: Afan Trnka (missed 1)",
+      "best_line": 148.5,
+      "best_odds": -105,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 147.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Over 5 pts off the market",
+      "gap": 5.06,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 148.5,
+          "odds": -105,
+          "prob": 0.548,
+          "ev": 0.0698,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 148.5,
+          "odds": -105,
+          "prob": 0.548,
+          "ev": 0.0698,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 133,
+        "l": 152,
+        "pct": 0.467,
+        "units": -34.2,
+        "score": 0.4716,
+        "match": "Nov-Dec, 5-7 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401926150",
+      "start": "2026-12-19T00:00Z",
+      "home": "Valparaiso Beacons",
+      "away": "SIU Edwardsville Cougars",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 138.5,
+      "odds": -110,
+      "proj": 12.4,
+      "total": 133.6,
+      "p": 0.5469,
+      "edge": 4.69,
+      "stake": 0.0,
+      "notes": "",
+      "best_line": 138.5,
+      "best_odds": -110,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 137.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.95,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 138.5,
+          "odds": -110,
+          "prob": 0.5469,
+          "ev": 0.0441,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 138.5,
+          "odds": -110,
+          "prob": 0.5469,
+          "ev": 0.0441,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 141,
+        "l": 105,
+        "pct": 0.573,
+        "units": 25.5,
+        "score": 0.5608,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401925777",
+      "start": "2026-12-19T00:00Z",
+      "home": "Davidson Wildcats",
+      "away": "Drake Bulldogs",
+      "mkt": "SPREAD",
+      "side": "Davidson Wildcats",
+      "side_code": "HOME",
+      "line": -4.5,
+      "odds": -110,
+      "proj": 9.1,
+      "total": 135.4,
+      "p": 0.5612,
+      "edge": 6.12,
+      "stake": 0.0,
+      "notes": "",
+      "best_line": -4.5,
+      "best_odds": -110,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": -5.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.62,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": -4.5,
+          "odds": -110,
+          "prob": 0.5612,
+          "ev": 0.0714,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": -4.5,
+          "odds": -110,
+          "prob": 0.5612,
+          "ev": 0.0714,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 23,
+        "l": 22,
+        "pct": 0.511,
+        "units": -1.2,
+        "score": 0.5053,
+        "match": "Nov-Dec, 4-5 pt gap, under 5 spreads, favorites"
+      }
+    },
+    {
+      "game_id": "401909714",
+      "start": "2026-12-19T00:00Z",
+      "home": "Pittsburgh Panthers",
+      "away": "Georgia State Panthers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 149.5,
+      "odds": -107,
+      "proj": 22.4,
+      "total": 145.0,
+      "p": 0.5429,
+      "edge": 4.83,
+      "stake": 0.0,
+      "notes": "Georgia State Panthers: Jaden Jackson (missed 1), Eric Parnell (missed 4), Owen Augunas (missed 10)",
+      "best_line": 149.5,
+      "best_odds": -105,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 148.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.52,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 149.5,
+          "odds": -105,
+          "prob": 0.5429,
+          "ev": 0.0599,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 149.5,
+          "odds": -110,
+          "prob": 0.5429,
+          "ev": 0.0364,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 141,
+        "l": 105,
+        "pct": 0.573,
+        "units": 25.5,
+        "score": 0.5608,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401922035",
+      "start": "2026-12-19T02:00Z",
+      "home": "Montana Grizzlies",
+      "away": "Pepperdine Waves",
+      "mkt": "SPREAD",
+      "side": "Montana Grizzlies",
+      "side_code": "HOME",
+      "line": 4.5,
+      "odds": -120,
+      "proj": 0.2,
+      "total": 138.8,
+      "p": 0.5628,
+      "edge": 4.23,
+      "stake": 0.0,
+      "notes": "Montana Grizzlies: Josiah Sanders (missed 1); Pepperdine Waves: David Mager (missed 6), Alex Constanza (missed 1), Oren Sahar (missed 6)",
+      "best_line": 4.5,
+      "best_odds": -120,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 4.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.74,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 4.5,
+          "odds": -120,
+          "prob": 0.5628,
+          "ev": 0.0317,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 4.5,
+          "odds": -120,
+          "prob": 0.5628,
+          "ev": 0.0317,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 21,
+        "l": 21,
+        "pct": 0.5,
+        "units": -2.1,
+        "score": 0.5,
+        "match": "Nov-Dec, 4-5 pt gap, under 5 spreads, underdogs"
+      }
+    },
+    {
+      "game_id": "401917577",
+      "start": "2026-12-19T03:00Z",
+      "home": "Saint Mary's Gaels",
+      "away": "Iona Gaels",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 144.5,
+      "odds": -110,
+      "proj": 24.9,
+      "total": 138.8,
+      "p": 0.5537,
+      "edge": 5.37,
+      "stake": 0.0,
+      "notes": "Iona Gaels: Ore Odutayo (missed 1)",
+      "best_line": 144.5,
+      "best_odds": -110,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 142.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Over 5 pts off the market",
+      "gap": 5.67,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 144.5,
+          "odds": -110,
+          "prob": 0.5537,
+          "ev": 0.057,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 144.5,
+          "odds": -110,
+          "prob": 0.5537,
+          "ev": 0.057,
           "qualifies": true
         }
       ],
@@ -1013,6 +1392,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-17T17:54+00:00",
+  "results_updated_at": "2026-12-17T20:35+00:00",
   "void_days": []
 }
