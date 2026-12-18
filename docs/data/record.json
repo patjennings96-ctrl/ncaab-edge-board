@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:41+00:00",
+ "updated_at": "2026-12-18T20:33+00:00",
  "season_start": "2026-10-01",
  "edge": {
   "staked": {},
@@ -9,18 +9,18 @@
     "l": 102,
     "p": 1,
     "units": -17.39,
-    "pending": 5,
+    "pending": 7,
     "roi": -0.0879,
     "clv": -0.14,
     "beat_close": 0.204
    },
    "TOTAL": {
-    "w": 402,
+    "w": 403,
     "l": 385,
     "p": 2,
-    "units": -0.34,
+    "units": 0.66,
     "pending": 10,
-    "roi": -0.0004,
+    "roi": 0.0008,
     "clv": 0.28,
     "beat_close": 0.261
    }
@@ -79,6 +79,18 @@
    "p": 0
   },
   "recent": [
+   {
+    "start": "2026-12-18T17:00Z",
+    "away": "Charlotte 49ers",
+    "home": "UIC Flames",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 141.5,
+    "stake": 0.0,
+    "result": "W",
+    "units": 0.0,
+    "clv": 0.0
+   },
    {
     "start": "2026-12-18T02:00Z",
     "away": "Jackson State Tigers",
@@ -309,14 +321,14 @@
    },
    {
     "start": "2026-12-17T00:00Z",
-    "away": "Stetson Hatters",
-    "home": "Wright State Raiders",
-    "mkt": "SPREAD",
-    "side": "Wright State Raiders",
-    "line": -16.5,
+    "away": "South Carolina Upstate Spartans",
+    "home": "Butler Bulldogs",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 153.5,
     "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
+    "result": "W",
+    "units": 0.0,
     "clv": 1.0
    },
    {
@@ -333,14 +345,14 @@
    },
    {
     "start": "2026-12-17T00:00Z",
-    "away": "South Carolina Upstate Spartans",
-    "home": "Butler Bulldogs",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 153.5,
+    "away": "Stetson Hatters",
+    "home": "Wright State Raiders",
+    "mkt": "SPREAD",
+    "side": "Wright State Raiders",
+    "line": -16.5,
     "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
+    "result": "L",
+    "units": -0.0,
     "clv": 1.0
    },
    {
@@ -525,11 +537,11 @@
    },
    {
     "start": "2026-12-16T00:00Z",
-    "away": "UNC Greensboro Spartans",
-    "home": "Seton Hall Pirates",
-    "mkt": "TOTAL",
-    "side": "OVER",
-    "line": 131.5,
+    "away": "UT Rio Grande Valley Vaqueros",
+    "home": "Dayton Flyers",
+    "mkt": "SPREAD",
+    "side": "UT Rio Grande Valley Vaqueros",
+    "line": 13.5,
     "stake": 0.0,
     "result": "W",
     "units": 0.0,
@@ -542,18 +554,6 @@
     "mkt": "SPREAD",
     "side": "Delaware Blue Hens",
     "line": 8.5,
-    "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
-    "clv": 0.0
-   },
-   {
-    "start": "2026-12-16T00:00Z",
-    "away": "North Carolina Tar Heels",
-    "home": "NC State Wolfpack",
-    "mkt": "TOTAL",
-    "side": "OVER",
-    "line": 150.5,
     "stake": 0.0,
     "result": "W",
     "units": 0.0,
@@ -1078,9 +1078,9 @@
      },
      {
       "gap": "4-5",
-      "w": 133,
+      "w": 134,
       "l": 98,
-      "pct": 0.576,
+      "pct": 0.578,
       "expected": 0.542,
       "clv": 0.31
      },
@@ -1107,7 +1107,7 @@
      "pct": 0.565
     },
     "no_agree": {
-     "w": 363,
+     "w": 364,
      "l": 355,
      "pct": 0.506
     }
