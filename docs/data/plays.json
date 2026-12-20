@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:17+00:00",
+  "updated_at": "2026-12-20T18:50+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -27,523 +27,18 @@
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.566,
-      "b": 0.76,
-      "a_solo": 1.52,
-      "n": 780,
-      "c": -0.251,
+      "a": 0.55,
+      "b": 0.775,
+      "a_solo": 1.522,
+      "n": 775,
+      "c": -0.243,
       "tv_n": 118,
       "tv_on": false,
       "tv_eval": "37 games, error 12.76 without vs 12.75 with",
-      "kenpom_share": 0.64
+      "kenpom_share": 0.65
     }
   },
   "plays": [
-    {
-      "game_id": "401909703",
-      "start": "2026-12-20T18:00Z",
-      "home": "Florida State Seminoles",
-      "away": "Houston Cougars",
-      "mkt": "SPREAD",
-      "side": "Houston Cougars",
-      "side_code": "AWAY",
-      "line": -12.5,
-      "odds": -112,
-      "proj": -17.4,
-      "total": 151.4,
-      "p": 0.5644,
-      "edge": 6.22,
-      "stake": 0.0,
-      "notes": "Florida State Seminoles: Shon Abaev (missed 5), Anthony Robinson II (missed 2), Martay Barnes (missed 1)",
-      "best_line": -12.5,
-      "best_odds": -110,
-      "book": "FanDuel",
-      "agree": false,
-      "play_to": -13.0,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.86,
-      "best": false,
-      "quotes": [
-        {
-          "book": "FanDuel",
-          "line": -12.5,
-          "odds": -110,
-          "prob": 0.5644,
-          "ev": 0.0775,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": -12.5,
-          "odds": -110,
-          "prob": 0.5644,
-          "ev": 0.0775,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": -12.5,
-          "odds": -110,
-          "prob": 0.5644,
-          "ev": 0.0775,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": -12.5,
-          "odds": -112,
-          "prob": 0.5644,
-          "ev": 0.0683,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": -12.5,
-          "odds": -112,
-          "prob": 0.5644,
-          "ev": 0.0683,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -12.5,
-          "odds": -115,
-          "prob": 0.5644,
-          "ev": 0.0551,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -12.5,
-          "odds": -120,
-          "prob": 0.5644,
-          "ev": 0.0347,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": -12.5,
-          "odds": -121,
-          "prob": 0.5644,
-          "ev": 0.0308,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 25,
-        "l": 37,
-        "pct": 0.403,
-        "units": -15.7,
-        "score": 0.4464,
-        "match": "Nov-Dec, 4-5 pt gap, 5-15 spreads, favorites"
-      }
-    },
-    {
-      "game_id": "401909703",
-      "start": "2026-12-20T18:00Z",
-      "home": "Florida State Seminoles",
-      "away": "Houston Cougars",
-      "mkt": "TOTAL",
-      "side": "OVER",
-      "side_code": "OVER",
-      "line": 147.5,
-      "odds": -110,
-      "proj": -17.4,
-      "total": 151.4,
-      "p": 0.5368,
-      "edge": 3.68,
-      "stake": 0.0,
-      "notes": "Florida State Seminoles: Shon Abaev (missed 5), Anthony Robinson II (missed 2), Martay Barnes (missed 1)",
-      "best_line": 147.5,
-      "best_odds": -110,
-      "book": "FanDuel",
-      "agree": true,
-      "play_to": 147.5,
-      "tracking": true,
-      "to_win": 1.5,
-      "reason": "Tracking only",
-      "gap": 3.88,
-      "best": false,
-      "quotes": [
-        {
-          "book": "FanDuel",
-          "line": 147.5,
-          "odds": -110,
-          "prob": 0.5368,
-          "ev": 0.0248,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 147.5,
-          "odds": -110,
-          "prob": 0.5368,
-          "ev": 0.0248,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 147.5,
-          "odds": -110,
-          "prob": 0.5368,
-          "ev": 0.0248,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 147.5,
-          "odds": -111,
-          "prob": 0.5368,
-          "ev": 0.0204,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 147.5,
-          "odds": -112,
-          "prob": 0.5368,
-          "ev": 0.0161,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 148.5,
-          "odds": -108,
-          "prob": 0.5273,
-          "ev": 0.0156,
-          "qualifies": false
-        },
-        {
-          "book": "Bally Bet",
-          "line": 148.5,
-          "odds": -108,
-          "prob": 0.5273,
-          "ev": 0.0156,
-          "qualifies": false
-        },
-        {
-          "book": "Hard Rock",
-          "line": 148.5,
-          "odds": -110,
-          "prob": 0.5273,
-          "ev": 0.0067,
-          "qualifies": false
-        }
-      ],
-      "similar": {
-        "w": 69,
-        "l": 50,
-        "pct": 0.58,
-        "units": 14.0,
-        "score": 0.5562,
-        "match": "Nov-Dec, 3-4 pt gap, overs"
-      }
-    },
-    {
-      "game_id": "401923313",
-      "start": "2026-12-20T18:00Z",
-      "home": "New Hampshire Wildcats",
-      "away": "Manhattan Jaspers",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 142.5,
-      "odds": -109,
-      "proj": 3.3,
-      "total": 138.7,
-      "p": 0.5362,
-      "edge": 4.05,
-      "stake": 0.0,
-      "notes": "Manhattan Jaspers: Novak Manojlovic (missed 5), Ben Pearce (missed 3)",
-      "best_line": 142.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
-      "agree": false,
-      "play_to": 142.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 3.82,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 142.5,
-          "odds": -105,
-          "prob": 0.5362,
-          "ev": 0.0469,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 142.5,
-          "odds": -108,
-          "prob": 0.5362,
-          "ev": 0.0327,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 142.5,
-          "odds": -109,
-          "prob": 0.5362,
-          "ev": 0.0282,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 142.5,
-          "odds": -109,
-          "prob": 0.5362,
-          "ev": 0.0282,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 142.5,
-          "odds": -110,
-          "prob": 0.5362,
-          "ev": 0.0237,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 141.5,
-          "odds": -103,
-          "prob": 0.5267,
-          "ev": 0.0381,
-          "qualifies": false
-        },
-        {
-          "book": "BetMGM",
-          "line": 141.5,
-          "odds": -105,
-          "prob": 0.5267,
-          "ev": 0.0284,
-          "qualifies": false
-        },
-        {
-          "book": "FanDuel",
-          "line": 141.5,
-          "odds": -110,
-          "prob": 0.5267,
-          "ev": 0.0056,
-          "qualifies": false
-        }
-      ],
-      "similar": {
-        "w": 127,
-        "l": 140,
-        "pct": 0.476,
-        "units": -27.0,
-        "score": 0.4795,
-        "match": "Nov-Dec, 3-4 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401920910",
-      "start": "2026-12-20T18:00Z",
-      "home": "Bryant Bulldogs",
-      "away": "Delaware Blue Hens",
-      "mkt": "SPREAD",
-      "side": "Delaware Blue Hens",
-      "side_code": "AWAY",
-      "line": -2.5,
-      "odds": -108,
-      "proj": -7.8,
-      "total": 131.1,
-      "p": 0.5706,
-      "edge": 7.7,
-      "stake": 0.0,
-      "notes": "Bryant Bulldogs: Elijah Crispin (missed 1); Delaware Blue Hens: Mason Ellison (missed 5)",
-      "best_line": -3.5,
-      "best_odds": 101,
-      "book": "Kalshi",
-      "agree": false,
-      "play_to": -3.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 5.33,
-      "best": false,
-      "quotes": [
-        {
-          "book": "Kalshi",
-          "line": -3.5,
-          "odds": 101,
-          "prob": 0.5574,
-          "ev": 0.1204,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": -2.5,
-          "odds": -108,
-          "prob": 0.5706,
-          "ev": 0.0988,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": -2.5,
-          "odds": -108,
-          "prob": 0.5706,
-          "ev": 0.0988,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": -3.5,
-          "odds": -103,
-          "prob": 0.5574,
-          "ev": 0.0986,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": -2.5,
-          "odds": -110,
-          "prob": 0.5706,
-          "ev": 0.0892,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -3.5,
-          "odds": -105,
-          "prob": 0.5574,
-          "ev": 0.0883,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": -2.5,
-          "odds": -115,
-          "prob": 0.5706,
-          "ev": 0.0667,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -2.5,
-          "odds": -118,
-          "prob": 0.5706,
-          "ev": 0.0541,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 58,
-        "l": 59,
-        "pct": 0.496,
-        "units": -6.9,
-        "score": 0.497,
-        "match": "Nov-Dec, 5+ pt gap, under 5 spreads"
-      }
-    },
-    {
-      "game_id": "401920910",
-      "start": "2026-12-20T18:00Z",
-      "home": "Bryant Bulldogs",
-      "away": "Delaware Blue Hens",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 135.5,
-      "odds": -110,
-      "proj": -7.8,
-      "total": 131.1,
-      "p": 0.5413,
-      "edge": 4.13,
-      "stake": 0.0,
-      "notes": "Bryant Bulldogs: Elijah Crispin (missed 1); Delaware Blue Hens: Mason Ellison (missed 5)",
-      "best_line": 135.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
-      "agree": false,
-      "play_to": 135.0,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.36,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 135.5,
-          "odds": -105,
-          "prob": 0.5413,
-          "ev": 0.0568,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 135.5,
-          "odds": -105,
-          "prob": 0.5413,
-          "ev": 0.0568,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 136.5,
-          "odds": -110,
-          "prob": 0.5507,
-          "ev": 0.0514,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 136.5,
-          "odds": -112,
-          "prob": 0.5507,
-          "ev": 0.0425,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 135.5,
-          "odds": -109,
-          "prob": 0.5413,
-          "ev": 0.0379,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 136.5,
-          "odds": -115,
-          "prob": 0.5507,
-          "ev": 0.0296,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 135.5,
-          "odds": -114,
-          "prob": 0.5413,
-          "ev": 0.0161,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 137.5,
-          "odds": -136,
-          "prob": 0.5601,
-          "ev": -0.028,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 151,
-        "l": 113,
-        "pct": 0.572,
-        "units": 26.7,
-        "score": 0.5605,
-        "match": "Nov-Dec, 4-5 pt gap, unders"
-      }
-    },
     {
       "game_id": "401916311",
       "start": "2026-12-20T19:00Z",
@@ -552,12 +47,12 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 150.5,
-      "odds": -114,
+      "line": 149.5,
+      "odds": -110,
       "proj": 37.3,
       "total": 144.6,
-      "p": 0.5562,
-      "edge": 4.98,
+      "p": 0.5468,
+      "edge": 4.68,
       "stake": 0.0,
       "notes": "Alcorn State Braves: Jahseem Felton (missed 5)",
       "best_line": 149.5,
@@ -567,8 +62,8 @@
       "play_to": 148.5,
       "tracking": true,
       "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.94,
+      "reason": "Tracking only",
+      "gap": 4.94,
       "best": false,
       "quotes": [
         {
@@ -580,27 +75,19 @@
           "qualifies": true
         },
         {
-          "book": "BetMGM",
+          "book": "DraftKings",
           "line": 149.5,
-          "odds": -105,
+          "odds": -108,
           "prob": 0.5468,
-          "ev": 0.0676,
+          "ev": 0.0531,
           "qualifies": true
         },
         {
           "book": "FanDuel",
-          "line": 149.5,
+          "line": 148.5,
           "odds": -105,
-          "prob": 0.5468,
-          "ev": 0.0676,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 149.5,
-          "odds": -107,
-          "prob": 0.5468,
-          "ev": 0.0578,
+          "prob": 0.5374,
+          "ev": 0.0491,
           "qualifies": true
         },
         {
@@ -613,128 +100,35 @@
         },
         {
           "book": "theScore Bet",
-          "line": 150.5,
-          "odds": -115,
-          "prob": 0.5562,
-          "ev": 0.0399,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 150.5,
-          "odds": -115,
-          "prob": 0.5562,
-          "ev": 0.0399,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 150.5,
-          "odds": -115,
-          "prob": 0.5562,
-          "ev": 0.0399,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 139,
-        "l": 156,
-        "pct": 0.471,
-        "units": -32.6,
-        "score": 0.4754,
-        "match": "Nov-Dec, 5-7 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401911207",
-      "start": "2026-12-20T19:00Z",
-      "home": "Fordham Rams",
-      "away": "Central Connecticut Blue Devils",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 135.5,
-      "odds": -110,
-      "proj": 18.1,
-      "total": 131.1,
-      "p": 0.5417,
-      "edge": 4.17,
-      "stake": 0.0,
-      "notes": "Central Connecticut Blue Devils: Brayden Jackson (missed 6)",
-      "best_line": 135.5,
-      "best_odds": -110,
-      "book": "Hard Rock",
-      "agree": false,
-      "play_to": 135.0,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.4,
-      "best": false,
-      "quotes": [
-        {
-          "book": "Hard Rock",
-          "line": 135.5,
+          "line": 149.5,
           "odds": -110,
-          "prob": 0.5417,
-          "ev": 0.0341,
+          "prob": 0.5468,
+          "ev": 0.0439,
           "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 135.5,
-          "odds": -113,
-          "prob": 0.5417,
-          "ev": 0.021,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 135.5,
-          "odds": -114,
-          "prob": 0.5417,
-          "ev": 0.0168,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 135.5,
-          "odds": -116,
-          "prob": 0.5417,
-          "ev": 0.0086,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 133.5,
-          "odds": 109,
-          "prob": 0.5227,
-          "ev": 0.0925,
-          "qualifies": false
-        },
-        {
-          "book": "theScore Bet",
-          "line": 134.5,
-          "odds": -105,
-          "prob": 0.5322,
-          "ev": 0.0391,
-          "qualifies": false
         },
         {
           "book": "BetMGM",
-          "line": 134.5,
-          "odds": -105,
-          "prob": 0.5322,
-          "ev": 0.0391,
-          "qualifies": false
+          "line": 149.5,
+          "odds": -110,
+          "prob": 0.5468,
+          "ev": 0.0439,
+          "qualifies": true
         },
         {
-          "book": "FanDuel",
-          "line": 134.5,
-          "odds": -110,
-          "prob": 0.5322,
-          "ev": 0.016,
-          "qualifies": false
+          "book": "BetRivers",
+          "line": 150.5,
+          "odds": -115,
+          "prob": 0.5562,
+          "ev": 0.0399,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": 150.5,
+          "odds": -115,
+          "prob": 0.5562,
+          "ev": 0.0399,
+          "qualifies": true
         }
       ],
       "similar": {
@@ -758,75 +152,75 @@
       "odds": -110,
       "proj": 34.0,
       "total": 152.1,
-      "p": 0.5596,
-      "edge": 6.38,
+      "p": 0.5592,
+      "edge": 5.92,
       "stake": 0.0,
       "notes": "Gardner-Webb Runnin' Bulldogs: Jacob Hudson (missed 8)",
       "best_line": -29.5,
-      "best_odds": -106,
-      "book": "DraftKings",
+      "best_odds": -102,
+      "book": "BetMGM",
       "agree": false,
-      "play_to": -30.0,
+      "play_to": -29.5,
       "tracking": true,
       "to_win": 1.0,
       "reason": "26+ point spread",
-      "gap": 4.5,
+      "gap": 4.47,
       "best": false,
       "quotes": [
+        {
+          "book": "BetMGM",
+          "line": -29.5,
+          "odds": -102,
+          "prob": 0.5592,
+          "ev": 0.1074,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": -28.5,
+          "odds": -110,
+          "prob": 0.5723,
+          "ev": 0.0926,
+          "qualifies": true
+        },
         {
           "book": "DraftKings",
           "line": -29.5,
           "odds": -106,
-          "prob": 0.5596,
-          "ev": 0.0876,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": -29.5,
-          "odds": -108,
-          "prob": 0.5596,
-          "ev": 0.0778,
+          "prob": 0.5592,
+          "ev": 0.0867,
           "qualifies": true
         },
         {
           "book": "Bally Bet",
           "line": -29.5,
-          "odds": -108,
-          "prob": 0.5596,
-          "ev": 0.0778,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -28.5,
-          "odds": -115,
-          "prob": 0.5727,
-          "ev": 0.0708,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -29.5,
           "odds": -110,
-          "prob": 0.5596,
-          "ev": 0.0684,
+          "prob": 0.5592,
+          "ev": 0.0675,
           "qualifies": true
         },
         {
           "book": "Hard Rock",
           "line": -29.5,
           "odds": -110,
-          "prob": 0.5596,
-          "ev": 0.0684,
+          "prob": 0.5592,
+          "ev": 0.0675,
           "qualifies": true
         },
         {
-          "book": "FanDuel",
+          "book": "BetRivers",
           "line": -29.5,
-          "odds": -114,
-          "prob": 0.5596,
-          "ev": 0.0505,
+          "odds": -113,
+          "prob": 0.5592,
+          "ev": 0.054,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": -28.5,
+          "odds": -120,
+          "prob": 0.5723,
+          "ev": 0.0492,
           "qualifies": true
         }
       ],
@@ -933,10 +327,10 @@
       ],
       "similar": {
         "w": 148,
-        "l": 171,
-        "pct": 0.464,
-        "units": -40.1,
-        "score": 0.4688,
+        "l": 172,
+        "pct": 0.463,
+        "units": -41.2,
+        "score": 0.4676,
         "match": "Nov-Dec, 7+ pt gap, unders"
       }
     },
@@ -1151,16 +545,16 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 170.5,
-      "odds": -107,
+      "odds": -110,
       "proj": -21.0,
       "total": 165.1,
       "p": 0.5515,
-      "edge": 5.8,
+      "edge": 5.15,
       "stake": 0.0,
       "notes": "Missouri Tigers: Mark Mitchell Jr. (missed 1); Illinois Fighting Illini: Andrej Stojakovic (missed 1)",
       "best_line": 170.5,
       "best_odds": -105,
-      "book": "theScore Bet",
+      "book": "Hard Rock",
       "agree": false,
       "play_to": 169.0,
       "tracking": true,
@@ -1170,27 +564,11 @@
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": 170.5,
-          "odds": -105,
-          "prob": 0.5515,
-          "ev": 0.0767,
-          "qualifies": true
-        },
-        {
           "book": "Hard Rock",
           "line": 170.5,
           "odds": -105,
           "prob": 0.5515,
           "ev": 0.0767,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 170.5,
-          "odds": -107,
-          "prob": 0.5515,
-          "ev": 0.0668,
           "qualifies": true
         },
         {
@@ -1218,11 +596,27 @@
           "qualifies": true
         },
         {
+          "book": "theScore Bet",
+          "line": 170.5,
+          "odds": -110,
+          "prob": 0.5515,
+          "ev": 0.0528,
+          "qualifies": true
+        },
+        {
           "book": "BetMGM",
           "line": 170.5,
           "odds": -110,
           "prob": 0.5515,
           "ev": 0.0528,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 170.5,
+          "odds": -111,
+          "prob": 0.5515,
+          "ev": 0.0483,
           "qualifies": true
         },
         {
@@ -2312,6 +1706,110 @@
       "started": true
     },
     {
+      "game_id": "401909703",
+      "start": "2026-12-20T18:00Z",
+      "home": "Florida State Seminoles",
+      "away": "Houston Cougars",
+      "mkt": "SPREAD",
+      "side": "Houston Cougars",
+      "side_code": "AWAY",
+      "line": -12.5,
+      "best_line": -12.5,
+      "odds": -112.0,
+      "best_odds": -110.0,
+      "book": "FanDuel",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5644,
+      "edge": 6.22,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 4.86,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401923313",
+      "start": "2026-12-20T18:00Z",
+      "home": "New Hampshire Wildcats",
+      "away": "Manhattan Jaspers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 142.5,
+      "best_line": 142.5,
+      "odds": -109.0,
+      "best_odds": -105.0,
+      "book": "theScore Bet",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5362,
+      "edge": 4.05,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 3.82,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401920910",
+      "start": "2026-12-20T18:00Z",
+      "home": "Bryant Bulldogs",
+      "away": "Delaware Blue Hens",
+      "mkt": "SPREAD",
+      "side": "Delaware Blue Hens",
+      "side_code": "AWAY",
+      "line": -2.5,
+      "best_line": -3.5,
+      "odds": -108.0,
+      "best_odds": 101.0,
+      "book": "Kalshi",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5706,
+      "edge": 7.7,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 5.33,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401920910",
+      "start": "2026-12-20T18:00Z",
+      "home": "Bryant Bulldogs",
+      "away": "Delaware Blue Hens",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 135.5,
+      "best_line": 135.5,
+      "odds": -110.0,
+      "best_odds": -105.0,
+      "book": "theScore Bet",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5413,
+      "edge": 4.13,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 4.36,
+      "best": false,
+      "started": true
+    },
+    {
       "game_id": "401909560",
       "start": "2026-12-20T17:00Z",
       "home": "Boston College Eagles",
@@ -2383,13 +1881,39 @@
       "agree": true,
       "tracking": true,
       "reason": "Over 5 pts off the market",
+      "result": "L",
+      "units": -1.65,
+      "gap": 7.06,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401909703",
+      "start": "2026-12-20T18:00Z",
+      "home": "Florida State Seminoles",
+      "away": "Houston Cougars",
+      "mkt": "TOTAL",
+      "side": "OVER",
+      "side_code": "OVER",
+      "line": 147.5,
+      "best_line": 147.5,
+      "odds": -110.0,
+      "best_odds": -110.0,
+      "book": "FanDuel",
+      "stake": 0.0,
+      "to_win": 1.5,
+      "p": 0.5368,
+      "edge": 3.68,
+      "agree": true,
+      "tracking": true,
+      "reason": "Tracking only",
       "result": "",
       "units": null,
-      "gap": 7.06,
+      "gap": 3.88,
       "best": false,
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-20T17:17+00:00",
+  "results_updated_at": "2026-12-20T18:50+00:00",
   "void_days": []
 }
