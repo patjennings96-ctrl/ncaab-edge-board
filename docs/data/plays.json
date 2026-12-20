@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:50+00:00",
+  "updated_at": "2026-12-20T20:07+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -21,218 +21,24 @@
     },
     "kenpom": {
       "as_of": "2026-12-17T23:09:39Z",
-      "age_days": 2.8,
+      "age_days": 2.9,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.55,
-      "b": 0.775,
-      "a_solo": 1.522,
-      "n": 775,
-      "c": -0.243,
+      "a": 0.531,
+      "b": 0.79,
+      "a_solo": 1.521,
+      "n": 757,
+      "c": -0.237,
       "tv_n": 118,
       "tv_on": false,
       "tv_eval": "37 games, error 12.76 without vs 12.75 with",
-      "kenpom_share": 0.65
+      "kenpom_share": 0.67
     }
   },
   "plays": [
-    {
-      "game_id": "401916311",
-      "start": "2026-12-20T19:00Z",
-      "home": "Minnesota Golden Gophers",
-      "away": "Alcorn State Braves",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 149.5,
-      "odds": -110,
-      "proj": 37.3,
-      "total": 144.6,
-      "p": 0.5468,
-      "edge": 4.68,
-      "stake": 0.0,
-      "notes": "Alcorn State Braves: Jahseem Felton (missed 5)",
-      "best_line": 149.5,
-      "best_odds": -103,
-      "book": "Kalshi",
-      "agree": false,
-      "play_to": 148.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.94,
-      "best": false,
-      "quotes": [
-        {
-          "book": "Kalshi",
-          "line": 149.5,
-          "odds": -103,
-          "prob": 0.5468,
-          "ev": 0.0777,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 149.5,
-          "odds": -108,
-          "prob": 0.5468,
-          "ev": 0.0531,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 148.5,
-          "odds": -105,
-          "prob": 0.5374,
-          "ev": 0.0491,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 150.5,
-          "odds": -114,
-          "prob": 0.5562,
-          "ev": 0.0441,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 149.5,
-          "odds": -110,
-          "prob": 0.5468,
-          "ev": 0.0439,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 149.5,
-          "odds": -110,
-          "prob": 0.5468,
-          "ev": 0.0439,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 150.5,
-          "odds": -115,
-          "prob": 0.5562,
-          "ev": 0.0399,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 150.5,
-          "odds": -115,
-          "prob": 0.5562,
-          "ev": 0.0399,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 151,
-        "l": 113,
-        "pct": 0.572,
-        "units": 26.7,
-        "score": 0.5605,
-        "match": "Nov-Dec, 4-5 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401906789",
-      "start": "2026-12-20T19:00Z",
-      "home": "Georgia Bulldogs",
-      "away": "Gardner-Webb Runnin' Bulldogs",
-      "mkt": "SPREAD",
-      "side": "Georgia Bulldogs",
-      "side_code": "HOME",
-      "line": -29.5,
-      "odds": -110,
-      "proj": 34.0,
-      "total": 152.1,
-      "p": 0.5592,
-      "edge": 5.92,
-      "stake": 0.0,
-      "notes": "Gardner-Webb Runnin' Bulldogs: Jacob Hudson (missed 8)",
-      "best_line": -29.5,
-      "best_odds": -102,
-      "book": "BetMGM",
-      "agree": false,
-      "play_to": -29.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "26+ point spread",
-      "gap": 4.47,
-      "best": false,
-      "quotes": [
-        {
-          "book": "BetMGM",
-          "line": -29.5,
-          "odds": -102,
-          "prob": 0.5592,
-          "ev": 0.1074,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": -28.5,
-          "odds": -110,
-          "prob": 0.5723,
-          "ev": 0.0926,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": -29.5,
-          "odds": -106,
-          "prob": 0.5592,
-          "ev": 0.0867,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": -29.5,
-          "odds": -110,
-          "prob": 0.5592,
-          "ev": 0.0675,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": -29.5,
-          "odds": -110,
-          "prob": 0.5592,
-          "ev": 0.0675,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": -29.5,
-          "odds": -113,
-          "prob": 0.5592,
-          "ev": 0.054,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -28.5,
-          "odds": -120,
-          "prob": 0.5723,
-          "ev": 0.0492,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 28,
-        "l": 32,
-        "pct": 0.467,
-        "units": -7.2,
-        "score": 0.4818,
-        "match": "Nov-Dec, 4-5 pt gap, 15+ spreads, favorites"
-      }
-    },
     {
       "game_id": "401919766",
       "start": "2026-12-20T21:00Z",
@@ -319,9 +125,9 @@
         {
           "book": "Kalshi",
           "line": 149.5,
-          "odds": -116,
+          "odds": -121,
           "prob": 0.5728,
-          "ev": 0.0666,
+          "ev": 0.0462,
           "qualifies": true
         }
       ],
@@ -396,9 +202,9 @@
         {
           "book": "Kalshi",
           "line": 141.5,
-          "odds": 101,
+          "odds": 105,
           "prob": 0.5147,
-          "ev": 0.0345,
+          "ev": 0.0551,
           "qualifies": false
         },
         {
@@ -427,11 +233,11 @@
         }
       ],
       "similar": {
-        "w": 127,
+        "w": 128,
         "l": 140,
-        "pct": 0.476,
-        "units": -27.0,
-        "score": 0.4795,
+        "pct": 0.478,
+        "units": -26.0,
+        "score": 0.4811,
         "match": "Nov-Dec, 3-4 pt gap, unders"
       }
     },
@@ -445,7 +251,7 @@
       "side_code": "UNDER",
       "line": 155.5,
       "odds": -110,
-      "proj": 14.6,
+      "proj": 14.7,
       "total": 151.5,
       "p": 0.5379,
       "edge": 3.79,
@@ -528,11 +334,11 @@
         }
       ],
       "similar": {
-        "w": 127,
+        "w": 128,
         "l": 140,
-        "pct": 0.476,
-        "units": -27.0,
-        "score": 0.4795,
+        "pct": 0.478,
+        "units": -26.0,
+        "score": 0.4811,
         "match": "Nov-Dec, 3-4 pt gap, unders"
       }
     },
@@ -546,7 +352,7 @@
       "side_code": "UNDER",
       "line": 170.5,
       "odds": -110,
-      "proj": -21.0,
+      "proj": -20.9,
       "total": 165.1,
       "p": 0.5515,
       "edge": 5.15,
@@ -630,11 +436,268 @@
       ],
       "similar": {
         "w": 139,
-        "l": 156,
-        "pct": 0.471,
-        "units": -32.6,
-        "score": 0.4754,
+        "l": 157,
+        "pct": 0.47,
+        "units": -33.7,
+        "score": 0.474,
         "match": "Nov-Dec, 5-7 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401921829",
+      "start": "2026-12-21T22:00Z",
+      "home": "Vanderbilt Commodores",
+      "away": "Milwaukee Panthers",
+      "mkt": "SPREAD",
+      "side": "Vanderbilt Commodores",
+      "side_code": "HOME",
+      "line": -32.5,
+      "odds": -111,
+      "proj": 39.5,
+      "total": 150.9,
+      "p": 0.5925,
+      "edge": 8.93,
+      "stake": 0.0,
+      "notes": "Milwaukee Panthers: John Lovelace Jr. (missed 12)",
+      "best_line": -32.5,
+      "best_odds": -110,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": -35.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "26+ point spread",
+      "gap": 7.02,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": -32.5,
+          "odds": -110,
+          "prob": 0.5925,
+          "ev": 0.1312,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": -32.5,
+          "odds": -113,
+          "prob": 0.5925,
+          "ev": 0.1169,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 45,
+        "l": 47,
+        "pct": 0.489,
+        "units": -6.7,
+        "score": 0.493,
+        "match": "Nov-Dec, 5+ pt gap, 15+ spreads, favorites"
+      }
+    },
+    {
+      "game_id": "401921829",
+      "start": "2026-12-21T22:00Z",
+      "home": "Vanderbilt Commodores",
+      "away": "Milwaukee Panthers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 155.5,
+      "odds": -111,
+      "proj": 39.5,
+      "total": 150.9,
+      "p": 0.5439,
+      "edge": 4.17,
+      "stake": 0.0,
+      "notes": "Milwaukee Panthers: John Lovelace Jr. (missed 12)",
+      "best_line": 155.5,
+      "best_odds": -110,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 154.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.63,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 155.5,
+          "odds": -110,
+          "prob": 0.5439,
+          "ev": 0.0383,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 155.5,
+          "odds": -112,
+          "prob": 0.5439,
+          "ev": 0.0294,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 152,
+        "l": 113,
+        "pct": 0.574,
+        "units": 27.7,
+        "score": 0.5619,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401911343",
+      "start": "2026-12-21T20:00Z",
+      "home": "Air Force Falcons",
+      "away": "Eastern Kentucky Colonels",
+      "mkt": "SPREAD",
+      "side": "Eastern Kentucky Colonels",
+      "side_code": "AWAY",
+      "line": 6.5,
+      "odds": -110,
+      "proj": 1.8,
+      "total": 158.6,
+      "p": 0.5619,
+      "edge": 6.19,
+      "stake": 0.0,
+      "notes": "Eastern Kentucky Colonels: Amari Owens (missed 1)",
+      "best_line": 6.5,
+      "best_odds": -110,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 6.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.68,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 6.5,
+          "odds": -110,
+          "prob": 0.5619,
+          "ev": 0.0728,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 6.5,
+          "odds": -110,
+          "prob": 0.5619,
+          "ev": 0.0728,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 33,
+        "l": 28,
+        "pct": 0.541,
+        "units": 2.2,
+        "score": 0.5225,
+        "match": "Nov-Dec, 4-5 pt gap, 5-15 spreads, underdogs"
+      }
+    },
+    {
+      "game_id": "401911343",
+      "start": "2026-12-21T20:00Z",
+      "home": "Air Force Falcons",
+      "away": "Eastern Kentucky Colonels",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 166.5,
+      "odds": -109,
+      "proj": 1.8,
+      "total": 158.6,
+      "p": 0.5745,
+      "edge": 7.67,
+      "stake": 0.0,
+      "notes": "Eastern Kentucky Colonels: Amari Owens (missed 1)",
+      "best_line": 166.5,
+      "best_odds": -108,
+      "book": "DraftKings",
+      "agree": false,
+      "play_to": 162.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Over 5 pts off the market",
+      "gap": 7.89,
+      "best": false,
+      "quotes": [
+        {
+          "book": "DraftKings",
+          "line": 166.5,
+          "odds": -108,
+          "prob": 0.5745,
+          "ev": 0.1064,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 166.5,
+          "odds": -110,
+          "prob": 0.5745,
+          "ev": 0.0968,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 148,
+        "l": 172,
+        "pct": 0.463,
+        "units": -41.2,
+        "score": 0.4676,
+        "match": "Nov-Dec, 7+ pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401911216",
+      "start": "2026-12-21T23:30Z",
+      "home": "George Washington Revolutionaries",
+      "away": "Utah State Aggies",
+      "mkt": "SPREAD",
+      "side": "Utah State Aggies",
+      "side_code": "AWAY",
+      "line": -8.5,
+      "odds": -110,
+      "proj": -13.9,
+      "total": 156.6,
+      "p": 0.5717,
+      "edge": 7.17,
+      "stake": 0.0,
+      "notes": "",
+      "best_line": -8.5,
+      "best_odds": -110,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": -9.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 5.42,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": -8.5,
+          "odds": -110,
+          "prob": 0.5717,
+          "ev": 0.0914,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 26,
+        "l": 34,
+        "pct": 0.433,
+        "units": -11.4,
+        "score": 0.4636,
+        "match": "Nov-Dec, 5+ pt gap, 5-15 spreads, favorites"
       }
     }
   ],
@@ -1751,8 +1814,8 @@
       "agree": false,
       "tracking": true,
       "reason": "Tracking only",
-      "result": "",
-      "units": null,
+      "result": "W",
+      "units": 1.0,
       "gap": 3.82,
       "best": false,
       "started": true
@@ -1829,8 +1892,8 @@
       "agree": false,
       "tracking": true,
       "reason": "Over 5 pts off the market",
-      "result": "",
-      "units": null,
+      "result": "L",
+      "units": -1.07,
       "gap": 6.56,
       "best": false,
       "started": true
@@ -1855,9 +1918,61 @@
       "agree": false,
       "tracking": true,
       "reason": "Tracking only",
+      "result": "W",
+      "units": 1.0,
+      "gap": 4.67,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401911207",
+      "start": "2026-12-20T19:00Z",
+      "home": "Fordham Rams",
+      "away": "Central Connecticut Blue Devils",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 135.5,
+      "best_line": 135.5,
+      "odds": -110.0,
+      "best_odds": -110.0,
+      "book": "Hard Rock",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5417,
+      "edge": 4.17,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
       "result": "",
       "units": null,
-      "gap": 4.67,
+      "gap": 4.4,
+      "best": false,
+      "started": true
+    },
+    {
+      "game_id": "401916311",
+      "start": "2026-12-20T19:00Z",
+      "home": "Minnesota Golden Gophers",
+      "away": "Alcorn State Braves",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 149.5,
+      "best_line": 149.5,
+      "odds": -110.0,
+      "best_odds": -103.0,
+      "book": "Kalshi",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5468,
+      "edge": 4.68,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 4.94,
       "best": false,
       "started": true
     },
@@ -1888,6 +2003,32 @@
       "started": true
     },
     {
+      "game_id": "401918062",
+      "start": "2026-12-20T20:00Z",
+      "home": "California Golden Bears",
+      "away": "Southern Jaguars",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 158.5,
+      "best_line": 158.5,
+      "odds": -110.0,
+      "best_odds": -110.0,
+      "book": "BetMGM",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5436,
+      "edge": 4.36,
+      "agree": false,
+      "tracking": true,
+      "reason": "Tracking only",
+      "result": "",
+      "units": null,
+      "gap": 4.6,
+      "best": false,
+      "started": true
+    },
+    {
       "game_id": "401909703",
       "start": "2026-12-20T18:00Z",
       "home": "Florida State Seminoles",
@@ -1912,8 +2053,34 @@
       "gap": 3.88,
       "best": false,
       "started": true
+    },
+    {
+      "game_id": "401906789",
+      "start": "2026-12-20T19:00Z",
+      "home": "Georgia Bulldogs",
+      "away": "Gardner-Webb Runnin' Bulldogs",
+      "mkt": "SPREAD",
+      "side": "Georgia Bulldogs",
+      "side_code": "HOME",
+      "line": -29.5,
+      "best_line": -29.5,
+      "odds": -110.0,
+      "best_odds": -102.0,
+      "book": "BetMGM",
+      "stake": 0.0,
+      "to_win": 1.0,
+      "p": 0.5592,
+      "edge": 5.92,
+      "agree": false,
+      "tracking": true,
+      "reason": "26+ point spread",
+      "result": "",
+      "units": null,
+      "gap": 4.47,
+      "best": false,
+      "started": true
     }
   ],
-  "results_updated_at": "2026-12-20T18:50+00:00",
+  "results_updated_at": "2026-12-20T20:07+00:00",
   "void_days": []
 }
