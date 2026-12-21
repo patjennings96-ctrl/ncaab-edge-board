@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:18+00:00",
+ "updated_at": "2026-12-21T03:12+00:00",
  "season_start": "2026-10-01",
  "edge": {
   "staked": {},
@@ -11,18 +11,18 @@
     "units": -13.74,
     "pending": 10,
     "roi": -0.0628,
-    "clv": -0.1,
-    "beat_close": 0.204
+    "clv": -0.11,
+    "beat_close": 0.202
    },
    "TOTAL": {
     "w": 428,
-    "l": 412,
+    "l": 413,
     "p": 2,
-    "units": -3.33,
-    "pending": 14,
-    "roi": -0.0036,
+    "units": -4.38,
+    "pending": 15,
+    "roi": -0.0047,
     "clv": 0.29,
-    "beat_close": 0.265
+    "beat_close": 0.266
    }
   },
   "both_models": {
@@ -33,15 +33,15 @@
     "units": 3.9,
     "pending": 1,
     "roi": 0.1251,
-    "clv": 0.22,
-    "beat_close": 0.267
+    "clv": 0.21,
+    "beat_close": 0.258
    },
    "TOTAL": {
     "w": 42,
     "l": 33,
     "p": 0,
     "units": 11.53,
-    "pending": 1,
+    "pending": 2,
     "roi": 0.098,
     "clv": 0.19,
     "beat_close": 0.2
@@ -79,6 +79,18 @@
    "p": 0
   },
   "recent": [
+   {
+    "start": "2026-12-21T00:30Z",
+    "away": "Illinois Fighting Illini",
+    "home": "Missouri Tigers",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 170.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": 0.0
+   },
    {
     "start": "2026-12-20T23:00Z",
     "away": "North Dakota Fighting Hawks",
@@ -191,18 +203,6 @@
     "start": "2026-12-20T18:00Z",
     "away": "Delaware Blue Hens",
     "home": "Bryant Bulldogs",
-    "mkt": "SPREAD",
-    "side": "Delaware Blue Hens",
-    "line": -2.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": -1.0
-   },
-   {
-    "start": "2026-12-20T18:00Z",
-    "away": "Delaware Blue Hens",
-    "home": "Bryant Bulldogs",
     "mkt": "TOTAL",
     "side": "UNDER",
     "line": 135.5,
@@ -210,6 +210,18 @@
     "result": "L",
     "units": -0.0,
     "clv": 0.0
+   },
+   {
+    "start": "2026-12-20T18:00Z",
+    "away": "Delaware Blue Hens",
+    "home": "Bryant Bulldogs",
+    "mkt": "SPREAD",
+    "side": "Delaware Blue Hens",
+    "line": -2.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": -1.0
    },
    {
     "start": "2026-12-20T18:00Z",
@@ -381,51 +393,15 @@
    },
    {
     "start": "2026-12-19T21:30Z",
-    "away": "Virginia Tech Hokies",
-    "home": "UCF Knights",
-    "mkt": "TOTAL",
-    "side": "OVER",
-    "line": 152.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": 0.0
-   },
-   {
-    "start": "2026-12-19T21:30Z",
-    "away": "Sacramento State Hornets",
-    "home": "Fresno State Bulldogs",
-    "mkt": "SPREAD",
-    "side": "Fresno State Bulldogs",
-    "line": -5.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": -1.0
-   },
-   {
-    "start": "2026-12-19T21:30Z",
-    "away": "Morehead State Eagles",
-    "home": "UNC Asheville Bulldogs",
+    "away": "Coastal Carolina Chanticleers",
+    "home": "Troy Trojans",
     "mkt": "TOTAL",
     "side": "UNDER",
-    "line": 144.5,
+    "line": 139.5,
     "stake": 0.0,
     "result": "L",
     "units": -0.0,
-    "clv": 0.0
-   },
-   {
-    "start": "2026-12-19T21:30Z",
-    "away": "Jacksonville Dolphins",
-    "home": "USC Trojans",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 150.5,
-    "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
-    "clv": -1.0
+    "clv": 2.0
    },
    {
     "start": "2026-12-19T21:30Z",
@@ -441,15 +417,63 @@
    },
    {
     "start": "2026-12-19T21:30Z",
-    "away": "Coastal Carolina Chanticleers",
-    "home": "Troy Trojans",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 139.5,
+    "away": "Sacramento State Hornets",
+    "home": "Fresno State Bulldogs",
+    "mkt": "SPREAD",
+    "side": "Fresno State Bulldogs",
+    "line": -5.5,
     "stake": 0.0,
     "result": "L",
     "units": -0.0,
-    "clv": 2.0
+    "clv": -1.0
+   },
+   {
+    "start": "2026-12-19T21:30Z",
+    "away": "Jacksonville Dolphins",
+    "home": "USC Trojans",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 150.5,
+    "stake": 0.0,
+    "result": "W",
+    "units": 0.0,
+    "clv": -1.0
+   },
+   {
+    "start": "2026-12-19T21:30Z",
+    "away": "Virginia Tech Hokies",
+    "home": "UCF Knights",
+    "mkt": "TOTAL",
+    "side": "OVER",
+    "line": 152.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": 0.0
+   },
+   {
+    "start": "2026-12-19T21:30Z",
+    "away": "Morehead State Eagles",
+    "home": "UNC Asheville Bulldogs",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 144.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": 0.0
+   },
+   {
+    "start": "2026-12-19T21:00Z",
+    "away": "UAlbany Great Danes",
+    "home": "Drexel Dragons",
+    "mkt": "SPREAD",
+    "side": "Drexel Dragons",
+    "line": -8.5,
+    "stake": 0.0,
+    "result": "L",
+    "units": -0.0,
+    "clv": 0.0
    },
    {
     "start": "2026-12-19T21:00Z",
@@ -476,28 +500,16 @@
     "clv": 0.0
    },
    {
-    "start": "2026-12-19T21:00Z",
-    "away": "UAlbany Great Danes",
-    "home": "Drexel Dragons",
-    "mkt": "SPREAD",
-    "side": "Drexel Dragons",
-    "line": -8.5,
+    "start": "2026-12-19T20:30Z",
+    "away": "SMU Mustangs",
+    "home": "UNLV Rebels",
+    "mkt": "TOTAL",
+    "side": "OVER",
+    "line": 156.5,
     "stake": 0.0,
     "result": "L",
     "units": -0.0,
-    "clv": 0.0
-   },
-   {
-    "start": "2026-12-19T20:30Z",
-    "away": "Towson Tigers",
-    "home": "George Mason Patriots",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 129.5,
-    "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
-    "clv": 0.0
+    "clv": 1.0
    },
    {
     "start": "2026-12-19T20:30Z",
@@ -513,39 +525,15 @@
    },
    {
     "start": "2026-12-19T20:30Z",
-    "away": "SMU Mustangs",
-    "home": "UNLV Rebels",
-    "mkt": "TOTAL",
-    "side": "OVER",
-    "line": 156.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": 1.0
-   },
-   {
-    "start": "2026-12-19T20:00Z",
-    "away": "VCU Rams",
-    "home": "Mississippi State Bulldogs",
+    "away": "Towson Tigers",
+    "home": "George Mason Patriots",
     "mkt": "TOTAL",
     "side": "UNDER",
-    "line": 149.5,
+    "line": 129.5,
     "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
+    "result": "W",
+    "units": 0.0,
     "clv": 0.0
-   },
-   {
-    "start": "2026-12-19T20:00Z",
-    "away": "Rice Owls",
-    "home": "Denver Pioneers",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 148.5,
-    "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
-    "clv": 2.0
    },
    {
     "start": "2026-12-19T20:00Z",
@@ -554,6 +542,18 @@
     "mkt": "SPREAD",
     "side": "James Madison Dukes",
     "line": -3.5,
+    "stake": 0.0,
+    "result": "W",
+    "units": 0.0,
+    "clv": 0.0
+   },
+   {
+    "start": "2026-12-19T20:00Z",
+    "away": "Morgan State Bears",
+    "home": "Longwood Lancers",
+    "mkt": "SPREAD",
+    "side": "Longwood Lancers",
+    "line": -12.5,
     "stake": 0.0,
     "result": "W",
     "units": 0.0,
@@ -576,7 +576,7 @@
     "l": 79,
     "p": 0,
     "units": 8.1,
-    "pending": 3,
+    "pending": 4,
     "roi": 0.0466
    }
   },
@@ -585,7 +585,7 @@
    "l": 334,
    "p": 1,
    "units": -10.4,
-   "pending": 20,
+   "pending": 21,
    "roi": -0.015
   },
   "recent": [
@@ -1087,8 +1087,8 @@
      {
       "gap": "5-7",
       "w": 106,
-      "l": 111,
-      "pct": 0.488,
+      "l": 112,
+      "pct": 0.486,
       "expected": 0.555,
       "clv": 0.17
      },
@@ -1108,8 +1108,8 @@
     },
     "no_agree": {
      "w": 386,
-     "l": 379,
-     "pct": 0.505
+     "l": 380,
+     "pct": 0.504
     }
    }
   },
