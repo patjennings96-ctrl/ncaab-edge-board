@@ -153,6 +153,15 @@ def parse_torvik_paste(text: str) -> pd.DataFrame:
     import io
     head = text.lstrip()[:400].lower()
     first = head.splitlines()[0] if head else ""
+    line1 = (text.strip().splitlines() or [""])[0]
+    cells = line1.split("\t" if "\t" in line1 else ",")
+    if len(cells) == 45 and cells[0].strip().isdigit() and _WL.match(cells[3].strip()):
+        # the CSV copied without its header row: name the columns we use
+        names = [f"c{i}" for i in range(45)]
+        names[1], names[4], names[6], names[44] = "team", "adjoe", "adjde", "adjt"
+        sep = "\t" if "\t" in first else ","
+        text = sep.join(names) + "\n" + text.strip()
+        first = text.splitlines()[0]
     if "adjoe" in first and ("," in first or "\t" in first):
         if True:
             # the CSV, as text or as it pastes out of a browser (tabs)
@@ -225,8 +234,30 @@ def _convert_paste(src: str, path: str, parser, what: str) -> None:
         print(f"[external] {src} paste: only {len(df)} rows parsed; {what}")
 
 
+def _reroute_kenpom() -> None:
+    """A KenPom table saved in the Torvik file (it happened Dec 20-22 2026 and
+    left the board without KenPom) is moved to the KenPom file."""
+    if not os.path.exists(TORVIK_PASTE):
+        return
+    with open(TORVIK_PASTE, encoding="utf-8", errors="replace") as f:
+        text = f.read()
+    if len(parse_torvik_paste(text)) >= 200:
+        return
+    # KenPom's own layout only: a signed NetRtg (+38.39) right after W-L, and
+    # believable ratings (the loose KenPom reader also accepts other tables)
+    signed = len(re.findall(r"\s\d{1,2}-\d{1,2}\s+[+-]\d+\.\d+\s", text))
+    k = parse_kenpom_paste(text)
+    if signed < 200 or len(k) < 200 or not all(_plausible(r.adjo, r.adjd, r.adjt) for r in k.itertuples()):
+        return
+    with open(KENPOM_PASTE, "w", encoding="utf-8") as f:
+        f.write(text)
+    open(TORVIK_PASTE, "w").close()
+    print("[external] KenPom table found in the Torvik file; moved it to the KenPom file")
+
+
 def refresh_stamps() -> None:
     """Convert the KenPom and Torvik pastes to teams.csv and update freshness stamps."""
+    _reroute_kenpom()
     _convert_paste("kenpom", KENPOM_PASTE, parse_kenpom_paste, "copy the whole ratings table")
     _convert_paste("torvik", TORVIK_PASTE, parse_torvik_paste,
                    "copy all of barttorvik.com/2027_team_results.csv or the whole T-Rank table")
