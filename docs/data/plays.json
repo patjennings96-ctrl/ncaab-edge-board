@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:21+00:00",
+  "updated_at": "2026-12-24T02:41+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,131 +16,19 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "237 graded spread plays; needs 300",
-      "plays": 237
+      "reason": "238 graded spread plays; needs 300",
+      "plays": 238
     },
     "kenpom": {
       "as_of": "2026-12-22T15:27:08Z",
-      "age_days": 1.2,
+      "age_days": 1.5,
       "in_use": true,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
-    "margin_weights": {
-      "a": 0.516,
-      "b": 0.803,
-      "a_solo": 1.495,
-      "n": 774,
-      "c": -0.233,
-      "tv_n": 118,
-      "tv_on": false,
-      "tv_eval": "37 games, error 12.76 without vs 12.75 with",
-      "kenpom_share": 0.67
-    }
+    "margin_weights": null
   },
-  "plays": [
-    {
-      "game_id": "401920576",
-      "start": "2026-12-23T23:00Z",
-      "home": "Butler Bulldogs",
-      "away": "Marquette Golden Eagles",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 145.5,
-      "odds": -110,
-      "proj": -7.7,
-      "total": 141.0,
-      "p": 0.5429,
-      "edge": 4.29,
-      "stake": 0.0,
-      "notes": "Butler Bulldogs: Jalen Jackson (missed 2); Marquette Golden Eagles: Colin Porter (reported out)",
-      "best_line": 144.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
-      "agree": false,
-      "play_to": 144.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.52,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 144.5,
-          "odds": -105,
-          "prob": 0.5334,
-          "ev": 0.0415,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 145.5,
-          "odds": -109,
-          "prob": 0.5429,
-          "ev": 0.0409,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.5429,
-          "ev": 0.0364,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.5429,
-          "ev": 0.0364,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 144.5,
-          "odds": -107,
-          "prob": 0.5334,
-          "ev": 0.032,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 145.5,
-          "odds": -112,
-          "prob": 0.5429,
-          "ev": 0.0276,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 145.5,
-          "odds": -114,
-          "prob": 0.5429,
-          "ev": 0.0191,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 145.5,
-          "odds": -115,
-          "prob": 0.5429,
-          "ev": 0.015,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 165,
-        "l": 123,
-        "pct": 0.573,
-        "units": 29.7,
-        "score": 0.5621,
-        "match": "Nov-Dec, 4-5 pt gap, unders"
-      }
-    }
-  ],
+  "plays": [],
   "recent": [
     {
       "game_id": "401925778",
@@ -1677,6 +1565,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-24T02:00+00:00",
+  "results_updated_at": "2026-12-24T02:41+00:00",
   "void_days": []
 }
