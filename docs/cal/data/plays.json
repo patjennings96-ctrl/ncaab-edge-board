@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:41+00:00",
+  "updated_at": "2026-12-24T18:42+00:00",
   "mode": "live",
   "model2_source": "KenPom (362 teams)",
   "hca": 3.0,
@@ -9,11 +9,11 @@
   },
   "record": {
     "ATS": {
-      "w": 289,
+      "w": 290,
       "l": 285,
       "p": 1,
-      "units": -24.5,
-      "pending": 1
+      "units": -23.5,
+      "pending": 0
     },
     "TOTAL": {
       "w": 101,
@@ -23,7 +23,116 @@
       "pending": 0
     }
   },
-  "games": [],
+  "games": [
+    {
+      "game_id": "401918095",
+      "start": "2026-12-29T17:00Z",
+      "home": "Clemson Tigers",
+      "away": "Virginia Cavaliers",
+      "line": 10.5,
+      "total_line": 140.5,
+      "m1": {
+        "away": 80.7,
+        "home": 66.8,
+        "ats": -3.4,
+        "tot": 7.0
+      },
+      "m2": {
+        "away": 81.7,
+        "home": 69.5,
+        "ats": -1.7,
+        "tot": 10.7,
+        "tot_adj": 2.4
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401918093",
+      "start": "2026-12-29T23:00Z",
+      "home": "Florida State Seminoles",
+      "away": "Syracuse Orange",
+      "line": -1.5,
+      "total_line": 160.5,
+      "m1": {
+        "away": 76.1,
+        "home": 83.3,
+        "ats": 5.7,
+        "tot": -1.2
+      },
+      "m2": {
+        "away": 79.0,
+        "home": 84.5,
+        "ats": 4.0,
+        "tot": 3.0,
+        "tot_adj": -5.3
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401918094",
+      "start": "2026-12-30T01:00Z",
+      "home": "Miami Hurricanes",
+      "away": "NC State Wolfpack",
+      "line": -10.5,
+      "total_line": 156.5,
+      "m1": {
+        "away": 76.1,
+        "home": 90.2,
+        "ats": 3.6,
+        "tot": 9.8
+      },
+      "m2": {
+        "away": 76.2,
+        "home": 88.7,
+        "ats": 2.0,
+        "tot": 8.4,
+        "tot_adj": 0.1
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    },
+    {
+      "game_id": "401926140",
+      "start": "2026-12-30T03:00Z",
+      "home": "UCLA Bruins",
+      "away": "San Diego State Aztecs",
+      "line": -9.5,
+      "total_line": 148.5,
+      "m1": {
+        "away": 74.7,
+        "home": 90.3,
+        "ats": 6.1,
+        "tot": 16.5
+      },
+      "m2": {
+        "away": 76.5,
+        "home": 83.1,
+        "ats": -2.9,
+        "tot": 11.1,
+        "tot_adj": 2.8
+      },
+      "ats_play": "",
+      "ou_play": "",
+      "ats_books": [],
+      "ou_books": [],
+      "ats_play_to": null,
+      "ou_play_to": null
+    }
+  ],
   "recent": [
     {
       "game_id": "401920576",
@@ -130,6 +239,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-24T12:05+00:00",
+  "results_updated_at": "2026-12-24T18:42+00:00",
   "void_days": []
 }
