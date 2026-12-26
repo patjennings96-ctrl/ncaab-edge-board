@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:21+00:00",
+  "updated_at": "2026-12-26T17:39+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -21,21 +21,21 @@
     },
     "kenpom": {
       "as_of": "2026-12-22T15:27:08Z",
-      "age_days": 3.5,
+      "age_days": 4.1,
       "in_use": false,
       "max_age_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.538,
-      "b": 0.782,
+      "a": 0.518,
+      "b": 0.798,
       "a_solo": 1.491,
-      "n": 690,
-      "c": -0.245,
+      "n": 682,
+      "c": -0.239,
       "tv_n": 118,
       "tv_on": false,
       "tv_eval": "37 games, error 12.76 without vs 12.75 with",
-      "kenpom_share": 0.66
+      "kenpom_share": 0.67
     }
   },
   "plays": [
@@ -97,6 +97,14 @@
           "prob": 0.5361,
           "ev": 0.0235,
           "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 148.5,
+          "odds": -131,
+          "prob": 0.5361,
+          "ev": -0.0546,
+          "qualifies": true
         }
       ],
       "similar": {
@@ -110,6 +118,6 @@
     }
   ],
   "recent": [],
-  "results_updated_at": "2026-12-26T11:14+00:00",
+  "results_updated_at": "2026-12-26T17:39+00:00",
   "void_days": []
 }
