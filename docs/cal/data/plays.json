@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:41+00:00",
+  "updated_at": "2026-12-28T02:11+00:00",
   "mode": "live",
   "model2_source": "Edge Board adjusted ratings",
   "hca": 3.0,
@@ -42,11 +42,17 @@
         "home": 77.4,
         "ats": -8.9,
         "tot": 5.6,
-        "tot_adj": 0.3
+        "tot_adj": 0.2
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
+        {
+          "book": "DraftKings",
+          "line": 12.5,
+          "odds": -102,
+          "ev": 0.1966
+        },
         {
           "book": "Bally Bet",
           "line": 13.5,
@@ -54,10 +60,10 @@
           "ev": 0.1831
         },
         {
-          "book": "DraftKings",
-          "line": 13.5,
-          "odds": -110,
-          "ev": 0.1779
+          "book": "BetMGM",
+          "line": 12.5,
+          "odds": -105,
+          "ev": 0.1797
         },
         {
           "book": "BetRivers",
@@ -72,10 +78,10 @@
           "ev": 0.1779
         },
         {
-          "book": "BetMGM",
-          "line": 13.5,
-          "odds": -110,
-          "ev": 0.1779
+          "book": "FanDuel",
+          "line": 12.5,
+          "odds": -106,
+          "ev": 0.1743
         },
         {
           "book": "theScore Bet",
@@ -86,8 +92,8 @@
         {
           "book": "Kalshi",
           "line": 13.5,
-          "odds": -126,
-          "ev": 0.1067
+          "odds": -131,
+          "ev": 0.088
         }
       ],
       "ou_books": [],
@@ -120,7 +126,7 @@
         "home": 86.0,
         "ats": -11.7,
         "tot": 6.6,
-        "tot_adj": 1.3
+        "tot_adj": 1.2
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -156,6 +162,12 @@
           "ev": 0.1714
         },
         {
+          "book": "FanDuel",
+          "line": 34.5,
+          "odds": -110,
+          "ev": 0.1714
+        },
+        {
           "book": "BetRivers",
           "line": 34.5,
           "odds": -112,
@@ -179,20 +191,20 @@
       "start": "2026-12-29T00:00Z",
       "home": "Kentucky Wildcats",
       "away": "Gardner-Webb Runnin' Bulldogs",
-      "line": -31.0,
-      "total_line": 148.0,
+      "line": -30.5,
+      "total_line": 147.5,
       "m1": {
         "away": 66.9,
         "home": 79.5,
-        "ats": -18.4,
-        "tot": -1.7
+        "ats": -17.9,
+        "tot": -1.2
       },
       "m2": {
         "away": 65.7,
         "home": 89.5,
-        "ats": -7.2,
-        "tot": 7.2,
-        "tot_adj": 1.8
+        "ats": -6.7,
+        "tot": 7.7,
+        "tot_adj": 2.2
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -232,18 +244,24 @@
           "line": 30.5,
           "odds": -110,
           "ev": 0.1238
+        },
+        {
+          "book": "FanDuel",
+          "line": 30.5,
+          "odds": -110,
+          "ev": 0.1238
         }
       ],
       "ou_books": [],
       "ats_play_to": 29.0,
       "ou_play_to": null,
       "ats_similar": {
-        "w": 111,
-        "l": 103,
-        "pct": 0.519,
-        "units": -2.3,
-        "score": 0.5152,
-        "match": "Nov-Dec, 7-10 pt gap, 15+ spreads, underdogs"
+        "w": 108,
+        "l": 118,
+        "pct": 0.478,
+        "units": -21.8,
+        "score": 0.4819,
+        "match": "Nov-Dec, 5-7 pt gap, 15+ spreads, underdogs"
       }
     },
     {
@@ -264,7 +282,7 @@
         "home": 85.7,
         "ats": 0.9,
         "tot": 0.5,
-        "tot_adj": -4.9
+        "tot_adj": -5.0
       },
       "ats_play": "",
       "ou_play": "",
@@ -278,20 +296,20 @@
       "start": "2026-12-29T00:30Z",
       "home": "Mississippi State Bulldogs",
       "away": "Campbell Fighting Camels",
-      "line": -16.5,
+      "line": -17.5,
       "total_line": 153.5,
       "m1": {
         "away": 71.2,
         "home": 84.4,
-        "ats": -3.3,
+        "ats": -4.3,
         "tot": 2.1
       },
       "m2": {
         "away": 74.2,
         "home": 85.5,
-        "ats": -5.2,
+        "ats": -6.2,
         "tot": 6.3,
-        "tot_adj": 0.9
+        "tot_adj": 0.8
       },
       "ats_play": "",
       "ou_play": "",
@@ -318,7 +336,7 @@
         "home": 86.7,
         "ats": -5.4,
         "tot": 5.8,
-        "tot_adj": 0.4
+        "tot_adj": 0.3
       },
       "ats_play": "",
       "ou_play": "",
@@ -345,7 +363,7 @@
         "home": 77.8,
         "ats": -0.3,
         "tot": 4.9,
-        "tot_adj": -0.5
+        "tot_adj": -0.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -359,59 +377,65 @@
       "start": "2026-12-29T01:00Z",
       "home": "Oklahoma Sooners",
       "away": "UL Monroe Warhawks",
-      "line": -26.0,
+      "line": -27.5,
       "total_line": 144.5,
       "m1": {
         "away": 69.2,
         "home": 72.0,
-        "ats": -23.2,
+        "ats": -24.7,
         "tot": -3.4
       },
       "m2": {
         "away": 68.8,
         "home": 84.4,
-        "ats": -10.3,
+        "ats": -11.8,
         "tot": 8.7,
-        "tot_adj": 3.3
+        "tot_adj": 3.2
       },
       "ats_play": "AWAY",
       "ou_play": "",
       "ats_books": [
         {
-          "book": "theScore Bet",
-          "line": 26.5,
-          "odds": -105,
-          "ev": 0.2515
-        },
-        {
-          "book": "DraftKings",
-          "line": 26.5,
-          "odds": -107,
-          "ev": 0.2401
-        },
-        {
-          "book": "BetMGM",
-          "line": 26.5,
-          "odds": -110,
-          "ev": 0.2238
-        },
-        {
-          "book": "Hard Rock",
-          "line": 25.5,
-          "odds": -110,
-          "ev": 0.1999
-        },
-        {
           "book": "Bally Bet",
           "line": 25.5,
-          "odds": -112,
-          "ev": 0.1897
+          "odds": 107,
+          "ev": 0.301
         },
         {
           "book": "BetRivers",
           "line": 25.5,
-          "odds": -113,
-          "ev": 0.1847
+          "odds": 106,
+          "ev": 0.2947
+        },
+        {
+          "book": "Hard Rock",
+          "line": 25.5,
+          "odds": 105,
+          "ev": 0.2884
+        },
+        {
+          "book": "BetMGM",
+          "line": 27.5,
+          "odds": -110,
+          "ev": 0.2474
+        },
+        {
+          "book": "theScore Bet",
+          "line": 27.5,
+          "odds": -110,
+          "ev": 0.2474
+        },
+        {
+          "book": "FanDuel",
+          "line": 27.5,
+          "odds": -110,
+          "ev": 0.2474
+        },
+        {
+          "book": "DraftKings",
+          "line": 27.5,
+          "odds": -112,
+          "ev": 0.2368
         }
       ],
       "ou_books": [],
@@ -431,20 +455,20 @@
       "start": "2026-12-29T02:00Z",
       "home": "Arizona Wildcats",
       "away": "Incarnate Word Cardinals",
-      "line": -37.0,
+      "line": -36.5,
       "total_line": 150.5,
       "m1": {
         "away": 56.2,
         "home": 85.0,
-        "ats": -8.3,
+        "ats": -7.8,
         "tot": -9.3
       },
       "m2": {
         "away": 63.9,
         "home": 92.1,
-        "ats": -8.8,
+        "ats": -8.3,
         "tot": 5.5,
-        "tot_adj": 0.1
+        "tot_adj": 0.0
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -480,6 +504,12 @@
           "ev": 0.1494
         },
         {
+          "book": "FanDuel",
+          "line": 36.5,
+          "odds": -110,
+          "ev": 0.1494
+        },
+        {
           "book": "DraftKings",
           "line": 36.5,
           "odds": -114,
@@ -503,20 +533,20 @@
       "start": "2026-12-29T03:00Z",
       "home": "Washington Huskies",
       "away": "Cornell Big Red",
-      "line": -14.0,
-      "total_line": 160.0,
+      "line": -14.5,
+      "total_line": 159.5,
       "m1": {
         "away": 74.3,
         "home": 73.6,
-        "ats": -14.7,
-        "tot": -12.0
+        "ats": -15.2,
+        "tot": -11.5
       },
       "m2": {
         "away": 80.0,
         "home": 82.5,
-        "ats": -11.4,
-        "tot": 2.5,
-        "tot_adj": -2.8
+        "ats": -11.9,
+        "tot": 3.0,
+        "tot_adj": -2.4
       },
       "ats_play": "AWAY",
       "ou_play": "",
@@ -558,10 +588,16 @@
           "ev": 0.2498
         },
         {
+          "book": "FanDuel",
+          "line": 14.5,
+          "odds": -114,
+          "ev": 0.2289
+        },
+        {
           "book": "Kalshi",
           "line": 15.5,
-          "odds": -155,
-          "ev": 0.0971
+          "odds": -121,
+          "ev": 0.218
         }
       ],
       "ou_books": [],
@@ -582,18 +618,18 @@
       "home": "Clemson Tigers",
       "away": "Virginia Cavaliers",
       "line": 10.5,
-      "total_line": 140.5,
+      "total_line": 140.0,
       "m1": {
         "away": 80.7,
         "home": 66.8,
         "ats": -3.4,
-        "tot": 7.0
+        "tot": 7.5
       },
       "m2": {
         "away": 79.0,
         "home": 71.9,
         "ats": 3.3,
-        "tot": 10.4,
+        "tot": 10.9,
         "tot_adj": 4.3
       },
       "ats_play": "",
@@ -608,20 +644,20 @@
       "start": "2026-12-29T23:00Z",
       "home": "Florida State Seminoles",
       "away": "Syracuse Orange",
-      "line": -1.5,
-      "total_line": 160.5,
+      "line": 0.0,
+      "total_line": 159.5,
       "m1": {
         "away": 76.1,
         "home": 83.3,
-        "ats": 5.7,
-        "tot": -1.2
+        "ats": 7.2,
+        "tot": -0.2
       },
       "m2": {
         "away": 79.1,
         "home": 82.4,
-        "ats": 1.8,
-        "tot": 1.0,
-        "tot_adj": -5.1
+        "ats": 3.3,
+        "tot": 2.0,
+        "tot_adj": -4.6
       },
       "ats_play": "",
       "ou_play": "",
@@ -636,18 +672,18 @@
       "home": "Miami Hurricanes",
       "away": "NC State Wolfpack",
       "line": -10.5,
-      "total_line": 156.5,
+      "total_line": 156.0,
       "m1": {
         "away": 76.1,
         "home": 90.2,
         "ats": 3.6,
-        "tot": 9.8
+        "tot": 10.3
       },
       "m2": {
         "away": 76.7,
         "home": 85.5,
         "ats": -1.7,
-        "tot": 5.8,
+        "tot": 6.3,
         "tot_adj": -0.3
       },
       "ats_play": "",
@@ -675,7 +711,7 @@
         "home": 81.4,
         "ats": -2.4,
         "tot": 7.3,
-        "tot_adj": 1.2
+        "tot_adj": 0.7
       },
       "ats_play": "",
       "ou_play": "",
@@ -686,6 +722,6 @@
     }
   ],
   "recent": [],
-  "results_updated_at": "2026-12-28T01:06+00:00",
+  "results_updated_at": "2026-12-28T02:11+00:00",
   "void_days": []
 }
