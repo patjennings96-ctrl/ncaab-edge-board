@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:55+00:00",
+  "updated_at": "2026-12-30T04:57+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,8 +16,8 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "252 graded spread plays; needs 300",
-      "plays": 252
+      "reason": "253 graded spread plays; needs 300",
+      "plays": 253
     },
     "kenpom": {
       "as_of": "2026-12-30T04:55:27Z",
@@ -1252,11 +1252,11 @@
       "side": "UNDER",
       "side_code": "UNDER",
       "line": 138.5,
-      "odds": -111,
+      "odds": -107,
       "proj": -5.6,
       "total": 134.2,
       "p": 0.5405,
-      "edge": 3.83,
+      "edge": 4.59,
       "stake": 0.0,
       "notes": "Bucknell Bison: Kyle Marshall (missed 3); Colgate Raiders: Andrew Alekseyenko (missed 4)",
       "best_line": 138.5,
@@ -1279,19 +1279,19 @@
           "qualifies": true
         },
         {
+          "book": "DraftKings",
+          "line": 138.5,
+          "odds": -105,
+          "prob": 0.5405,
+          "ev": 0.0552,
+          "qualifies": true
+        },
+        {
           "book": "BetMGM",
           "line": 138.5,
           "odds": -110,
           "prob": 0.5405,
           "ev": 0.0318,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 138.5,
-          "odds": -112,
-          "prob": 0.5405,
-          "ev": 0.023,
           "qualifies": true
         },
         {
@@ -1313,17 +1313,17 @@
         {
           "book": "Kalshi",
           "line": 137.5,
-          "odds": -103,
+          "odds": 101,
           "prob": 0.531,
-          "ev": 0.0465,
+          "ev": 0.0673,
           "qualifies": false
         },
         {
           "book": "theScore Bet",
           "line": 137.5,
-          "odds": -110,
+          "odds": -105,
           "prob": 0.531,
-          "ev": 0.0137,
+          "ev": 0.0367,
           "qualifies": false
         }
       ],
@@ -2877,6 +2877,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-30T04:55+00:00",
+  "results_updated_at": "2026-12-30T04:57+00:00",
   "void_days": []
 }
