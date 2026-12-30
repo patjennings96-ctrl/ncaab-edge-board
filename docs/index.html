@@ -190,6 +190,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
     <li><a href="#slate-sec">All games</a></li>
     <li><a href="#record-sec">Record</a></li>
     <li><a href="#check-sec">Model check</a></li>
+    <li id="tab-trends" hidden><a href="#trends-sec">Trends</a></li>
     <li><a href="#results-sec">Results</a></li>
     <li><a href="#rules-sec">Rules</a></li>
   </ul>
@@ -254,6 +255,15 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
   <div class="sec-head"><h2>Model check</h2><span class="muted mono">all graded plays, staked and tracked</span></div>
   <p class="muted">Are bigger gaps winning more, and are the win probabilities used for staking holding up? "Expected" is the calibrated probability the stakes are based on. "Last season" is the 2025–26 backtest, Jan 1 – Mar 8. Watch for a bucket running well below its expected rate over 100+ plays.</p>
   <div class="cols" id="check"></div>
+</section>
+
+<section id="trends-sec" hidden>
+  <div class="sec-head"><h2>Trends</h2><span class="muted mono">by type of play</span></div>
+  <p class="muted">A fixed list of play types, so a hot streak can't be cherry-picked. Anything under about 100 plays swings a lot by luck; 52.4% breaks even at -110. Similar plays use the win rate the board could have shown that day. The trial method is not bet or shown as plays.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Type</th><th class="num">Season</th><th class="num">Win</th><th class="num">Units</th><th class="num">Last 30 days</th><th class="num">Win</th><th class="num">Last 14 days</th><th class="num">Win</th></tr></thead>
+    <tbody id="trend-rows"></tbody>
+  </table></div>
 </section>
 
 <section id="results-sec">
@@ -342,7 +352,7 @@ function startLabel(s){
   return t.toLocaleTimeString("en-US", {hour:"numeric", minute:"2-digit", timeZone:AZ}) + " MST";
 }
 
-let SLATE = null, EDGE = null, CAL = null, REC = null, resModel = "edge";
+let SLATE = null, EDGE = null, CAL = null, REC = null, TRENDS = null, resModel = "edge";
 
 function booksLine(list, mkt, skip){
   const fmt = q => `${esc(q.book)} ${mkt === "SPREAD" || mkt === "ATS" ? sgn(q.line) : q.line.toFixed(1)} ${fmtOdds(q.odds)}`;
@@ -806,6 +816,17 @@ function renderCheck(){
   document.getElementById("check").innerHTML = parts.join("");
 }
 
+function renderTrends(){
+  const rows = (TRENDS && TRENDS.rows) || [];
+  if (!rows.length) return;
+  document.getElementById("trends-sec").hidden = document.getElementById("tab-trends").hidden = false;
+  const rec = x => x.w + x.l ? `${x.w}-${x.l}` : "—";
+  document.getElementById("trend-rows").innerHTML = rows.map(r => `<tr><td>${esc(r.type)}</td>
+    <td class="num">${rec(r.season)}</td><td class="num">${pctf(r.season.pct)}</td><td class="num">${r.season.w + r.season.l ? sgn(r.season.units) : "—"}</td>
+    <td class="num">${rec(r.d30)}</td><td class="num">${pctf(r.d30.pct)}</td>
+    <td class="num">${rec(r.d14)}</td><td class="num">${pctf(r.d14.pct)}</td></tr>`).join("");
+}
+
 function renderSlate(){
   const gs = (SLATE && SLATE.games) || [];
   document.getElementById("slate-n").textContent = gs.length ? `${gs.length} games` : "";
@@ -871,7 +892,7 @@ async function load(){
   document.getElementById("phase").classList.toggle("live", ph.live);
   document.getElementById("phase-k").textContent = ph.k;
   document.getElementById("phase-v").textContent = ph.v;
-  [EDGE, CAL, REC, SLATE] = await Promise.all([getJSON("data/plays.json"), getJSON("cal/data/plays.json"), getJSON("data/record.json"), getJSON("data/slate.json")]);
+  [EDGE, CAL, REC, SLATE, TRENDS] = await Promise.all([getJSON("data/plays.json"), getJSON("cal/data/plays.json"), getJSON("data/record.json"), getJSON("data/slate.json"), getJSON("data/trends.json")]);
   renderKenpom();
   const ts = [EDGE && EDGE.updated_at, CAL && CAL.updated_at].filter(Boolean).sort().pop();
   document.getElementById("updated").textContent = ts
@@ -880,7 +901,7 @@ async function load(){
     : "Couldn't load the latest plays.";
   const ks = EDGE && EDGE.settings && EDGE.settings.spread_sizing;
   if (ks) document.getElementById("sizing-rule").textContent = `Spread sizing: ${ks.mode === "kelly" ? "¼ Kelly on the calibrated win probability (cap 3u)" : "flat to win 1u"}. Kelly check (from Dec 1, 300+ graded plays must win at the predicted rate): ${ks.reason || "pending"}.`;
-  renderPlays(); renderSlate(); renderRecord(); renderCheck(); renderResults();
+  renderPlays(); renderSlate(); renderRecord(); renderCheck(); renderTrends(); renderResults();
   liveLoop();
   tabCounts(); spy();
 }
