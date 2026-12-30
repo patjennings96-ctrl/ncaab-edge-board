@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T12:31+00:00",
+ "updated_at": "2026-12-30T19:28+00:00",
  "season_start": "2026-10-01",
  "edge": {
   "staked": {},
@@ -12,17 +12,17 @@
     "pending": 14,
     "roi": -0.0858,
     "clv": 0.01,
-    "beat_close": 0.21
+    "beat_close": 0.208
    },
    "TOTAL": {
-    "w": 475,
+    "w": 476,
     "l": 450,
     "p": 2,
-    "units": 2.24,
-    "pending": 13,
-    "roi": 0.0022,
+    "units": 3.74,
+    "pending": 15,
+    "roi": 0.0036,
     "clv": 0.3,
-    "beat_close": 0.269
+    "beat_close": 0.268
    }
   },
   "both_models": {
@@ -37,14 +37,14 @@
     "beat_close": 0.275
    },
    "TOTAL": {
-    "w": 46,
+    "w": 47,
     "l": 39,
     "p": 0,
-    "units": 8.13,
-    "pending": 2,
-    "roi": 0.061,
-    "clv": 0.13,
-    "beat_close": 0.176
+    "units": 9.63,
+    "pending": 1,
+    "roi": 0.0715,
+    "clv": 0.1,
+    "beat_close": 0.172
    }
   },
   "all": {
@@ -79,6 +79,18 @@
    "p": 0
   },
   "recent": [
+   {
+    "start": "2026-12-30T17:00Z",
+    "away": "Toledo Rockets",
+    "home": "Michigan Wolverines",
+    "mkt": "TOTAL",
+    "side": "UNDER",
+    "line": 166.5,
+    "stake": 0.0,
+    "result": "W",
+    "units": 0.0,
+    "clv": -1.0
+   },
    {
     "start": "2026-12-30T03:00Z",
     "away": "Yale Bulldogs",
@@ -117,14 +129,14 @@
    },
    {
     "start": "2026-12-30T03:00Z",
-    "away": "Pepperdine Waves",
-    "home": "Loyola Marymount Lions",
+    "away": "Yale Bulldogs",
+    "home": "San Francisco Dons",
     "mkt": "SPREAD",
-    "side": "Loyola Marymount Lions",
-    "line": 2.5,
+    "side": "Yale Bulldogs",
+    "line": 6.5,
     "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
+    "result": "L",
+    "units": -0.0,
     "clv": -1.0
    },
    {
@@ -165,14 +177,14 @@
    },
    {
     "start": "2026-12-30T03:00Z",
-    "away": "Yale Bulldogs",
-    "home": "San Francisco Dons",
+    "away": "Pepperdine Waves",
+    "home": "Loyola Marymount Lions",
     "mkt": "SPREAD",
-    "side": "Yale Bulldogs",
-    "line": 6.5,
+    "side": "Loyola Marymount Lions",
+    "line": 2.5,
     "stake": 0.0,
-    "result": "L",
-    "units": -0.0,
+    "result": "W",
+    "units": 0.0,
     "clv": -1.0
    },
    {
@@ -285,11 +297,11 @@
    },
    {
     "start": "2026-12-30T01:00Z",
-    "away": "New Hampshire Wildcats",
-    "home": "Iowa State Cyclones",
+    "away": "Omaha Mavericks",
+    "home": "Kansas State Wildcats",
     "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 136.5,
+    "side": "OVER",
+    "line": 147.5,
     "stake": 0.0,
     "result": "L",
     "units": -0.0,
@@ -297,11 +309,11 @@
    },
    {
     "start": "2026-12-30T01:00Z",
-    "away": "Omaha Mavericks",
-    "home": "Kansas State Wildcats",
+    "away": "New Hampshire Wildcats",
+    "home": "Iowa State Cyclones",
     "mkt": "TOTAL",
-    "side": "OVER",
-    "line": 147.5,
+    "side": "UNDER",
+    "line": 136.5,
     "stake": 0.0,
     "result": "L",
     "units": -0.0,
@@ -546,18 +558,6 @@
     "result": "L",
     "units": -0.0,
     "clv": 0.0
-   },
-   {
-    "start": "2026-12-29T19:00Z",
-    "away": "Harvard Crimson",
-    "home": "Bryant Bulldogs",
-    "mkt": "TOTAL",
-    "side": "UNDER",
-    "line": 131.5,
-    "stake": 0.0,
-    "result": "W",
-    "units": 0.0,
-    "clv": 0.0
    }
   ]
  },
@@ -568,7 +568,7 @@
     "l": 302,
     "p": 1,
     "units": -24.2,
-    "pending": 10,
+    "pending": 12,
     "roi": -0.0396
    },
    "TOTAL": {
@@ -585,7 +585,7 @@
    "l": 388,
    "p": 1,
    "units": -12.8,
-   "pending": 13,
+   "pending": 15,
    "roi": -0.0159
   },
   "recent": [
@@ -1078,9 +1078,9 @@
      },
      {
       "gap": "4-5",
-      "w": 164,
+      "w": 165,
       "l": 122,
-      "pct": 0.573,
+      "pct": 0.575,
       "expected": 0.542,
       "clv": 0.35
      },
@@ -1102,9 +1102,9 @@
      }
     ],
     "agree": {
-     "w": 46,
+     "w": 47,
      "l": 39,
-     "pct": 0.541
+     "pct": 0.547
     },
     "no_agree": {
      "w": 429,
