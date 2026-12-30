@@ -12,5 +12,6 @@ stamps the date. A paste older than 3 days is ignored.
 
 Torvik is **not** blended into the plays. Each game logs what Torvik alone
 says, and the model only starts using it (as a correction where Torvik and
-KenPom disagree) once a day-by-day test on at least 200 finished games shows
-it makes the margin more accurate. Cal's model doesn't use it.
+KenPom disagree) once a day-by-day test on at least 200 finished games shows a
+clear improvement: the margin error drops by 0.05 points or more, and by more
+than luck would explain. Cal's model doesn't use it.
