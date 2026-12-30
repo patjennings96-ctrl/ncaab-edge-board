@@ -18,7 +18,7 @@ columns, case-insensitive:
 
 Torvik blocks requests from cloud servers and KenPom's terms forbid scraping,
 so these files are meant to be exported by you while logged in. Files older
-than MAX_AGE_DAYS are ignored so stale ratings don't linger.
+than MAX_AGE_DAYS (KenPom: 14 days) are ignored so stale ratings don't linger.
 
 When present, team ratings are blended with ours (each source centered on its
 own average first), and player ratings are blended into the player model.
@@ -40,6 +40,12 @@ import live
 EXT_DIR = os.path.join(live.ROOT, "data", "external")
 SOURCES = ("torvik", "kenpom", "shotquality")
 MAX_AGE_DAYS = 3
+# KenPom keeps its value far longer than 3 days. Rebuilt on 1,112 games (Nov 22 -
+# Dec 29 2026), margin error with a paste from today / 4+ / 7+ / 14+ days ago was
+# 11.79 / 11.81 / 11.81 / 11.81, against 12.14 on our ratings alone. So an old
+# paste is used for two weeks; the site asks for a new one after REMIND_DAYS.
+SOURCE_MAX_AGE_DAYS = {"kenpom": 14}
+REMIND_DAYS = 3
 TEAM_BLEND = 0.5        # share of the projection given to external team ratings
 PLAYER_BLEND = 0.5      # share of each player's rating given to external ratings
 
@@ -82,18 +88,19 @@ def _load_stamp(folder: str) -> dict:
 
 def kenpom_status() -> dict:
     """When the KenPom paste was last updated and whether the models are using it.
-    Both models use KenPom only while the paste is under MAX_AGE_DAYS old: the
+    Both models use KenPom only while the paste is under its age limit: the
     Edge Board blends it TEAM_BLEND with its own ratings, Cal's Model 2 runs on it.
     Otherwise the Edge Board uses its own ratings and Model 2 falls back to them."""
     path = os.path.join(EXT_DIR, "kenpom", "teams.csv")
+    limits = {"max_age_days": _max_age(path), "remind_days": REMIND_DAYS}
     st = _load_stamp(os.path.dirname(path)).get("teams.csv")
     if not st or not os.path.exists(path):
-        return {"as_of": None, "age_days": None, "in_use": False, "max_age_days": MAX_AGE_DAYS,
+        return {"as_of": None, "age_days": None, "in_use": False, **limits,
                 "edge_blend": TEAM_BLEND}
     t = calendar.timegm(time.strptime(st["as_of"], "%Y-%m-%dT%H:%M:%SZ"))
     age = (time.time() - t) / 86400
     return {"as_of": st["as_of"], "age_days": round(age, 1), "in_use": _fresh(path),
-            "max_age_days": MAX_AGE_DAYS, "edge_blend": TEAM_BLEND}
+            **limits, "edge_blend": TEAM_BLEND}
 
 
 KENPOM_PASTE = os.path.join(EXT_DIR, "kenpom", "paste.txt")
@@ -281,14 +288,19 @@ def refresh_stamps() -> None:
                 json.dump(stamp, f, indent=1)
 
 
+def _max_age(path: str) -> int:
+    """Age limit in days for a source's files (by folder name)."""
+    return SOURCE_MAX_AGE_DAYS.get(os.path.basename(os.path.dirname(path)), MAX_AGE_DAYS)
+
+
 def _fresh(path: str) -> bool:
     if not os.path.exists(path):
         return False
     st = _load_stamp(os.path.dirname(path)).get(os.path.basename(path))
     if st:
         t = calendar.timegm(time.strptime(st["as_of"], "%Y-%m-%dT%H:%M:%SZ"))
-        return (time.time() - t) < MAX_AGE_DAYS * 86400
-    return (time.time() - os.path.getmtime(path)) < MAX_AGE_DAYS * 86400
+        return (time.time() - t) < _max_age(path) * 86400
+    return (time.time() - os.path.getmtime(path)) < _max_age(path) * 86400
 
 
 def load_team_sources(espn_names: dict) -> list[pd.DataFrame]:

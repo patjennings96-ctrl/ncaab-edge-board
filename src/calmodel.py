@@ -47,7 +47,7 @@ Data substitutions (the sheet scraped sites that block automated access)
         EPR = (possessions - turnovers + offensive rebounds) / possessions.
     KenPom AdjO/AdjD/AdjT -> the KenPom ratings table pasted into
         data/external/kenpom/paste.txt (same copy-paste as the sheet, at most
-        3 days old), otherwise the Edge Board's own adjusted ratings.
+        14 days old), otherwise the Edge Board's own adjusted ratings.
 """
 
 from __future__ import annotations

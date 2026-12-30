@@ -276,7 +276,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
     <div>
       <h3>Edge Board</h3>
       <ul>
-        <li>Ratings: its own adjusted ratings from every game's box score, plus KenPom while a paste is under 3 days old (the banner at the top says which). For spreads, each source gets its own weight, re-fit daily on the last 3 weeks of results, so early in the season KenPom carries most of the margin and our ratings earn weight as games are played. Totals blend the two 50/50.</li>
+        <li>Ratings: its own adjusted ratings from every game's box score, plus KenPom while a paste is under 14 days old (the banner at the top says which). For spreads, each source gets its own weight, re-fit daily on the last 3 weeks of results, so early in the season KenPom carries most of the margin and our ratings earn weight as games are played. Totals blend the two 50/50.</li>
         <li>Spread plays need 4+ points of disagreement with the line; totals need 3.5+ (fewer plays, better return: last season's Jan–Mar spreads went 57.3% at 4+ vs 54.0% at 2+). Rule changes apply going forward: plays posted under the earlier 2+/3+ rules still count.</li>
         <li><strong>Best bet</strong> (Jan 1 – Mar 8 only): a spread 4+ points off the line, on the underdog, spread under 15. Last season 93-66 (58.5%, +20u), steady in both halves of the window; it lost in Nov–Dec, so it isn't flagged before January.</li>
         <li>Books shopped: DraftKings, FanDuel, theScore Bet, BetMGM, Bally Bet, Hard Rock, BetRivers, Kalshi and Polymarket (prediction-market prices converted to American odds, Kalshi's fee included). The best book is the one with the highest expected value, weighing line and price together.</li>
@@ -293,7 +293,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
       <h3>Cal's model</h3>
       <ul>
         <li>Two projections per game (possession × efficiency, and adjusted ratings), each with a 3-point home edge.</li>
-        <li>Model 2 runs on the KenPom paste while it is under 3 days old; after that it falls back to the Edge Board's ratings.</li>
+        <li>Model 2 runs on the KenPom paste while it is under 14 days old; after that it falls back to the Edge Board's ratings.</li>
         <li>A spread play needs both models 5+ points off the line on the same side; a total needs 7+.</li>
         <li>Every play risks 1.1u to win 1u. Cal's rules have no betting window.</li>
         <li><strong>Play to</strong> is the worst line at which both models still clear their thresholds.</li>
@@ -430,7 +430,7 @@ function renderKenpom(){
   const k = EDGE && EDGE.settings && EDGE.settings.kenpom, el = document.getElementById("kp");
   if (!k) return;
   el.hidden = false;
-  const max = k.max_age_days || 3, blend = Math.round(100 * (k.edge_blend ?? 0.5));
+  const max = k.max_age_days || 3, remind = k.remind_days || max - 1, blend = Math.round(100 * (k.edge_blend ?? 0.5));
   const paste = `<a href="https://github.com/patjennings96-ctrl/ncaab-edge-board/edit/main/data/external/kenpom/paste.txt">Paste today's KenPom</a>`;
   if (!k.as_of) {
     el.className = "inputs stale";
@@ -449,9 +449,9 @@ function renderKenpom(){
       ? ` Torvik: in use (weight ${mw.c.toFixed(2)} on where it differs from KenPom; ${esc(mw.tv_eval)}).`
       : ` Torvik: on trial, not used yet (${mw.tv_n} games logged; ${esc(mw.tv_eval)}).`) : "";
   if (k.in_use && age < max) {
-    el.className = "inputs" + (age >= max - 1 ? " stale" : "");
+    el.className = "inputs" + (age >= remind ? " stale" : "");
     el.innerHTML = `<b>KenPom: in use</b>Paste from ${when} (${ago}). ${shareTxt} Cal's Model 2 runs on KenPom.${tvTxt}`
-      + (age >= max - 1 ? ` It stops being used after ${max} days: ${paste}.` : "");
+      + (age >= remind ? ` Time for a new one: ${paste}. It stops being used after ${max} days.` : "");
   } else {
     el.className = "inputs stale";
     el.innerHTML = `<b>KenPom: not in use</b>Last paste ${when} (${ago}, limit ${max} days). The Edge Board is on its own ratings only and Cal's Model 2 is using the Edge Board's ratings instead of KenPom. ${paste} to switch both back (the board re-prices a few minutes after you save it).`;

@@ -180,8 +180,8 @@ data/external/shotquality/teams.csv data/external/shotquality/players.csv
 Team files need a team name plus offense and defense ratings (tempo optional);
 player files need name, team and OBPM/DBPM, BPM, or O/D. Common column names
 from each site are recognized (`src/external.py`). Team ratings are blended 50/50
-with ours and player ratings 50/50 with ours. Files older than 3 days are
-ignored. These blends have not been backtested, because historical exports
+with ours and player ratings 50/50 with ours. Files older than 3 days
+(KenPom: 14 days) are ignored. These blends have not been backtested, because historical exports
 aren't available.
 
 ## Cal's model (second site)
