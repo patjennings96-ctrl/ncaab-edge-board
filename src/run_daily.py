@@ -395,6 +395,40 @@ def fitted_stretch_slope(season: int, games_raw: pd.DataFrame) -> tuple[float, i
     return float(np.clip(c, 0.0, 0.25)), n
 
 
+# Honest spread win %. Phi(gap / 30) was tuned on last January - March, but the
+# board showed it all season: in Nov-Dec it said ~57% while these plays won
+# 48.5% last season (144-153) and 47% this one. The shown edge over 50% is now
+# scaled by season phase and by this season's own results in that phase:
+#   factor = (PRIOR * start + plays * observed) / (PRIOR + plays), 0 to 1
+# Jan 1 - Mar 8 starts at half, because last season's 57.3% there was measured
+# on the games some settings were chosen on. Other months start at zero.
+# Side selection, the point minimums and book ranking don't use it.
+CONFIDENCE_START = {"early": 0.0, "conf": 0.5, "late": 0.0}
+CONFIDENCE_PRIOR = 200
+
+
+def spread_confidence() -> dict:
+    import publish
+    import similar
+    out = dict(CONFIDENCE_START)
+    if not os.path.exists(publish.LOG_PATH):
+        return out
+    log = publish.drop_void(pd.read_csv(publish.LOG_PATH, dtype={"game_id": str}), "edge")
+    log = log[(log["posted_at"].astype(str) >= publish._season_start()) & (log["mkt"] == "SPREAD")
+              & log["result"].isin(["W", "L"])]
+    log = log[~publish.not_counted(log)]
+    x = pd.to_numeric(log["gap"], errors="coerce").abs().map(lambda g: _cal_prob(g, CAL_SIGMA_SPREAD) - 0.5)
+    y = (log["result"] == "W").astype(float) - 0.5
+    ph = log["start"].map(similar.phase)
+    for k, start in CONFIDENCE_START.items():
+        m = (ph == k) & x.notna()
+        n = int(m.sum())
+        if n:
+            seen = float((x[m] * y[m]).sum() / (x[m] ** 2).sum())
+            out[k] = float(np.clip((CONFIDENCE_PRIOR * start + n * seen) / (CONFIDENCE_PRIOR + n), 0.0, 1.0))
+    return out
+
+
 def _cal_prob(gap_for_side: float, sigma: float) -> float:
     """Calibrated win probability for the picked side, given its gap in points."""
     from scipy.stats import norm
@@ -415,6 +449,9 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
     card = []
     kc = kelly_check()
     print(f"[sizing] spreads: {kc['mode']} ({kc['reason']})")
+    conf = spread_confidence()
+    print(f"[spread win %] share of the backtested edge shown: {conf}")
+    from similar import phase
     for row in pred_df.itertuples(index=False):
         gid = str(getattr(row, "game_id", ""))
         start = getattr(row, "start", "")
@@ -439,6 +476,8 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                 pf = lambda L: _cal_prob(gap(L), CAL_SIGMA_SPREAD)
                 p0 = pf(sp.line)
                 r["gap"] = round(gap(sp.line), 2)
+                shown = lambda q, f=conf[phase(start)]: 0.5 + f * (q - 0.5)
+                p0 = shown(p0)
                 r["model_prob"] = round(p0, 4)
                 r["edge_pct"] = round(100 * (p0 - sp.fair_prob), 2)
                 r["stake_units"] = round(min(kelly_mult * kelly_fraction(p0, sp.odds) * 100, MAX_STAKE_SPREAD), 3)
@@ -450,7 +489,9 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                 if kc["ready"]:
                     # quarter Kelly at the best book (from _shop), cap 3u
                     from edge import american_to_decimal
-                    size = float(r["stake_units"]) * kc.get("edge_scale", 1.0)
+                    # sized on the shown win %, which already follows results
+                    px = r.get("best_odds", sp.odds)
+                    size = min(kelly_mult * kelly_fraction(shown(r.get("best_prob", p0)), px) * 100, MAX_STAKE_SPREAD)
                     r["to_win"] = round(size * (american_to_decimal(r.get("best_odds", sp.odds)) - 1), 3)
                     r["stake_units"] = round(size, 3)
                 else:
@@ -637,6 +678,13 @@ def run(demo: bool = True, sheet_id: str | None = None):
             log_projections(preds, extra["season"], ps["prior_games"], k)
         if ctx is not None:
             preds = apply_lineups(preds, ctx, names)
+        if not demo:
+            try:                      # background trial, never blocks the board
+                import spread_trial
+                n_trial = spread_trial.log_run(preds, priced, slate, extra["cur_raw"], extra["season"])
+                print(f"[spread trial] {n_trial} games logged")
+            except Exception as exc:
+                print(f"[spread trial] skipped: {exc}")
         card = make_card(preds, cal_plays=cal_plays)
         if names and not card.empty:
             card["home"] = card["home"].map(names).fillna(card["home"])
@@ -664,6 +712,7 @@ def run(demo: bool = True, sheet_id: str | None = None):
         publish.void_called_off(live.called_off())
         publish.update_clv(live.closing_lines(), games_raw=names_and_results())
         print("Wrote", publish.write_record())
+        write_trends()
         publish.refresh_recent()
     publish.attach_similar()
 
@@ -801,6 +850,14 @@ def ratings_table_teams(ratings):
     return list(R.ratings_table(ratings)["team"])
 
 
+def write_trends() -> None:
+    try:
+        import trends
+        print("Wrote", trends.write())
+    except Exception as exc:                           # never block grading
+        print(f"[trends] skipped: {exc}")
+
+
 def grade_only() -> None:
     """Fast results pass (no odds call, no re-pricing): pull finished games,
     grade both models' logs, update the season record and the tipped plays
@@ -819,6 +876,7 @@ def grade_only() -> None:
     publish.update_clv(live.closing_lines(), games_raw=games)
     calmodel.grade_log(games)
     print("Wrote", publish.write_record())
+    write_trends()
     publish.refresh_recent()
     publish.attach_similar()
     done = int(cur["home_score"].notna().sum()) if not cur.empty else 0

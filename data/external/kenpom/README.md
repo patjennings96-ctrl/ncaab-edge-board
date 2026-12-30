@@ -7,5 +7,6 @@
 
 The commit starts a refresh. The model converts the paste to `teams.csv`,
 stamps the date, and uses it for Cal's Model 2 (and blends it into the Edge
-Board ratings). A paste older than 3 days is ignored, and the models fall back
+Board ratings). The site asks for a new paste
+after 3 days. A paste older than 14 days is ignored, and the models fall back
 to the Edge Board's own ratings. Teams it can't match also fall back.

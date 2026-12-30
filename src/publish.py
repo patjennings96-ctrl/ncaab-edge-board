@@ -203,15 +203,25 @@ def update_clv(closes: pd.DataFrame, games_raw: pd.DataFrame) -> None:
     res = games_raw.assign(game_id=games_raw["game_id"].astype(str)).drop_duplicates("game_id", keep="last") \
         .set_index("game_id") if not games_raw.empty else pd.DataFrame()
 
+    # ESPN sometimes swaps home and away on a neutral-site game after a play is
+    # posted; the closing spread then belongs to the other side.
+    names = live.team_names(games_raw.dropna(subset=["home_id", "away_id"])) \
+        if not games_raw.empty and "home_id" in games_raw else {}
+    names = {str(k): live._norm(v) for k, v in names.items()}
+
     for i, r in log.iterrows():
         gid = str(r["game_id"])
+        swapped = False
+        if r["mkt"] == "SPREAD" and not close.empty and gid in close.index:
+            ch = names.get(str(close.loc[gid]["home_id"]).split(".")[0], "")
+            swapped = bool(ch) and ch == live._norm(str(r["away"]))
         # graded at the number the board told you to bet: the best book's line
         bl = pd.to_numeric(pd.Series([r.get("best_line")]), errors="coerce").iloc[0]
         line = float(bl) if pd.notna(bl) else float(r["line"])
-        if not close.empty and gid in close.index and str(r["close_line"]) in ("", "nan"):
+        if not close.empty and gid in close.index and (swapped or str(r["close_line"]) in ("", "nan")):
             c = close.loc[gid]
             if r["mkt"] == "SPREAD":
-                cl = c["spread_home"] if r["side_code"] == "HOME" else -c["spread_home"]
+                cl = c["spread_home"] if (r["side_code"] == "HOME") != swapped else -c["spread_home"]
                 clv = line - cl
             else:
                 cl = c["total"]
