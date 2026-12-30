@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:52+00:00",
+  "updated_at": "2026-12-30T20:54+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,8 +16,8 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "256 graded spread plays; needs 300",
-      "plays": 256
+      "reason": "257 graded spread plays; needs 300",
+      "plays": 257
     },
     "kenpom": {
       "as_of": "2026-12-30T04:55:27Z",
@@ -351,15 +351,15 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 154.5,
-      "odds": -112,
+      "line": 155.5,
+      "odds": -110,
       "proj": -5.5,
       "total": 144.0,
-      "p": 0.5987,
-      "edge": 9.66,
+      "p": 0.6079,
+      "edge": 10.79,
       "stake": 0.0,
       "notes": "",
-      "best_line": 154.5,
+      "best_line": 155.5,
       "best_odds": -105,
       "book": "FanDuel",
       "agree": false,
@@ -367,19 +367,51 @@
       "tracking": true,
       "to_win": 1.0,
       "reason": "Over 5 pts off the market",
-      "gap": 10.5,
+      "gap": 11.5,
       "best": false,
       "quotes": [
         {
           "book": "FanDuel",
-          "line": 154.5,
+          "line": 155.5,
           "odds": -105,
-          "prob": 0.5987,
-          "ev": 0.1689,
+          "prob": 0.6079,
+          "ev": 0.1868,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": 155.5,
+          "odds": -108,
+          "prob": 0.6079,
+          "ev": 0.1707,
           "qualifies": true
         },
         {
           "book": "DraftKings",
+          "line": 155.5,
+          "odds": -110,
+          "prob": 0.6079,
+          "ev": 0.1605,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": 155.5,
+          "odds": -110,
+          "prob": 0.6079,
+          "ev": 0.1605,
+          "qualifies": true
+        },
+        {
+          "book": "BetRivers",
+          "line": 155.5,
+          "odds": -110,
+          "prob": 0.6079,
+          "ev": 0.1605,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
           "line": 155.5,
           "odds": -110,
           "prob": 0.6079,
@@ -395,43 +427,11 @@
           "qualifies": true
         },
         {
-          "book": "Hard Rock",
-          "line": 154.5,
-          "odds": -110,
-          "prob": 0.5987,
-          "ev": 0.143,
-          "qualifies": true
-        },
-        {
           "book": "theScore Bet",
           "line": 155.5,
           "odds": -115,
           "prob": 0.6079,
           "ev": 0.1365,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 155.5,
-          "odds": -115,
-          "prob": 0.6079,
-          "ev": 0.1365,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 154.5,
-          "odds": -112,
-          "prob": 0.5987,
-          "ev": 0.1332,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 154.5,
-          "odds": -113,
-          "prob": 0.5987,
-          "ev": 0.1285,
           "qualifies": true
         }
       ],
@@ -894,9 +894,9 @@
         {
           "book": "Kalshi",
           "line": -8.5,
-          "odds": -143,
+          "odds": -131,
           "prob": 0.563,
-          "ev": -0.0433,
+          "ev": -0.0072,
           "qualifies": true
         },
         {
@@ -961,19 +961,19 @@
           "qualifies": true
         },
         {
+          "book": "Kalshi",
+          "line": 133.5,
+          "odds": 105,
+          "prob": 0.5353,
+          "ev": 0.0974,
+          "qualifies": true
+        },
+        {
           "book": "FanDuel",
           "line": 136.5,
           "odds": -110,
           "prob": 0.5636,
           "ev": 0.0759,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 133.5,
-          "odds": -107,
-          "prob": 0.5353,
-          "ev": 0.0356,
           "qualifies": true
         }
       ],
@@ -1072,8 +1072,8 @@
       "stake": 0.0,
       "notes": "James Madison Dukes: Adrian Myers (missed 1); Arkansas State Red Wolves: Layne Taylor (missed 1), Jordan Pyke (missed 1), Aaron McGee (missed 1)",
       "best_line": 161.5,
-      "best_odds": -110,
-      "book": "DraftKings",
+      "best_odds": -107,
+      "book": "Kalshi",
       "agree": false,
       "play_to": 161.5,
       "tracking": true,
@@ -1082,6 +1082,14 @@
       "gap": 3.69,
       "best": false,
       "quotes": [
+        {
+          "book": "Kalshi",
+          "line": 161.5,
+          "odds": -107,
+          "prob": 0.535,
+          "ev": 0.0351,
+          "qualifies": true
+        },
         {
           "book": "DraftKings",
           "line": 161.5,
@@ -1096,14 +1104,6 @@
           "odds": -115,
           "prob": 0.535,
           "ev": 0.0003,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 161.5,
-          "odds": -136,
-          "prob": 0.535,
-          "ev": -0.0716,
           "qualifies": true
         },
         {
@@ -1178,9 +1178,9 @@
         {
           "book": "Kalshi",
           "line": 137.5,
-          "odds": -161,
+          "odds": -126,
           "prob": 0.5658,
-          "ev": -0.0827,
+          "ev": 0.0149,
           "qualifies": true
         }
       ],
@@ -1386,114 +1386,175 @@
       "side_code": "UNDER",
       "line": 149.5,
       "odds": -115,
-      "proj": -2.2,
-      "total": 142.8,
-      "p": 0.5629,
-      "edge": 5.21,
+      "proj": -1.6,
+      "total": 142.5,
+      "p": 0.5663,
+      "edge": 5.55,
       "stake": 0.0,
-      "notes": "Creighton Bluejays: Fredrick King (missed 3); Marquette Golden Eagles: Nigel James Jr. (missed 1)",
+      "notes": "Creighton Bluejays: Fredrick King (missed 3); Marquette Golden Eagles: Nigel James Jr. (missed 1), Colin Porter (reported out)",
       "best_line": 148.5,
       "best_odds": -110,
       "book": "FanDuel",
       "agree": false,
-      "play_to": 146.5,
+      "play_to": 146.0,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Over 5 pts off the market",
-      "gap": 6.65,
+      "gap": 7.01,
       "best": false,
       "quotes": [
         {
           "book": "FanDuel",
           "line": 148.5,
           "odds": -110,
-          "prob": 0.5535,
-          "ev": 0.0567,
+          "prob": 0.5569,
+          "ev": 0.0632,
           "qualifies": true
         },
         {
           "book": "DraftKings",
           "line": 149.5,
           "odds": -115,
-          "prob": 0.5629,
-          "ev": 0.0524,
+          "prob": 0.5663,
+          "ev": 0.0587,
           "qualifies": true
         },
         {
           "book": "theScore Bet",
           "line": 149.5,
           "odds": -115,
-          "prob": 0.5629,
-          "ev": 0.0524,
+          "prob": 0.5663,
+          "ev": 0.0587,
           "qualifies": true
         },
         {
           "book": "Kalshi",
           "line": 148.5,
           "odds": -121,
-          "prob": 0.5535,
-          "ev": 0.011,
+          "prob": 0.5569,
+          "ev": 0.0172,
           "qualifies": true
         }
       ],
       "similar": {
-        "w": 146,
-        "l": 162,
-        "pct": 0.474,
-        "units": -32.2,
-        "score": 0.4777,
-        "match": "Nov-Dec, 5-7 pt gap, unders"
+        "w": 152,
+        "l": 180,
+        "pct": 0.458,
+        "units": -46.0,
+        "score": 0.4634,
+        "match": "Nov-Dec, 7+ pt gap, unders"
       }
     },
     {
-      "game_id": "401911711",
-      "start": "2027-01-01T01:30Z",
-      "home": "Southern Indiana Screaming Eagles",
-      "away": "Tennessee State Tigers",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 149.5,
-      "odds": -110,
-      "proj": -7.1,
-      "total": 143.8,
-      "p": 0.5535,
-      "edge": 5.35,
+      "game_id": "401905605",
+      "start": "2026-12-31T23:00Z",
+      "home": "Kennesaw State Owls",
+      "away": "Western Kentucky Hilltoppers",
+      "mkt": "SPREAD",
+      "side": "Kennesaw State Owls",
+      "side_code": "HOME",
+      "line": 2.5,
+      "odds": -115,
+      "proj": 1.6,
+      "total": 155.4,
+      "p": 0.5,
+      "edge": -1.08,
       "stake": 0.0,
-      "notes": "Southern Indiana Screaming Eagles: Yuto Yamanouchi-Williams (missed 1); Tennessee State Tigers: Ajayi Simmons (missed 2)",
-      "best_line": 149.5,
-      "best_odds": -105,
+      "notes": "Western Kentucky Hilltoppers: Teagan Moore (missed 1)",
+      "best_line": 2.5,
+      "best_odds": -115,
       "book": "theScore Bet",
       "agree": false,
-      "play_to": 147.5,
+      "play_to": 2.5,
       "tracking": true,
       "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.65,
+      "reason": "Tracking only",
+      "gap": 4.06,
       "best": false,
       "quotes": [
         {
           "book": "theScore Bet",
-          "line": 149.5,
-          "odds": -105,
-          "prob": 0.5535,
-          "ev": 0.0807,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 150.5,
-          "odds": -112,
-          "prob": 0.5629,
-          "ev": 0.0655,
+          "line": 2.5,
+          "odds": -115,
+          "prob": 0.5539,
+          "ev": 0.0355,
           "qualifies": true
         },
         {
           "book": "FanDuel",
-          "line": 148.5,
+          "line": 2.5,
+          "odds": -120,
+          "prob": 0.5539,
+          "ev": 0.0155,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 1.5,
+          "odds": -108,
+          "prob": 0.5407,
+          "ev": 0.0413,
+          "qualifies": false
+        }
+      ],
+      "similar": {
+        "w": 25,
+        "l": 24,
+        "pct": 0.51,
+        "units": -1.4,
+        "score": 0.5051,
+        "match": "Nov-Dec, 4-5 pt gap, under 5 spreads, underdogs"
+      }
+    },
+    {
+      "game_id": "401905605",
+      "start": "2026-12-31T23:00Z",
+      "home": "Kennesaw State Owls",
+      "away": "Western Kentucky Hilltoppers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 161.5,
+      "odds": -105,
+      "proj": 1.6,
+      "total": 155.4,
+      "p": 0.5573,
+      "edge": 6.82,
+      "stake": 0.0,
+      "notes": "Western Kentucky Hilltoppers: Teagan Moore (missed 1)",
+      "best_line": 161.5,
+      "best_odds": -105,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 159.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Over 5 pts off the market",
+      "gap": 6.06,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 161.5,
+          "odds": -105,
+          "prob": 0.5573,
+          "ev": 0.0881,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 162.5,
           "odds": -110,
-          "prob": 0.5441,
-          "ev": 0.0387,
+          "prob": 0.5667,
+          "ev": 0.0819,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 160.5,
+          "odds": -105,
+          "prob": 0.5479,
+          "ev": 0.0697,
           "qualifies": true
         }
       ],
@@ -1568,6 +1629,128 @@
       }
     },
     {
+      "game_id": "401911711",
+      "start": "2027-01-01T01:30Z",
+      "home": "Southern Indiana Screaming Eagles",
+      "away": "Tennessee State Tigers",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 149.5,
+      "odds": -110,
+      "proj": -7.1,
+      "total": 143.8,
+      "p": 0.5535,
+      "edge": 5.35,
+      "stake": 0.0,
+      "notes": "Southern Indiana Screaming Eagles: Yuto Yamanouchi-Williams (missed 1); Tennessee State Tigers: Ajayi Simmons (missed 2)",
+      "best_line": 149.5,
+      "best_odds": -105,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 147.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Over 5 pts off the market",
+      "gap": 5.65,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 149.5,
+          "odds": -105,
+          "prob": 0.5535,
+          "ev": 0.0807,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 150.5,
+          "odds": -112,
+          "prob": 0.5629,
+          "ev": 0.0655,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 148.5,
+          "odds": -110,
+          "prob": 0.5441,
+          "ev": 0.0387,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 146,
+        "l": 162,
+        "pct": 0.474,
+        "units": -32.2,
+        "score": 0.4777,
+        "match": "Nov-Dec, 5-7 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401924727",
+      "start": "2027-01-01T01:00Z",
+      "home": "Gonzaga Bulldogs",
+      "away": "Cornell Big Red",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 166.5,
+      "odds": -105,
+      "proj": 28.6,
+      "total": 161.6,
+      "p": 0.5466,
+      "edge": 5.74,
+      "stake": 0.0,
+      "notes": "Gonzaga Bulldogs: Javon Bennett (missed 8); Cornell Big Red: Anthony Nimani (missed 3)",
+      "best_line": 168.5,
+      "best_odds": -110,
+      "book": "DraftKings",
+      "agree": false,
+      "play_to": 165.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.92,
+      "best": false,
+      "quotes": [
+        {
+          "book": "DraftKings",
+          "line": 168.5,
+          "odds": -110,
+          "prob": 0.5654,
+          "ev": 0.0794,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 166.5,
+          "odds": -105,
+          "prob": 0.5466,
+          "ev": 0.0672,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 166.5,
+          "odds": -105,
+          "prob": 0.5466,
+          "ev": 0.0672,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 168,
+        "l": 124,
+        "pct": 0.575,
+        "units": 31.6,
+        "score": 0.5643,
+        "match": "Nov-Dec, 4-5 pt gap, unders"
+      }
+    },
+    {
       "game_id": "401927753",
       "start": "2027-01-01T01:00Z",
       "home": "Wichita State Shockers",
@@ -1608,165 +1791,6 @@
           "odds": -105,
           "prob": 0.5556,
           "ev": 0.0847,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 146,
-        "l": 162,
-        "pct": 0.474,
-        "units": -32.2,
-        "score": 0.4777,
-        "match": "Nov-Dec, 5-7 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401924727",
-      "start": "2027-01-01T01:00Z",
-      "home": "Gonzaga Bulldogs",
-      "away": "Cornell Big Red",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 166.5,
-      "odds": -105,
-      "proj": 28.6,
-      "total": 161.6,
-      "p": 0.5466,
-      "edge": 5.74,
-      "stake": 0.0,
-      "notes": "Gonzaga Bulldogs: Javon Bennett (missed 8); Cornell Big Red: Anthony Nimani (missed 3)",
-      "best_line": 166.5,
-      "best_odds": -105,
-      "book": "FanDuel",
-      "agree": false,
-      "play_to": 165.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.92,
-      "best": false,
-      "quotes": [
-        {
-          "book": "FanDuel",
-          "line": 166.5,
-          "odds": -105,
-          "prob": 0.5466,
-          "ev": 0.0672,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 166.5,
-          "odds": -105,
-          "prob": 0.5466,
-          "ev": 0.0672,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 168,
-        "l": 124,
-        "pct": 0.575,
-        "units": 31.6,
-        "score": 0.5643,
-        "match": "Nov-Dec, 4-5 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401905605",
-      "start": "2026-12-31T23:00Z",
-      "home": "Kennesaw State Owls",
-      "away": "Western Kentucky Hilltoppers",
-      "mkt": "SPREAD",
-      "side": "Kennesaw State Owls",
-      "side_code": "HOME",
-      "line": 2.5,
-      "odds": -117,
-      "proj": 1.6,
-      "total": 155.4,
-      "p": 0.5,
-      "edge": -1.52,
-      "stake": 0.0,
-      "notes": "Western Kentucky Hilltoppers: Teagan Moore (missed 1)",
-      "best_line": 2.5,
-      "best_odds": -115,
-      "book": "theScore Bet",
-      "agree": false,
-      "play_to": 2.5,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Tracking only",
-      "gap": 4.06,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 2.5,
-          "odds": -115,
-          "prob": 0.5539,
-          "ev": 0.0355,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 2.5,
-          "odds": -120,
-          "prob": 0.5539,
-          "ev": 0.0155,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 25,
-        "l": 24,
-        "pct": 0.51,
-        "units": -1.4,
-        "score": 0.5051,
-        "match": "Nov-Dec, 4-5 pt gap, under 5 spreads, underdogs"
-      }
-    },
-    {
-      "game_id": "401905605",
-      "start": "2026-12-31T23:00Z",
-      "home": "Kennesaw State Owls",
-      "away": "Western Kentucky Hilltoppers",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 161.0,
-      "odds": -105,
-      "proj": 1.6,
-      "total": 155.4,
-      "p": 0.5526,
-      "edge": 6.35,
-      "stake": 0.0,
-      "notes": "Western Kentucky Hilltoppers: Teagan Moore (missed 1)",
-      "best_line": 161.5,
-      "best_odds": -105,
-      "book": "theScore Bet",
-      "agree": false,
-      "play_to": 159.0,
-      "tracking": true,
-      "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.56,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 161.5,
-          "odds": -105,
-          "prob": 0.5573,
-          "ev": 0.0881,
-          "qualifies": true
-        },
-        {
-          "book": "FanDuel",
-          "line": 160.5,
-          "odds": -105,
-          "prob": 0.5479,
-          "ev": 0.0697,
           "qualifies": true
         }
       ],
@@ -3082,6 +3106,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-30T20:52+00:00",
+  "results_updated_at": "2026-12-30T20:54+00:00",
   "void_days": []
 }
