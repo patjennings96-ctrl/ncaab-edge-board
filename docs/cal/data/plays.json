@@ -208,11 +208,11 @@
       "ats_play_to": null,
       "ou_play_to": 140.5,
       "ou_similar": {
-        "w": 54,
+        "w": 55,
         "l": 47,
-        "pct": 0.535,
-        "units": 2.3,
-        "score": 0.5232,
+        "pct": 0.539,
+        "units": 3.3,
+        "score": 0.5263,
         "match": "Nov-Dec, 7-9 pt gap, overs"
       }
     },
@@ -430,11 +430,11 @@
         "match": "Nov-Dec, 5-7 pt gap, 5-15 spreads, underdogs"
       },
       "ou_similar": {
-        "w": 54,
+        "w": 55,
         "l": 47,
-        "pct": 0.535,
-        "units": 2.3,
-        "score": 0.5232,
+        "pct": 0.539,
+        "units": 3.3,
+        "score": 0.5263,
         "match": "Nov-Dec, 7-9 pt gap, overs"
       }
     },
@@ -1219,6 +1219,19 @@
       "started": true
     },
     {
+      "game_id": "401920582",
+      "start": "2026-12-31T22:00Z",
+      "home": "Creighton Bluejays",
+      "away": "Marquette Golden Eagles",
+      "market": "ATS",
+      "play": "HOME",
+      "line": 1.5,
+      "total_line": 146.5,
+      "units": null,
+      "result": "",
+      "started": true
+    },
+    {
       "game_id": "401911963",
       "start": "2026-12-31T19:00Z",
       "home": "Old Dominion Monarchs",
@@ -1227,8 +1240,8 @@
       "play": "AWAY",
       "line": -15.5,
       "total_line": 140.5,
-      "units": null,
-      "result": "",
+      "units": 1.0,
+      "result": "W",
       "started": true
     },
     {
@@ -1240,8 +1253,8 @@
       "play": "OVER",
       "line": -8.5,
       "total_line": 152.5,
-      "units": null,
-      "result": "",
+      "units": 1.0,
+      "result": "W",
       "started": true
     },
     {
@@ -1266,6 +1279,19 @@
       "play": "HOME",
       "line": 1.5,
       "total_line": 138.5,
+      "units": -1.1,
+      "result": "L",
+      "started": true
+    },
+    {
+      "game_id": "401905604",
+      "start": "2026-12-31T22:00Z",
+      "home": "Jacksonville State Gamecocks",
+      "away": "Middle Tennessee Blue Raiders",
+      "market": "TOTAL",
+      "play": "OVER",
+      "line": -1.5,
+      "total_line": 139.5,
       "units": null,
       "result": "",
       "started": true
@@ -1323,6 +1349,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2026-12-31T21:53+00:00",
+  "results_updated_at": "2026-12-31T22:22+00:00",
   "void_days": []
 }
