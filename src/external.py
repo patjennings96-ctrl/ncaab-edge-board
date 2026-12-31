@@ -18,7 +18,7 @@ columns, case-insensitive:
 
 Torvik blocks requests from cloud servers and KenPom's terms forbid scraping,
 so these files are meant to be exported by you while logged in. Files older
-than MAX_AGE_DAYS are ignored so stale ratings don't linger.
+than MAX_AGE_DAYS (KenPom: 14 days) are ignored so stale ratings don't linger.
 
 When present, team ratings are blended with ours (each source centered on its
 own average first), and player ratings are blended into the player model.
@@ -40,6 +40,12 @@ import live
 EXT_DIR = os.path.join(live.ROOT, "data", "external")
 SOURCES = ("torvik", "kenpom", "shotquality")
 MAX_AGE_DAYS = 3
+# KenPom keeps its value far longer than 3 days. Rebuilt on 1,112 games (Nov 22 -
+# Dec 29 2026), margin error with a paste from today / 4+ / 7+ / 14+ days ago was
+# 11.79 / 11.81 / 11.81 / 11.81, against 12.14 on our ratings alone. So an old
+# paste is used for two weeks; the site asks for a new one after REMIND_DAYS.
+SOURCE_MAX_AGE_DAYS = {"kenpom": 14}
+REMIND_DAYS = 3
 TEAM_BLEND = 0.5        # share of the projection given to external team ratings
 PLAYER_BLEND = 0.5      # share of each player's rating given to external ratings
 
@@ -82,18 +88,19 @@ def _load_stamp(folder: str) -> dict:
 
 def kenpom_status() -> dict:
     """When the KenPom paste was last updated and whether the models are using it.
-    Both models use KenPom only while the paste is under MAX_AGE_DAYS old: the
+    Both models use KenPom only while the paste is under its age limit: the
     Edge Board blends it TEAM_BLEND with its own ratings, Cal's Model 2 runs on it.
     Otherwise the Edge Board uses its own ratings and Model 2 falls back to them."""
     path = os.path.join(EXT_DIR, "kenpom", "teams.csv")
+    limits = {"max_age_days": _max_age(path), "remind_days": REMIND_DAYS}
     st = _load_stamp(os.path.dirname(path)).get("teams.csv")
     if not st or not os.path.exists(path):
-        return {"as_of": None, "age_days": None, "in_use": False, "max_age_days": MAX_AGE_DAYS,
+        return {"as_of": None, "age_days": None, "in_use": False, **limits,
                 "edge_blend": TEAM_BLEND}
     t = calendar.timegm(time.strptime(st["as_of"], "%Y-%m-%dT%H:%M:%SZ"))
     age = (time.time() - t) / 86400
     return {"as_of": st["as_of"], "age_days": round(age, 1), "in_use": _fresh(path),
-            "max_age_days": MAX_AGE_DAYS, "edge_blend": TEAM_BLEND}
+            **limits, "edge_blend": TEAM_BLEND}
 
 
 KENPOM_PASTE = os.path.join(EXT_DIR, "kenpom", "paste.txt")
@@ -153,6 +160,15 @@ def parse_torvik_paste(text: str) -> pd.DataFrame:
     import io
     head = text.lstrip()[:400].lower()
     first = head.splitlines()[0] if head else ""
+    line1 = (text.strip().splitlines() or [""])[0]
+    cells = line1.split("\t" if "\t" in line1 else ",")
+    if len(cells) == 45 and cells[0].strip().isdigit() and _WL.match(cells[3].strip()):
+        # the CSV copied without its header row: name the columns we use
+        names = [f"c{i}" for i in range(45)]
+        names[1], names[4], names[6], names[44] = "team", "adjoe", "adjde", "adjt"
+        sep = "\t" if "\t" in first else ","
+        text = sep.join(names) + "\n" + text.strip()
+        first = text.splitlines()[0]
     if "adjoe" in first and ("," in first or "\t" in first):
         if True:
             # the CSV, as text or as it pastes out of a browser (tabs)
@@ -225,8 +241,30 @@ def _convert_paste(src: str, path: str, parser, what: str) -> None:
         print(f"[external] {src} paste: only {len(df)} rows parsed; {what}")
 
 
+def _reroute_kenpom() -> None:
+    """A KenPom table saved in the Torvik file (it happened Dec 20-22 2026 and
+    left the board without KenPom) is moved to the KenPom file."""
+    if not os.path.exists(TORVIK_PASTE):
+        return
+    with open(TORVIK_PASTE, encoding="utf-8", errors="replace") as f:
+        text = f.read()
+    if len(parse_torvik_paste(text)) >= 200:
+        return
+    # KenPom's own layout only: a signed NetRtg (+38.39) right after W-L, and
+    # believable ratings (the loose KenPom reader also accepts other tables)
+    signed = len(re.findall(r"\s\d{1,2}-\d{1,2}\s+[+-]\d+\.\d+\s", text))
+    k = parse_kenpom_paste(text)
+    if signed < 200 or len(k) < 200 or not all(_plausible(r.adjo, r.adjd, r.adjt) for r in k.itertuples()):
+        return
+    with open(KENPOM_PASTE, "w", encoding="utf-8") as f:
+        f.write(text)
+    open(TORVIK_PASTE, "w").close()
+    print("[external] KenPom table found in the Torvik file; moved it to the KenPom file")
+
+
 def refresh_stamps() -> None:
     """Convert the KenPom and Torvik pastes to teams.csv and update freshness stamps."""
+    _reroute_kenpom()
     _convert_paste("kenpom", KENPOM_PASTE, parse_kenpom_paste, "copy the whole ratings table")
     _convert_paste("torvik", TORVIK_PASTE, parse_torvik_paste,
                    "copy all of barttorvik.com/2027_team_results.csv or the whole T-Rank table")
@@ -250,14 +288,19 @@ def refresh_stamps() -> None:
                 json.dump(stamp, f, indent=1)
 
 
+def _max_age(path: str) -> int:
+    """Age limit in days for a source's files (by folder name)."""
+    return SOURCE_MAX_AGE_DAYS.get(os.path.basename(os.path.dirname(path)), MAX_AGE_DAYS)
+
+
 def _fresh(path: str) -> bool:
     if not os.path.exists(path):
         return False
     st = _load_stamp(os.path.dirname(path)).get(os.path.basename(path))
     if st:
         t = calendar.timegm(time.strptime(st["as_of"], "%Y-%m-%dT%H:%M:%SZ"))
-        return (time.time() - t) < MAX_AGE_DAYS * 86400
-    return (time.time() - os.path.getmtime(path)) < MAX_AGE_DAYS * 86400
+        return (time.time() - t) < _max_age(path) * 86400
+    return (time.time() - os.path.getmtime(path)) < _max_age(path) * 86400
 
 
 def load_team_sources(espn_names: dict) -> list[pd.DataFrame]:

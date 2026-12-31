@@ -24,7 +24,9 @@ on:
     - cron: "15 0,16,19,22 * * *"
   workflow_dispatch: {}
   # re-price right away when the X scan (or you) adds availability notes
+  # (main only: a run on another branch can't commit its card and spends odds credits)
   push:
+    branches: [main]
     paths: ["data/availability/**", "data/availability_overrides.csv", ".github/workflows/daily.yml", "data/external/**", "src/**"]
 
 permissions:

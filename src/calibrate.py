@@ -28,10 +28,15 @@ its own. Without a fresh KenPom paste: margin = hca_pts + a_solo * own_s.
 Torvik.  Added Dec 12 2026 on trial. It enters only as a correction to the
 KenPom piece:  + c * (tv_s - kp_s). The two rate teams almost the same way, so
 what Torvik can add is where it disagrees with KenPom. c is fit on finished
-games with a pull toward 0 worth TV_PRIOR_GAMES games, and it is switched on
-only after a walk-forward test (each day predicted from earlier days only)
-over at least TV_MIN_GAMES graded games shows the margin error is smaller with
-it than without. Until then it is tracked, not used.
+games with a pull toward 0 worth TV_PRIOR_GAMES games. It is switched on only
+when a walk-forward test (each day predicted from earlier days only) shows a
+clear improvement, meaning all of:
+    * at least TV_MIN_GAMES tested games
+    * margin error (RMSE) at least TV_MIN_GAIN points smaller with it
+    * the per-game gain is TV_MIN_T standard errors above zero, so not luck
+    * c is positive (a negative c would mean betting against Torvik)
+Until then it is tracked, not used. (Before Dec 30 2026 any improvement at all,
+however small, turned it on after 200 games.)
 
 Total.  total = average of own_t and kp_t (own_t alone without KenPom)
         + level, the recent average miss (actual - projected). November is
@@ -58,6 +63,8 @@ A_RANGE, B_RANGE = (0.0, 2.0), (0.0, 1.5)
 
 TV_PRIOR_GAMES = 150         # pull of the Torvik weight toward 0
 TV_MIN_GAMES = 200           # graded games before the walk-forward test can switch Torvik on
+TV_MIN_GAIN = 0.05           # and the margin error must drop by at least this many points
+TV_MIN_T = 2.0               # and the per-game gain must be this many standard errors above zero
 TV_DAYS = 28                 # fit window for the Torvik weight
 C_RANGE = (-0.5, 1.0)
 
@@ -169,8 +176,7 @@ def torvik_weight(d: pd.DataFrame, now=None) -> dict:
     # walk-forward: each day priced with weights fit on earlier days only
     t_all = t_all.copy()
     t_all["day"] = pd.to_datetime(t_all["start"], utc=True).dt.tz_convert("America/Phoenix").dt.date
-    se0 = se1 = 0.0
-    n = 0
+    e0, e1 = [], []                  # squared error per game, without / with Torvik
     for day in sorted(t_all["day"].unique()):
         cut = pd.Timestamp(day).tz_localize("America/Phoenix").tz_convert("UTC")
         before = d[d["t"] < cut]
@@ -181,13 +187,18 @@ def torvik_weight(d: pd.DataFrame, now=None) -> dict:
         cd = _fit_c(tb, wd["a"], wd["b"])
         g = t_all[t_all["day"] == day]
         base = g["hca_pts"] + wd["a"] * g["own_s"] + wd["b"] * g["kp_s"]
-        se0 += float(((g["margin"] - base) ** 2).sum())
-        se1 += float(((g["margin"] - base - cd * (g["tv_s"] - g["kp_s"])) ** 2).sum())
-        n += len(g)
+        e0.extend((g["margin"] - base) ** 2)
+        e1.extend((g["margin"] - base - cd * (g["tv_s"] - g["kp_s"])) ** 2)
+    n = len(e0)
     if n:
-        r0, r1 = (se0 / n) ** 0.5, (se1 / n) ** 0.5
-        out["tv_eval"] = f"{n} games, error {r0:.2f} without vs {r1:.2f} with"
-        out["tv_on"] = bool(n >= TV_MIN_GAMES and r1 < r0)
+        r0, r1 = float(np.mean(e0)) ** 0.5, float(np.mean(e1)) ** 0.5
+        gain = np.asarray(e0) - np.asarray(e1)
+        se = float(gain.std(ddof=1)) / n ** 0.5 if n > 1 else 0.0
+        t = float(gain.mean()) / se if se > 0 else 0.0
+        out["tv_on"] = bool(n >= TV_MIN_GAMES and r0 - r1 >= TV_MIN_GAIN and t >= TV_MIN_T and c > 0)
+        out["tv_eval"] = f"{n} games tested, error {r0:.2f} without vs {r1:.2f} with"
+        if not out["tv_on"]:
+            out["tv_eval"] += f"; needs {TV_MIN_GAMES}+ games and a clear improvement"
     return out
 
 
