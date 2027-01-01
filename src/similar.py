@@ -10,17 +10,22 @@ A play is described by a few traits that mattered in the backtests:
   Cal spread         phase, weaker model's gap bucket, underdog or favorite, spread size
   Cal total          phase, weaker model's gap bucket, over or under
 
-phase   Nov-Dec ("non-conference"), Jan 1 - Mar 8 ("conference"), later ("March")
+gap     how far the model is from the market
 size    under 5, 5-15, 15+ points
+phase   Nov-Dec, Jan 1 - Mar 8, later (backtest backup only, see below)
 
-The pool is last season's walk-forward backtest (graded at the close) plus
-every graded play this season. Matching starts with all the traits; if fewer
-than MIN_N similar plays exist it drops the least important trait (side, then
-size) until there are enough. The result carries the record, win %, units at
--110 and a description of what was matched, so the site can show it as is.
+The record and win % come only from this season's graded plays (Pat, Jan 1
+2027): last season's spread backtest was of a different model, without KenPom.
+Spread plays from before the Nov 14 spread reset and spreads over the size cap
+are left out, as in the record. Matching starts with all the traits; if fewer
+than MIN_N graded plays match, it drops the least important trait (side, then
+size, then gap) until there are enough. `n` is how many decided plays matched.
 
-`score` is the win % shrunk toward 50% by SHRINK plays, so a 12-3 bucket does
-not outrank a 300-250 one. It is what the "best by similar plays" list sorts by.
+`score` is the win % shrunk by SHRINK plays, so a 12-3 bucket does not outrank
+a 300-250 one. It is what the "best by similar plays" list sorts by. It is
+shrunk toward 50%, except for totals with fewer than FEW plays: those shrink
+toward how the same kind of total did in last season's backtest at the same
+time of year. The backtest never changes the record or win % shown.
 """
 
 from __future__ import annotations
@@ -35,6 +40,8 @@ import live
 HIST = os.path.join(live.ROOT, "data", "history")
 MIN_N = 40
 SHRINK = 50
+FEW = 100
+SWITCHED = "2027-01-02"   # first slate day on this-season records; earlier days used lookup_mixed
 
 EDGE_GAPS = {"SPREAD": [2, 3, 4, 5, 99], "TOTAL": [3, 4, 5, 7, 99]}
 CAL_GAPS = {"ATS": [5, 7, 10, 99], "TOTAL": [7, 9, 12, 99]}
@@ -157,8 +164,28 @@ def _cal_live() -> pd.DataFrame:
         "hit": np.sign(d.u)})
 
 
+def _edge_counted() -> pd.DataFrame:
+    """This season's Edge plays without old-model spreads and oversized spreads."""
+    import publish
+    e = _edge_live()
+    if e.empty:
+        return e
+    row = pd.read_csv(os.path.join(HIST, "card_log.csv"), dtype={"game_id": str}).loc[e.index]
+    return e[~publish.is_big_spread(row) & ~publish.before_spread_reset(row)]
+
+
 def pool() -> pd.DataFrame:
-    parts = [f() for f in (_edge_backtest, _cal_backtest, _edge_live, _cal_live)]
+    """Past plays; `live` marks this season's own, the rest are backtest plays."""
+    import publish
+    since = publish._season_start()
+    parts = [f().assign(live=False) for f in (_edge_backtest, _cal_backtest)]
+    for x in (_edge_counted(), _cal_live()):
+        if not x.empty:
+            parts.append(x[x.start >= since].assign(live=True))
+    return prepare(parts)
+
+
+def prepare(parts: list[pd.DataFrame]) -> pd.DataFrame:
     p = pd.concat([x for x in parts if not x.empty], ignore_index=True)
     p["phase"] = p.start.map(phase)
     gaps = {("edge", m): e for m, e in EDGE_GAPS.items()} | {("cal", m): e for m, e in CAL_GAPS.items()}
@@ -169,26 +196,60 @@ def pool() -> pd.DataFrame:
 # -----------------------------------------------------------------------------
 # Lookup
 # -----------------------------------------------------------------------------
-def lookup(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, size: str = "") -> dict:
+def _key(model, mkt, start, gap, side, size) -> dict:
     gaps = (EDGE_GAPS if model == "edge" else CAL_GAPS)[mkt]
-    key = {"phase": phase(start), "gbin": _bucket(abs(gap), gaps), "side": side, "size": size}
+    return {"phase": phase(start), "gbin": _bucket(abs(gap), gaps), "side": side, "size": size}
+
+
+def _match(d: pd.DataFrame, key: dict, traits: list[str]) -> pd.DataFrame:
+    for k in traits:
+        d = d[d[k] == key[k]]
+    return d
+
+
+def _wl(d: pd.DataFrame) -> tuple[int, int]:
+    return int((d.hit > 0).sum()), int((d.hit < 0).sum())
+
+
+def lookup(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, size: str = "") -> dict | None:
+    """This season's record on similar plays, or None before any have been graded."""
+    key = _key(model, mkt, start, gap, side, size)
+    base = P[(P.model == model) & (P.mkt == mkt)]
+    season = base[base.live.astype(bool)]
+    order = ["gbin", "size", "side"] if size else ["gbin", "side"]
+    while True:
+        w, l = _wl(_match(season, key, order))
+        if w + l >= MIN_N or not order:
+            break
+        order = order[:-1]
+    n = w + l
+    if not n:
+        return None
+    prior = 0.5
+    if mkt == "TOTAL" and n < FEW:
+        bw, bl = _wl(_match(base[~base.live.astype(bool)], key, ["phase"] + order))
+        prior = (bw + SHRINK * 0.5) / (bw + bl + SHRINK)
+    words = {"gbin": f"{key['gbin']} pt gap",
+             "side": {"dog": "underdogs", "fav": "favorites", "over": "overs", "under": "unders"}[side],
+             "size": f"{size} spreads"}
+    what = ", ".join(words[k] for k in order) or ("all totals" if mkt == "TOTAL" else "all spreads")
+    return {"w": w, "l": l, "n": n, "pct": round(w / n, 3), "units": round(w - 1.1 * l, 1),
+            "score": round((w + SHRINK * prior) / (n + SHRINK), 4), "match": f"this season, {what}"}
+
+
+def lookup_mixed(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, size: str = "") -> float:
+    """Win % the board showed before SWITCHED: backtest and season pooled, same
+    time of year. Kept so trends.py can score those days as they were shown."""
+    key = _key(model, mkt, start, gap, side, size)
     base = P[(P.model == model) & (P.mkt == mkt)]
     order = ["phase", "gbin", "size", "side"] if size else ["phase", "gbin", "side"]
     while True:
-        m = base
-        for k in order:
-            m = m[m[k] == key[k]]
+        m = _match(base, key, order)
         if len(m) >= MIN_N or len(order) <= 2:
             break
         order = order[:-1]
-    w, l = int((m.hit > 0).sum()), int((m.hit < 0).sum())
-    pct = w / max(w + l, 1)
-    words = {"phase": PHASE_LABEL[key["phase"]], "gbin": f"{key['gbin']} pt gap",
-             "side": {"dog": "underdogs", "fav": "favorites", "over": "overs", "under": "unders"}[side],
-             "size": f"{size} spreads"}
-    return {"w": w, "l": l, "pct": round(pct, 3), "units": round(w - 1.1 * l, 1),
-            "score": round((w + SHRINK * 0.5) / (w + l + SHRINK), 4),
-            "match": ", ".join(words[k] for k in order)}
+    w, l = _wl(m)
+    return round(w / max(w + l, 1), 3)
 
 
 def attach(edge_plays: list[dict], cal_games: list[dict], P: pd.DataFrame | None = None) -> None:
