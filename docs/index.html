@@ -213,7 +213,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
       <ol class="toplist" id="top-sim"></ol>
     </div>
   </div>
-  <p class="muted" style="font-size:.82rem">Similar plays: how plays with the same traits did in last season's backtest plus this season's graded plays (season phase, gap size, favorite or underdog and spread size; over or under for totals). Ranked by win rate pulled toward 50% for small samples. Edge Board plays its rules exclude (spreads over 25.5, totals 5+ off the market) are left out, and so are plays with a negative edge (left list) or similar plays under 53% (right list). Hover or long-press a record to see what was matched.</p>
+  <p class="muted" style="font-size:.82rem">Similar plays: how plays with the same traits have done this season (gap size, favorite or underdog and spread size; over or under for totals). Ranked by win rate, pulled toward 50% for small samples; totals with under 100 plays are pulled toward last season's backtest instead. Under about 100 plays, a win rate swings a lot by luck. Edge Board plays its rules exclude (spreads over 25.5, totals 5+ off the market) are left out, and so are plays with a negative edge (left list) or similar plays under 53% (right list). Hover or long-press a record to see what was matched.</p>
 </section>
 
 <section id="plays-sec">
@@ -259,7 +259,7 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
 
 <section id="trends-sec" hidden>
   <div class="sec-head"><h2>Trends</h2><span class="muted mono">by type of play</span></div>
-  <p class="muted">A fixed list of play types, so a hot streak can't be cherry-picked. Anything under about 100 plays swings a lot by luck; 52.4% breaks even at -110. Similar plays use the win rate the board could have shown that day. The trial method is not bet or shown as plays.</p>
+  <p class="muted">A fixed list of play types, so a hot streak can't be cherry-picked. Anything under about 100 plays swings a lot by luck; 52.4% breaks even at -110. Similar plays use the win rate the board could have shown that day; through Jan 1 that included last season's backtest. The trial method is not bet or shown as plays.</p>
   <div class="table-wrap"><table>
     <thead><tr><th>Type</th><th class="num">Season</th><th class="num">Win</th><th class="num">Units</th><th class="num">Last 30 days</th><th class="num">Win</th><th class="num">Last 14 days</th><th class="num">Win</th></tr></thead>
     <tbody id="trend-rows"></tbody>
@@ -359,7 +359,7 @@ function booksLine(list, mkt, skip){
   const rest = (list || []).slice(skip, skip + 4);
   return rest.length ? `<div class="books">Next best: ${rest.map(fmt).join(" · ")}</div>` : "";
 }
-const simTxt = s => s ? `similar plays ${s.w}-${s.l} (${(s.pct*100).toFixed(1)}%)` : "";
+const simTxt = s => s ? `similar plays ${s.w}-${s.l} (${(s.pct*100).toFixed(1)}% of ${s.w + s.l} plays)` : "";
 const simTitle = s => s ? ` title="Matched on: ${esc(s.match)}. ${s.w + s.l} plays, ${units(s.units)} at -110."` : "";
 function edgePlay(r){
   const L = r.best_line ?? r.line, o = r.best_odds ?? r.odds;
@@ -434,7 +434,7 @@ function renderTop(upcoming, cpUp){
   const bySim = pool.filter(x => x.s.pct >= TOP_MIN_SIM).sort((a, b) => b.s.score - a.s.score).slice(0, 5);
   document.getElementById("top-sim").innerHTML = bySim.length ? bySim.map(x => `<li>
       <span class="tp">${x.pick}</span><span class="tv"${simTitle(x.s)}>${x.s.w}-${x.s.l} · ${(x.s.pct*100).toFixed(1)}%</span>
-      <span class="tm">${x.who} · ${x.game} · ${startLabel(x.start)} · ${x.extra}<br>like: ${esc(x.s.match)} (${units(x.s.units)})</span></li>`).join("")
+      <span class="tm">${x.who} · ${x.game} · ${startLabel(x.start)} · ${x.extra}<br>like: ${esc(x.s.match)} (${x.s.w + x.s.l} plays, ${units(x.s.units)})</span></li>`).join("")
     : `<li class="empty muted">No plays left on this day whose similar plays won 53% or more.</li>`;
 }
 // KenPom paste: both models use it only while it is under max_age_days old.

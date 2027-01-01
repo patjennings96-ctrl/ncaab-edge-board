@@ -29,19 +29,25 @@ def _rec(d: pd.DataFrame) -> dict:
     return {"w": w, "l": l, "pct": round(w / (w + l), 3) if w + l else None, "units": round(float(d.u.sum()), 1)}
 
 
-def similar_at_the_time(P: pd.DataFrame) -> pd.Series:
+def similar_at_the_time(P: pd.DataFrame, now: pd.DataFrame) -> pd.Series:
     """For each play this season, the similar-plays win rate the board could
-    have shown that day (only plays from earlier days count)."""
+    have shown that day (only plays from earlier days count). Days before
+    similar.SWITCHED keep the method shown then, on P; later days use `now`,
+    the board's current pool."""
     import similar as S
+    switched = pd.Timestamp(S.SWITCHED).date()
     cur = P[P.live]
     out = pd.Series(np.nan, index=cur.index)
     for day, g in cur.groupby(cur.t.dt.tz_convert("America/Phoenix").dt.date):
-        past = P[P.t < pd.Timestamp(day).tz_localize("America/Phoenix")]
+        new = day >= switched
+        src = now if new else P
+        past = src[src.t < pd.Timestamp(day).tz_localize("America/Phoenix")]
         seen = {}
         for i, r in g.iterrows():
             k = (r.model, r.mkt, r.gbin, r["side"], r["size"])
             if k not in seen:
-                seen[k] = S.lookup(past, r.model, r.mkt, r.start, r.gap, r["side"], r["size"])["pct"]
+                a = (past, r.model, r.mkt, r.start, r.gap, r["side"], r["size"])
+                seen[k] = (S.lookup(*a) or {}).get("pct", np.nan) if new else S.lookup_mixed(*a)
             out[i] = seen[k]
     return out
 
@@ -83,13 +89,12 @@ def _similar() -> pd.DataFrame:
     row = log.loc[e.index]
     gap = pd.to_numeric(row.gap, errors="coerce").abs()
     e = e[~publish.is_big_spread(row) & ~publish.below_min(row) & ~((row.mkt == "TOTAL") & (gap > 5))]
-    P = pd.concat([x.assign(live=lv) for x, lv in ((S._edge_backtest(), False), (S._cal_backtest(), False),
-                                                   (e, True), (S._cal_live(), True)) if not x.empty], ignore_index=True)
-    P["phase"] = P.start.map(S.phase)
-    gaps = {("edge", m): b for m, b in S.EDGE_GAPS.items()} | {("cal", m): b for m, b in S.CAL_GAPS.items()}
-    P["gbin"] = [S._bucket(g, gaps[(mo, mk)]) for g, mo, mk in zip(P.gap, P.model, P.mkt)]
-    P["t"] = pd.to_datetime(P.start, utc=True, errors="coerce", format="mixed")
-    pct = similar_at_the_time(P)
+    P = S.prepare([S._edge_backtest().assign(live=False), S._cal_backtest().assign(live=False),
+                   e.assign(live=True), S._cal_live().assign(live=True)])
+    now = S.pool()
+    for d in (P, now):
+        d["t"] = pd.to_datetime(d.start, utc=True, errors="coerce", format="mixed")
+    pct = similar_at_the_time(P, now)
     d = P.loc[pct.index[pct >= SIMILAR_MIN]]
     return pd.DataFrame({"type": np.where(d.mkt == "TOTAL", "Similar plays 55%+, totals", "Similar plays 55%+, spreads"),
                          "start": d.start, "hit": d.hit, "u": np.where(d.hit > 0, 1.0, np.where(d.hit < 0, -1.1, 0.0))})
