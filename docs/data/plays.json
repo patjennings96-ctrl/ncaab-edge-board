@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:45+00:00",
+  "updated_at": "2027-01-01T18:57+00:00",
   "mode": "live",
   "settings": {
     "kelly_mult": 0.25,
@@ -16,30 +16,333 @@
     "spread_sizing": {
       "ready": false,
       "mode": "flat",
-      "reason": "273 graded spread plays; needs 300",
-      "plays": 273
+      "reason": "276 graded spread plays; needs 300",
+      "plays": 276
     },
     "kenpom": {
-      "as_of": "2026-12-30T04:55:27Z",
-      "age_days": 1.9,
+      "as_of": "2027-01-01T18:57:35Z",
+      "age_days": 0.0,
       "in_use": true,
       "max_age_days": 14,
       "remind_days": 3,
       "edge_blend": 0.5
     },
     "margin_weights": {
-      "a": 0.618,
-      "b": 0.696,
-      "a_solo": 1.458,
-      "n": 489,
-      "c": -0.217,
-      "tv_n": 159,
+      "a": 0.587,
+      "b": 0.715,
+      "a_solo": 1.453,
+      "n": 522,
+      "c": 0.084,
+      "tv_n": 194,
       "tv_on": false,
-      "tv_eval": "78 games tested, error 11.44 without vs 11.45 with; needs 200+ games and a clear improvement",
-      "kenpom_share": 0.59
+      "tv_eval": "113 games tested, error 11.55 without vs 11.59 with; needs 200+ games and a clear improvement",
+      "kenpom_share": 0.61
     }
   },
   "plays": [
+    {
+      "game_id": "401924034",
+      "start": "2027-01-01T19:00Z",
+      "home": "South Carolina Upstate Spartans",
+      "away": "UNC Asheville Bulldogs",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 143.5,
+      "odds": -105,
+      "proj": -1.7,
+      "total": 140.0,
+      "p": 0.5335,
+      "edge": 4.43,
+      "stake": 0.0,
+      "notes": "UNC Asheville Bulldogs: Myles Mayfield (missed 1)",
+      "best_line": 143.5,
+      "best_odds": -105,
+      "book": "theScore Bet",
+      "agree": false,
+      "play_to": 143.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 3.53,
+      "best": false,
+      "quotes": [
+        {
+          "book": "theScore Bet",
+          "line": 143.5,
+          "odds": -105,
+          "prob": 0.5335,
+          "ev": 0.0416,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": 143.5,
+          "odds": -105,
+          "prob": 0.5335,
+          "ev": 0.0416,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 143.5,
+          "odds": -105,
+          "prob": 0.5335,
+          "ev": 0.0416,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": 143.5,
+          "odds": -105,
+          "prob": 0.5335,
+          "ev": 0.0416,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 143.5,
+          "odds": -105,
+          "prob": 0.5335,
+          "ev": 0.0416,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": 143.5,
+          "odds": -107,
+          "prob": 0.5335,
+          "ev": 0.0321,
+          "qualifies": true
+        },
+        {
+          "book": "BetRivers",
+          "line": 143.5,
+          "odds": -109,
+          "prob": 0.5335,
+          "ev": 0.0229,
+          "qualifies": true
+        },
+        {
+          "book": "Kalshi",
+          "line": 144.5,
+          "odds": -116,
+          "prob": 0.5429,
+          "ev": 0.011,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 135,
+        "l": 117,
+        "pct": 0.536,
+        "units": 6.3,
+        "score": 0.5298,
+        "match": "Jan-Mar 8, 3-4 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401924032",
+      "start": "2027-01-01T19:00Z",
+      "home": "Winthrop Eagles",
+      "away": "Gardner-Webb Runnin' Bulldogs",
+      "mkt": "SPREAD",
+      "side": "Winthrop Eagles",
+      "side_code": "HOME",
+      "line": -5.5,
+      "odds": -112,
+      "proj": 10.3,
+      "total": 159.9,
+      "p": 0.532,
+      "edge": 2.88,
+      "stake": 0.0,
+      "notes": "Gardner-Webb Runnin' Bulldogs: Jacob Hudson (missed 10)",
+      "best_line": -5.5,
+      "best_odds": -107,
+      "book": "Kalshi",
+      "agree": true,
+      "play_to": -6.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.84,
+      "best": false,
+      "quotes": [
+        {
+          "book": "Kalshi",
+          "line": -5.5,
+          "odds": -107,
+          "prob": 0.5641,
+          "ev": 0.0913,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": -5.5,
+          "odds": -110,
+          "prob": 0.5641,
+          "ev": 0.0769,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": -5.5,
+          "odds": -110,
+          "prob": 0.5641,
+          "ev": 0.0769,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": -5.5,
+          "odds": -111,
+          "prob": 0.5641,
+          "ev": 0.0723,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": -5.5,
+          "odds": -112,
+          "prob": 0.5641,
+          "ev": 0.0678,
+          "qualifies": true
+        },
+        {
+          "book": "BetRivers",
+          "line": -5.5,
+          "odds": -114,
+          "prob": 0.5641,
+          "ev": 0.0589,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": -5.5,
+          "odds": -115,
+          "prob": 0.5641,
+          "ev": 0.0546,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": -5.5,
+          "odds": -120,
+          "prob": 0.5641,
+          "ev": 0.0342,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 37,
+        "l": 18,
+        "pct": 0.673,
+        "units": 17.2,
+        "score": 0.5905,
+        "match": "Jan-Mar 8, 4-5 pt gap, 5-15 spreads"
+      }
+    },
+    {
+      "game_id": "401920284",
+      "start": "2027-01-01T19:00Z",
+      "home": "Marist Red Foxes",
+      "away": "Canisius Golden Griffins",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 133.5,
+      "odds": -110,
+      "proj": 12.5,
+      "total": 129.7,
+      "p": 0.5365,
+      "edge": 3.65,
+      "stake": 0.0,
+      "notes": "Marist Red Foxes: Logan Rodriguez (missed 1); Canisius Golden Griffins: Preist Ryan (missed 1)",
+      "best_line": 133.5,
+      "best_odds": -107,
+      "book": "Kalshi",
+      "agree": false,
+      "play_to": 133.5,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 3.84,
+      "best": false,
+      "quotes": [
+        {
+          "book": "Kalshi",
+          "line": 133.5,
+          "odds": -107,
+          "prob": 0.5365,
+          "ev": 0.0378,
+          "qualifies": true
+        },
+        {
+          "book": "FanDuel",
+          "line": 133.5,
+          "odds": -110,
+          "prob": 0.5365,
+          "ev": 0.0242,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": 133.5,
+          "odds": -110,
+          "prob": 0.5365,
+          "ev": 0.0242,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 134.5,
+          "odds": -115,
+          "prob": 0.5459,
+          "ev": 0.0206,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 133.5,
+          "odds": -111,
+          "prob": 0.5365,
+          "ev": 0.0198,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": 132.5,
+          "odds": -108,
+          "prob": 0.527,
+          "ev": 0.015,
+          "qualifies": false
+        },
+        {
+          "book": "BetRivers",
+          "line": 132.5,
+          "odds": -110,
+          "prob": 0.527,
+          "ev": 0.0061,
+          "qualifies": false
+        },
+        {
+          "book": "Hard Rock",
+          "line": 132.5,
+          "odds": -110,
+          "prob": 0.527,
+          "ev": 0.0061,
+          "qualifies": false
+        }
+      ],
+      "similar": {
+        "w": 135,
+        "l": 117,
+        "pct": 0.536,
+        "units": 6.3,
+        "score": 0.5298,
+        "match": "Jan-Mar 8, 3-4 pt gap, unders"
+      }
+    },
     {
       "game_id": "401921197",
       "start": "2027-01-01T20:00Z",
@@ -48,97 +351,97 @@
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 162.5,
-      "odds": -110,
+      "line": 165.5,
+      "odds": -113,
       "proj": 9.7,
-      "total": 155.6,
-      "p": 0.5652,
-      "edge": 6.52,
+      "total": 156.2,
+      "p": 0.5878,
+      "edge": 8.68,
       "stake": 0.0,
       "notes": "Iona Gaels: Ore Odutayo (missed 3)",
-      "best_line": 162.5,
-      "best_odds": -107,
+      "best_line": 164.5,
+      "best_odds": -103,
       "book": "Kalshi",
       "agree": true,
-      "play_to": 159.5,
+      "play_to": 160.0,
       "tracking": true,
       "to_win": 1.5,
       "reason": "Over 5 pts off the market",
-      "gap": 6.89,
+      "gap": 9.32,
       "best": false,
       "quotes": [
         {
           "book": "Kalshi",
-          "line": 162.5,
-          "odds": -107,
-          "prob": 0.5652,
-          "ev": 0.0933,
-          "qualifies": true
-        },
-        {
-          "book": "DraftKings",
-          "line": 162.5,
-          "odds": -109,
-          "prob": 0.5652,
-          "ev": 0.0837,
+          "line": 164.5,
+          "odds": -103,
+          "prob": 0.5785,
+          "ev": 0.1402,
           "qualifies": true
         },
         {
           "book": "FanDuel",
-          "line": 162.5,
-          "odds": -110,
-          "prob": 0.5652,
-          "ev": 0.0789,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": 162.5,
-          "odds": -110,
-          "prob": 0.5652,
-          "ev": 0.0789,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": 162.5,
-          "odds": -110,
-          "prob": 0.5652,
-          "ev": 0.0789,
-          "qualifies": true
-        },
-        {
-          "book": "Bally Bet",
-          "line": 162.5,
-          "odds": -112,
-          "prob": 0.5652,
-          "ev": 0.0698,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": 162.5,
-          "odds": -113,
-          "prob": 0.5652,
-          "ev": 0.0653,
+          "line": 164.5,
+          "odds": -105,
+          "prob": 0.5785,
+          "ev": 0.1295,
           "qualifies": true
         },
         {
           "book": "BetMGM",
-          "line": 162.5,
+          "line": 164.5,
+          "odds": -105,
+          "prob": 0.5785,
+          "ev": 0.1295,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": 164.5,
+          "odds": -105,
+          "prob": 0.5785,
+          "ev": 0.1295,
+          "qualifies": true
+        },
+        {
+          "book": "DraftKings",
+          "line": 165.5,
+          "odds": -113,
+          "prob": 0.5878,
+          "ev": 0.108,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 165.5,
           "odds": -115,
-          "prob": 0.5652,
-          "ev": 0.0566,
+          "prob": 0.5878,
+          "ev": 0.0989,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": 165.5,
+          "odds": -118,
+          "prob": 0.5878,
+          "ev": 0.086,
+          "qualifies": true
+        },
+        {
+          "book": "BetRivers",
+          "line": 165.5,
+          "odds": -118,
+          "prob": 0.5878,
+          "ev": 0.086,
           "qualifies": true
         }
       ],
       "similar": {
-        "w": 130,
-        "l": 103,
-        "pct": 0.558,
-        "units": 16.7,
-        "score": 0.5477,
-        "match": "Jan-Mar 8, 5-7 pt gap, unders"
+        "w": 71,
+        "l": 73,
+        "pct": 0.493,
+        "units": -9.3,
+        "score": 0.4948,
+        "match": "Jan-Mar 8, 7+ pt gap, unders"
       }
     },
     {
@@ -149,87 +452,87 @@
       "mkt": "SPREAD",
       "side": "Murray State Racers",
       "side_code": "HOME",
-      "line": -16.5,
-      "odds": -106,
-      "proj": 20.7,
-      "total": 153.9,
-      "p": 0.5278,
-      "edge": 3.65,
+      "line": -15.5,
+      "odds": -110,
+      "proj": 20.5,
+      "total": 154.3,
+      "p": 0.533,
+      "edge": 3.3,
       "stake": 0.0,
       "notes": "",
-      "best_line": -16.5,
-      "best_odds": -104,
-      "book": "Bally Bet",
+      "best_line": -15.5,
+      "best_odds": -107,
+      "book": "Kalshi",
       "agree": false,
-      "play_to": -16.5,
+      "play_to": -16.0,
       "tracking": true,
       "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 4.2,
+      "gap": 4.98,
       "best": false,
       "quotes": [
         {
-          "book": "Bally Bet",
-          "line": -16.5,
-          "odds": -104,
-          "prob": 0.5557,
-          "ev": 0.09,
-          "qualifies": true
-        },
-        {
-          "book": "BetRivers",
-          "line": -16.5,
-          "odds": -105,
-          "prob": 0.5557,
-          "ev": 0.0849,
-          "qualifies": true
-        },
-        {
-          "book": "Hard Rock",
-          "line": -16.5,
-          "odds": -105,
-          "prob": 0.5557,
-          "ev": 0.0849,
+          "book": "Kalshi",
+          "line": -15.5,
+          "odds": -107,
+          "prob": 0.5659,
+          "ev": 0.0948,
           "qualifies": true
         },
         {
           "book": "FanDuel",
-          "line": -16.5,
-          "odds": -106,
-          "prob": 0.5557,
-          "ev": 0.0799,
-          "qualifies": true
-        },
-        {
-          "book": "theScore Bet",
-          "line": -16.5,
+          "line": -15.5,
           "odds": -110,
-          "prob": 0.5557,
-          "ev": 0.0609,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": -16.5,
-          "odds": -110,
-          "prob": 0.5557,
-          "ev": 0.0609,
+          "prob": 0.5659,
+          "ev": 0.0804,
           "qualifies": true
         },
         {
           "book": "DraftKings",
-          "line": -16.5,
-          "odds": -115,
-          "prob": 0.5557,
-          "ev": 0.0389,
+          "line": -15.5,
+          "odds": -110,
+          "prob": 0.5659,
+          "ev": 0.0804,
           "qualifies": true
         },
         {
-          "book": "Kalshi",
+          "book": "theScore Bet",
           "line": -15.5,
-          "odds": -136,
-          "prob": 0.5688,
-          "ev": -0.0129,
+          "odds": -110,
+          "prob": 0.5659,
+          "ev": 0.0804,
+          "qualifies": true
+        },
+        {
+          "book": "Hard Rock",
+          "line": -15.5,
+          "odds": -110,
+          "prob": 0.5659,
+          "ev": 0.0804,
+          "qualifies": true
+        },
+        {
+          "book": "BetRivers",
+          "line": -15.5,
+          "odds": -112,
+          "prob": 0.5659,
+          "ev": 0.0712,
+          "qualifies": true
+        },
+        {
+          "book": "Bally Bet",
+          "line": -15.5,
+          "odds": -112,
+          "prob": 0.5659,
+          "ev": 0.0712,
+          "qualifies": true
+        },
+        {
+          "book": "BetMGM",
+          "line": -15.5,
+          "odds": -115,
+          "prob": 0.5659,
+          "ev": 0.058,
           "qualifies": true
         }
       ],
@@ -243,178 +546,109 @@
       }
     },
     {
-      "game_id": "401924034",
-      "start": "2027-01-01T19:00Z",
-      "home": "South Carolina Upstate Spartans",
-      "away": "UNC Asheville Bulldogs",
+      "game_id": "401921836",
+      "start": "2027-01-03T01:00Z",
+      "home": "Wisconsin Badgers",
+      "away": "Illinois Fighting Illini",
       "mkt": "TOTAL",
       "side": "UNDER",
       "side_code": "UNDER",
-      "line": 145.5,
-      "odds": -110,
-      "proj": -1.7,
-      "total": 139.6,
-      "p": 0.5559,
-      "edge": 5.59,
+      "line": 167.5,
+      "odds": -105,
+      "proj": -19.0,
+      "total": 163.3,
+      "p": 0.5395,
+      "edge": 5.04,
       "stake": 0.0,
-      "notes": "UNC Asheville Bulldogs: Myles Mayfield (missed 1)",
-      "best_line": 145.5,
+      "notes": "Wisconsin Badgers: Eian Elmer (missed 1), Jack Janicki (missed 8)",
+      "best_line": 167.5,
+      "best_odds": -105,
+      "book": "FanDuel",
+      "agree": false,
+      "play_to": 167.0,
+      "tracking": true,
+      "to_win": 1.0,
+      "reason": "Tracking only",
+      "gap": 4.17,
+      "best": false,
+      "quotes": [
+        {
+          "book": "FanDuel",
+          "line": 167.5,
+          "odds": -105,
+          "prob": 0.5395,
+          "ev": 0.0534,
+          "qualifies": true
+        },
+        {
+          "book": "theScore Bet",
+          "line": 167.5,
+          "odds": -105,
+          "prob": 0.5395,
+          "ev": 0.0534,
+          "qualifies": true
+        }
+      ],
+      "similar": {
+        "w": 102,
+        "l": 93,
+        "pct": 0.523,
+        "units": -0.3,
+        "score": 0.5184,
+        "match": "Jan-Mar 8, 4-5 pt gap, unders"
+      }
+    },
+    {
+      "game_id": "401917596",
+      "start": "2027-01-03T03:00Z",
+      "home": "Seattle U Redhawks",
+      "away": "Loyola Marymount Lions",
+      "mkt": "TOTAL",
+      "side": "UNDER",
+      "side_code": "UNDER",
+      "line": 143.5,
+      "odds": -110,
+      "proj": 12.7,
+      "total": 139.9,
+      "p": 0.5341,
+      "edge": 3.41,
+      "stake": 0.0,
+      "notes": "Seattle U Redhawks: Ray Adams (missed 2)",
+      "best_line": 143.5,
       "best_odds": -110,
-      "book": "theScore Bet",
+      "book": "FanDuel",
       "agree": false,
       "play_to": 143.5,
       "tracking": true,
       "to_win": 1.0,
-      "reason": "Over 5 pts off the market",
-      "gap": 5.9,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.5559,
-          "ev": 0.0613,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 145.5,
-          "odds": -110,
-          "prob": 0.5559,
-          "ev": 0.0613,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 144.5,
-          "odds": -126,
-          "prob": 0.5465,
-          "ev": -0.0198,
-          "qualifies": true
-        }
-      ],
-      "similar": {
-        "w": 130,
-        "l": 103,
-        "pct": 0.558,
-        "units": 16.7,
-        "score": 0.5477,
-        "match": "Jan-Mar 8, 5-7 pt gap, unders"
-      }
-    },
-    {
-      "game_id": "401924032",
-      "start": "2027-01-01T19:00Z",
-      "home": "Winthrop Eagles",
-      "away": "Gardner-Webb Runnin' Bulldogs",
-      "mkt": "SPREAD",
-      "side": "Winthrop Eagles",
-      "side_code": "HOME",
-      "line": -5.5,
-      "odds": -110,
-      "proj": 10.6,
-      "total": 159.3,
-      "p": 0.5338,
-      "edge": 3.38,
-      "stake": 0.0,
-      "notes": "Gardner-Webb Runnin' Bulldogs: Jacob Hudson (missed 10)",
-      "best_line": -5.5,
-      "best_odds": -110,
-      "book": "theScore Bet",
-      "agree": true,
-      "play_to": -6.5,
-      "tracking": true,
-      "to_win": 1.0,
       "reason": "Tracking only",
-      "gap": 5.11,
+      "gap": 3.6,
       "best": false,
       "quotes": [
         {
-          "book": "theScore Bet",
-          "line": -5.5,
+          "book": "FanDuel",
+          "line": 143.5,
           "odds": -110,
-          "prob": 0.5676,
-          "ev": 0.0836,
+          "prob": 0.5341,
+          "ev": 0.0197,
           "qualifies": true
         },
         {
-          "book": "BetMGM",
-          "line": -5.5,
+          "book": "theScore Bet",
+          "line": 143.5,
           "odds": -110,
-          "prob": 0.5676,
-          "ev": 0.0836,
+          "prob": 0.5341,
+          "ev": 0.0197,
           "qualifies": true
         }
       ],
       "similar": {
-        "w": 26,
-        "l": 21,
-        "pct": 0.553,
-        "units": 2.9,
-        "score": 0.5258,
-        "match": "Jan-Mar 8, 5+ pt gap, 5-15 spreads"
-      }
-    },
-    {
-      "game_id": "401924031",
-      "start": "2027-01-01T22:00Z",
-      "home": "Longwood Lancers",
-      "away": "Charleston Southern Buccaneers",
-      "mkt": "TOTAL",
-      "side": "UNDER",
-      "side_code": "UNDER",
-      "line": 165.5,
-      "odds": -110,
-      "proj": 3.1,
-      "total": 159.0,
-      "p": 0.5617,
-      "edge": 6.17,
-      "stake": 0.0,
-      "notes": "Charleston Southern Buccaneers: Tito Deng (missed 1), Jefferson McLamb (missed 1), Riley Brooks (missed 1)",
-      "best_line": 165.5,
-      "best_odds": -110,
-      "book": "theScore Bet",
-      "agree": true,
-      "play_to": 162.5,
-      "tracking": true,
-      "to_win": 1.5,
-      "reason": "Over 5 pts off the market",
-      "gap": 6.52,
-      "best": false,
-      "quotes": [
-        {
-          "book": "theScore Bet",
-          "line": 165.5,
-          "odds": -110,
-          "prob": 0.5617,
-          "ev": 0.0723,
-          "qualifies": true
-        },
-        {
-          "book": "BetMGM",
-          "line": 165.5,
-          "odds": -110,
-          "prob": 0.5617,
-          "ev": 0.0723,
-          "qualifies": true
-        },
-        {
-          "book": "Kalshi",
-          "line": 161.5,
-          "odds": 101,
-          "prob": 0.5239,
-          "ev": 0.053,
-          "qualifies": false
-        }
-      ],
-      "similar": {
-        "w": 130,
-        "l": 103,
-        "pct": 0.558,
-        "units": 16.7,
-        "score": 0.5477,
-        "match": "Jan-Mar 8, 5-7 pt gap, unders"
+        "w": 135,
+        "l": 117,
+        "pct": 0.536,
+        "units": 6.3,
+        "score": 0.5298,
+        "match": "Jan-Mar 8, 3-4 pt gap, unders"
       }
     }
   ],
@@ -940,6 +1174,6 @@
       "started": true
     }
   ],
-  "results_updated_at": "2027-01-01T13:44+00:00",
+  "results_updated_at": "2027-01-01T18:57+00:00",
   "void_days": []
 }
