@@ -96,6 +96,7 @@ def _similar() -> pd.DataFrame:
         d["t"] = pd.to_datetime(d.start, utc=True, errors="coerce", format="mixed")
     pct = similar_at_the_time(P, now)
     d = P.loc[pct.index[pct >= SIMILAR_MIN]]
+    d = d[d.start >= publish._season_start()]
     return pd.DataFrame({"type": np.where(d.mkt == "TOTAL", "Similar plays 55%+, totals", "Similar plays 55%+, spreads"),
                          "start": d.start, "hit": d.hit, "u": np.where(d.hit > 0, 1.0, np.where(d.hit < 0, -1.1, 0.0))})
 
