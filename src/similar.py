@@ -14,8 +14,10 @@ gap     how far the model is from the market
 size    under 5, 5-15, 15+ points
 phase   Nov-Dec, Jan 1 - Mar 8, later (backtest backup only, see below)
 
-The record and win % come only from this season's graded plays (Pat, Jan 1
-2027): last season's spread backtest was of a different model, without KenPom.
+The record and win % come only from real graded plays, from the 2026-27 season
+on (Pat, Jan 1 2027). Later seasons keep drawing on 2026-27 as their backtest,
+and the simulated 2025-26 backtest is dropped once 2026-27 is over: its spread
+plays came from a different model, without KenPom.
 Spread plays from before the Nov 14 spread reset and spreads over the size cap
 are left out, as in the record. Matching starts with all the traits; if fewer
 than MIN_N graded plays match, it drops the least important trait (side, then
@@ -24,7 +26,7 @@ size, then gap) until there are enough. `n` is how many decided plays matched.
 `score` is the win % shrunk by SHRINK plays, so a 12-3 bucket does not outrank
 a 300-250 one. It is what the "best by similar plays" list sorts by. It is
 shrunk toward 50%, except for totals with fewer than FEW plays: those shrink
-toward how the same kind of total did in last season's backtest at the same
+toward how the same kind of total did in the 2025-26 backtest at the same
 time of year. The backtest never changes the record or win % shown.
 """
 
@@ -41,6 +43,7 @@ HIST = os.path.join(live.ROOT, "data", "history")
 MIN_N = 40
 SHRINK = 50
 FEW = 100
+LIVE_SINCE = "2026-10-01"   # first season of real graded plays; later seasons build on it
 SWITCHED = "2027-01-02"   # first slate day on this-season records; earlier days used lookup_mixed
 
 EDGE_GAPS = {"SPREAD": [2, 3, 4, 5, 99], "TOTAL": [3, 4, 5, 7, 99]}
@@ -175,13 +178,13 @@ def _edge_counted() -> pd.DataFrame:
 
 
 def pool() -> pd.DataFrame:
-    """Past plays; `live` marks this season's own, the rest are backtest plays."""
+    """Past plays; `live` marks real graded plays, the rest are simulated backtest plays."""
     import publish
-    since = publish._season_start()
-    parts = [f().assign(live=False) for f in (_edge_backtest, _cal_backtest)]
+    first = publish._season_start() <= LIVE_SINCE
+    parts = [f().assign(live=False) for f in (_edge_backtest, _cal_backtest)] if first else []
     for x in (_edge_counted(), _cal_live()):
         if not x.empty:
-            parts.append(x[x.start >= since].assign(live=True))
+            parts.append(x[x.start >= LIVE_SINCE].assign(live=True))
     return prepare(parts)
 
 
@@ -207,18 +210,23 @@ def _match(d: pd.DataFrame, key: dict, traits: list[str]) -> pd.DataFrame:
     return d
 
 
+def _span() -> str:
+    import publish
+    return "this season" if publish._season_start() <= LIVE_SINCE else "since Nov 2026"
+
+
 def _wl(d: pd.DataFrame) -> tuple[int, int]:
     return int((d.hit > 0).sum()), int((d.hit < 0).sum())
 
 
 def lookup(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, size: str = "") -> dict | None:
-    """This season's record on similar plays, or None before any have been graded."""
+    """The live record on similar plays, or None before any have been graded."""
     key = _key(model, mkt, start, gap, side, size)
     base = P[(P.model == model) & (P.mkt == mkt)]
-    season = base[base.live.astype(bool)]
+    graded = base[base.live.astype(bool)]
     order = ["gbin", "size", "side"] if size else ["gbin", "side"]
     while True:
-        w, l = _wl(_match(season, key, order))
+        w, l = _wl(_match(graded, key, order))
         if w + l >= MIN_N or not order:
             break
         order = order[:-1]
@@ -234,7 +242,7 @@ def lookup(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, 
              "size": f"{size} spreads"}
     what = ", ".join(words[k] for k in order) or ("all totals" if mkt == "TOTAL" else "all spreads")
     return {"w": w, "l": l, "n": n, "pct": round(w / n, 3), "units": round(w - 1.1 * l, 1),
-            "score": round((w + SHRINK * prior) / (n + SHRINK), 4), "match": f"this season, {what}"}
+            "score": round((w + SHRINK * prior) / (n + SHRINK), 4), "match": f"{_span()}, {what}"}
 
 
 def lookup_mixed(P: pd.DataFrame, model: str, mkt: str, start, gap: float, side: str, size: str = "") -> float:
