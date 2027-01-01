@@ -370,7 +370,12 @@ BOOKS = {
 }
 PAID_BOOKS = {"williamhill_us": "Caesars", "fanatics": "Fanatics"}
 EXCHANGES = {"kalshi", "polymarket_us", "polymarket"}
-KALSHI_FEE = 0.07          # taker fee per contract = 7% x P x (1 - P)
+# Taker fee per contract = rate x P x (1 - P), P = the contract price. Both
+# exchanges change these, so recheck now and then (last checked Jan 1 2027):
+#   - Kalshi: 7% (kalshi.com/docs/kalshi-fee-schedule.pdf).
+#   - Polymarket US: 11% for accounts trading under $10,000 a month; bigger
+#     accounts pay less (docs.polymarket.us/fees).
+EXCHANGE_FEES = {"kalshi": 0.07, "polymarket_us": 0.11, "polymarket": 0.11}
 
 # Quote sanity checks. Prediction markets list thin markets with no real
 # price (both sides -4900, or a total 35 points off the market); drop them.
@@ -407,9 +412,9 @@ def american_to_prob(o: float) -> float:
 def normalize_price(price, book_key: str) -> int | None:
     """
     American odds for any book. Prediction markets quote a price in cents or
-    a probability (0.52 = 52%): convert it to American odds. Kalshi's taker fee
-    (7% x P x (1-P) per contract) is added to the cost first, so its odds are
-    what you actually get.
+    a probability (0.52 = 52%): convert it to American odds. The exchange's
+    taker fee (EXCHANGE_FEES) is added to the cost first, so the odds are what
+    you actually get, with the fee as part of the vig.
     """
     try:
         x = float(price)
@@ -421,8 +426,7 @@ def normalize_price(price, book_key: str) -> int | None:
         p = x / 100                     # cents, e.g. 52 or 52.5
     else:
         p = american_to_prob(x)
-    if book_key == "kalshi":
-        p = p + KALSHI_FEE * p * (1 - p)
+    p = p + EXCHANGE_FEES.get(book_key, 0.0) * p * (1 - p)
     if book_key in EXCHANGES or 0 < x < 1:
         return prob_to_american(p)
     return int(round(x))
