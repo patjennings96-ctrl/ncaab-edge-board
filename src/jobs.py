@@ -219,14 +219,19 @@ def venues(*dates: str) -> None:
 
 
 def fd_links(*away_patterns: str) -> None:
-    """FanDuel prices, market/selection ids and betslip links. One bulk call for
+    """One book's prices, ids and betslip links (FanDuel unless the first
+    argument is "book=<key>"; saved as jobs/out/<key>_links.json). One bulk call for
     moneylines, spreads and totals (3 credits), then alternate lines for each event whose
     away team starts with a pattern (1 credit each; "name:totals" asks for
     alternate totals instead of spreads; "_" stands for a space)."""
     import json as _json
     key = os.environ.get("ODDS_API_KEY", "")
     base = "https://api.the-odds-api.com/v4/sports/basketball_ncaab"
-    common = {"apiKey": key, "bookmakers": "fanduel", "oddsFormat": "american",
+    book, out = "fanduel", "fd_links.json"
+    if away_patterns and str(away_patterns[0]).startswith("book="):
+        book = str(away_patterns[0])[5:]
+        out, away_patterns = f"{book}_links.json", away_patterns[1:]
+    common = {"apiKey": key, "bookmakers": book, "oddsFormat": "american",
               "includeLinks": "true", "includeSids": "true"}
     r = live.SESSION.get(f"{base}/odds", params={**common, "markets": "h2h,spreads,totals"}, timeout=40)
     data = r.json() if r.ok else []
@@ -246,7 +251,7 @@ def fd_links(*away_patterns: str) -> None:
         if r.ok:
             alts.append(r.json())
     os.makedirs(OUT_DIR, exist_ok=True)
-    with open(os.path.join(OUT_DIR, "fd_links.json"), "w") as f:
+    with open(os.path.join(OUT_DIR, out), "w") as f:
         _json.dump({"bulk": data, "alternates": alts}, f)
 
 
