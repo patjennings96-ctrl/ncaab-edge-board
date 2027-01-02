@@ -152,9 +152,9 @@ def in_bet_window(start) -> bool:
 def _shop(row, side: str, p_fn, kelly_mult: float, max_stake: float = 5.0, ok_line=None) -> dict:
     """
     Pick the book to bet: every quote for this side is scored by expected
-    value with the model's win probability at that book's line, so a better
-    number and a better price are weighed together (+4 at -105 can beat +4.5
-    at -125). Returns the best quote, its stake, and all quotes ranked.
+    value with the win probability at that book's line (edge.prob_at_line), so
+    a better number and a better price are weighed together (+4 at -105 can
+    beat +4.5 at -125). Returns the best quote, its stake, and all quotes ranked.
 
     ok_line(line) -> bool: only books whose line still meets the play's rules
     (the play-to number) can be the pick. A better price at a line past the
@@ -402,7 +402,7 @@ def fitted_stretch_slope(season: int, games_raw: pd.DataFrame) -> tuple[float, i
 #   factor = (PRIOR * start + plays * observed) / (PRIOR + plays), 0 to 1
 # Jan 1 - Mar 8 starts at half, because last season's 57.3% there was measured
 # on the games some settings were chosen on. Other months start at zero.
-# Side selection, the point minimums and book ranking don't use it.
+# Side selection and the point minimums don't use it.
 CONFIDENCE_START = {"early": 0.0, "conf": 0.5, "late": 0.0}
 CONFIDENCE_PRIOR = 200
 
@@ -444,7 +444,7 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
     Kelly at the best number across books) or a flat stake (totals).
     `cal_plays`: {game_id: {"ATS": "HOME"/"AWAY"/"", "TOTAL": "OVER"/"UNDER"/""}}.
     """
-    from edge import kelly_fraction
+    from edge import kelly_fraction, prob_at_line
     cal_plays = cal_plays or {}
     card = []
     kc = kelly_check()
@@ -473,11 +473,11 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                     gap = lambda L: row.pred_margin + L
                 else:
                     gap = lambda L: L - row.pred_margin
-                pf = lambda L: _cal_prob(gap(L), CAL_SIGMA_SPREAD)
-                p0 = pf(sp.line)
+                p0 = _cal_prob(gap(sp.line), CAL_SIGMA_SPREAD)
                 r["gap"] = round(gap(sp.line), 2)
-                shown = lambda q, f=conf[phase(start)]: 0.5 + f * (q - 0.5)
-                p0 = shown(p0)
+                p0 = 0.5 + conf[phase(start)] * (p0 - 0.5)
+                # for the picked side a higher spread is always better
+                pf = lambda L, p0=p0: prob_at_line(p0, L - sp.line, "SPREAD")
                 r["model_prob"] = round(p0, 4)
                 r["edge_pct"] = round(100 * (p0 - sp.fair_prob), 2)
                 r["stake_units"] = round(min(kelly_mult * kelly_fraction(p0, sp.odds) * 100, MAX_STAKE_SPREAD), 3)
@@ -491,7 +491,7 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                     from edge import american_to_decimal
                     # sized on the shown win %, which already follows results
                     px = r.get("best_odds", sp.odds)
-                    size = min(kelly_mult * kelly_fraction(shown(r.get("best_prob", p0)), px) * 100, MAX_STAKE_SPREAD)
+                    size = min(kelly_mult * kelly_fraction(r.get("best_prob", p0), px) * 100, MAX_STAKE_SPREAD)
                     r["to_win"] = round(size * (american_to_decimal(r.get("best_odds", sp.odds)) - 1), 3)
                     r["stake_units"] = round(size, 3)
                 else:
@@ -519,8 +519,8 @@ def make_card(pred_df: pd.DataFrame, kelly_mult=0.25, min_edge=0.025,
                     gap = lambda L: row.pred_total - L
                 else:
                     gap = lambda L: L - row.pred_total
-                pf = lambda L: _cal_prob(gap(L), CAL_SIGMA_TOTAL)
-                p0 = pf(tot.line)
+                p0 = _cal_prob(gap(tot.line), CAL_SIGMA_TOTAL)
+                pf = lambda L, p0=p0: prob_at_line(p0, gap(L) - gap(tot.line), "TOTAL")
                 r["gap"] = round(gap(tot.line), 2)
                 r["model_prob"] = round(p0, 4)
                 r["edge_pct"] = round(100 * (p0 - tot.fair_prob), 2)

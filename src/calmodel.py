@@ -259,16 +259,17 @@ def ou_play_to(r, n_games: int) -> float | None:
     return _half_up(max(t_m1, t_m2))
 
 
-# Book ranking for Cal's plays: the same calibrated win probabilities the
-# Edge Board stakes with (P = Phi(gap / sigma)), applied to the weaker of
-# Cal's two models, so a better number at one book is weighed against a
-# better price at another.
+# Book ranking for Cal's plays: the calibrated win probability the Edge Board
+# uses (P = Phi(gap / sigma)) at the consensus line, from the weaker of Cal's
+# two models, then adjusted to each book's line by what the points are worth
+# (edge.prob_at_line).
 RANK_SIGMA = {"ATS": 30.0, "TOTAL": 42.0}
 
 
 def rank_books(r, mkt: str) -> list[dict]:
     import json as _json
     from scipy.stats import norm
+    from edge import prob_at_line
     play = r.ats_play if mkt == "ATS" else r.ou_play
     if not play:
         return []
@@ -280,13 +281,14 @@ def rank_books(r, mkt: str) -> list[dict]:
     if mkt == "ATS":
         g0 = min(abs(r.m1_ats), abs(r.m2_ats))
         l0 = r.line if play == "HOME" else -r.line          # picked side's consensus line
-        gap = lambda L: g0 + (L - l0)
+        better = lambda L: L - l0
     else:
         g0 = min(abs(r.m1_tot), abs(r.m2_tot_adj))
-        gap = (lambda L: g0 + (r.total_line - L)) if play == "OVER" else (lambda L: g0 + (L - r.total_line))
+        better = (lambda L: r.total_line - L) if play == "OVER" else (lambda L: L - r.total_line)
+    p0 = float(norm.cdf(g0 / RANK_SIGMA[mkt]))
     out = []
     for line, odds, book in quotes:
-        p = float(norm.cdf(gap(float(line)) / RANK_SIGMA[mkt]))
+        p = prob_at_line(p0, better(float(line)), "SPREAD" if mkt == "ATS" else "TOTAL")
         dec = 1 + (odds / 100 if odds > 0 else 100 / -odds)
         out.append({"book": book, "line": float(line), "odds": int(odds), "ev": round(p * (dec - 1) - (1 - p), 4)})
     return sorted(out, key=lambda q: -q["ev"])[:12]
