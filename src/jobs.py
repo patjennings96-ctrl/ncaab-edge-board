@@ -220,7 +220,7 @@ def venues(*dates: str) -> None:
 
 def fd_links(*away_patterns: str) -> None:
     """FanDuel prices, market/selection ids and betslip links. One bulk call for
-    moneylines + spreads (2 credits), then alternate lines for each event whose
+    moneylines, spreads and totals (3 credits), then alternate lines for each event whose
     away team starts with a pattern (1 credit each; "name:totals" asks for
     alternate totals instead of spreads; "_" stands for a space)."""
     import json as _json
@@ -228,7 +228,7 @@ def fd_links(*away_patterns: str) -> None:
     base = "https://api.the-odds-api.com/v4/sports/basketball_ncaab"
     common = {"apiKey": key, "bookmakers": "fanduel", "oddsFormat": "american",
               "includeLinks": "true", "includeSids": "true"}
-    r = live.SESSION.get(f"{base}/odds", params={**common, "markets": "h2h,spreads"}, timeout=40)
+    r = live.SESSION.get(f"{base}/odds", params={**common, "markets": "h2h,spreads,totals"}, timeout=40)
     data = r.json() if r.ok else []
     print(f"bulk: HTTP {r.status_code}, {len(data)} events, credits left {r.headers.get('x-requests-remaining')}")
     alts = []
