@@ -68,6 +68,25 @@ def prob_over(proj_total: float, total_line: float, sigma: float) -> float:
     return float(1.0 - norm.cdf((total_line - proj_total) / sigma))
 
 
+# ---- what a better line is worth ---------------------------------------------
+# Spread of actual results around the closing line (standard deviation, points):
+# 6,949 spreads and 6,973 totals, Nov 2025 - Dec 2026. Near the line a point is
+# worth 3.5% of win chance on a spread and 2.4% on a total, and a normal curve
+# with these widths matches the measured win rates within 1% out to 3 points.
+RESULT_SD = {"SPREAD": 11.3, "TOTAL": 16.8}
+
+
+def prob_at_line(p_base: float, points_better: float, mkt: str) -> float:
+    """
+    Win probability at another book's line, given the probability at the
+    consensus line and how many points better (+) or worse (-) that line is for
+    the picked side. The model's own edge is discounted heavily (calibrated
+    sigmas 30 and 42 in run_daily.py); points from a better line are not, since
+    they win games whether or not the model is right.
+    """
+    return float(norm.cdf(norm.ppf(p_base) + points_better / RESULT_SD[mkt]))
+
+
 # ---- Kelly -------------------------------------------------------------------
 def kelly_fraction(p: float, american_odds: float) -> float:
     """
