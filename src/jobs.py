@@ -218,6 +218,38 @@ def venues(*dates: str) -> None:
     print(f"{len(rows)} games -> {path}")
 
 
+def fd_links(*away_patterns: str) -> None:
+    """FanDuel prices, market/selection ids and betslip links. One bulk call for
+    moneylines + spreads (2 credits), then alternate lines for each event whose
+    away team starts with a pattern (1 credit each; "name:totals" asks for
+    alternate totals instead of spreads; "_" stands for a space)."""
+    import json as _json
+    key = os.environ.get("ODDS_API_KEY", "")
+    base = "https://api.the-odds-api.com/v4/sports/basketball_ncaab"
+    common = {"apiKey": key, "bookmakers": "fanduel", "oddsFormat": "american",
+              "includeLinks": "true", "includeSids": "true"}
+    r = live.SESSION.get(f"{base}/odds", params={**common, "markets": "h2h,spreads"}, timeout=40)
+    data = r.json() if r.ok else []
+    print(f"bulk: HTTP {r.status_code}, {len(data)} events, credits left {r.headers.get('x-requests-remaining')}")
+    alts = []
+    for pat in away_patterns:
+        name, _, kind = str(pat).partition(":")
+        name = name.replace("_", " ").lower()
+        hits = [e for e in data if e["away_team"].lower().startswith(name)]
+        if len(hits) != 1:
+            print(f"NO UNIQUE MATCH {name!r}: {[e['away_team'] for e in hits]}")
+            continue
+        r = live.SESSION.get(f"{base}/events/{hits[0]['id']}/odds", timeout=40, params={
+            **common, "markets": "alternate_totals" if kind == "totals" else "alternate_spreads"})
+        print(f"{hits[0]['away_team']} @ {hits[0]['home_team']}: HTTP {r.status_code}, "
+              f"credits left {r.headers.get('x-requests-remaining')}")
+        if r.ok:
+            alts.append(r.json())
+    os.makedirs(OUT_DIR, exist_ok=True)
+    with open(os.path.join(OUT_DIR, "fd_links.json"), "w") as f:
+        _json.dump({"bulk": data, "alternates": alts}, f)
+
+
 def main(argv):
     if not argv:
         print("usage: jobs.py <command> [args]")
@@ -226,7 +258,8 @@ def main(argv):
     fn = {"probe_torvik": probe_torvik, "backfill_players": backfill_players,
           "lineup_backtest": lineup_backtest, "start_times": start_times,
           "probe_url": probe_url, "espn_teams": espn_teams, "rosters": rosters,
-          "odds_probe": odds_probe, "books_probe": books_probe, "venues": venues}.get(cmd)
+          "odds_probe": odds_probe, "books_probe": books_probe, "venues": venues,
+          "fd_links": fd_links}.get(cmd)
     if fn is None:
         raise SystemExit(f"unknown command {cmd}")
     fn(*[int(a) if a.isdigit() and cmd != "probe_url" else a for a in args] if cmd != "venues" else args)
